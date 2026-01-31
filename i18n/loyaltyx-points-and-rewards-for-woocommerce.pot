@@ -1,0 +1,4188 @@
+# Copyright (C) 2026 DevDiggers
+# This file is distributed under the GNU General Public License v3.0.
+msgid ""
+msgstr ""
+"Project-Id-Version: LoyaltyX - Points and Rewards for WooCommerce 1.0.0\n"
+"Report-Msgid-Bugs-To: "
+"https://wordpress.org/support/plugin/loyaltyx-points-and-rewards-for-"
+"woocommerce\n"
+"POT-Creation-Date: 2026-01-09 21:28:15+00:00\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"PO-Revision-Date: 2026-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"Language: en\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"X-Poedit-Country: United States\n"
+"X-Poedit-SourceCharset: UTF-8\n"
+"X-Poedit-KeywordsList: "
+"__;_e;_x:1,2c;_ex:1,2c;_n:1,2;_nx:1,2,4c;_n_noop:1,2;_nx_noop:1,2,3c;esc_"
+"attr__;esc_html__;esc_attr_e;esc_html_e;esc_attr_x:1,2c;esc_html_x:1,2c;\n"
+"X-Poedit-Basepath: ../\n"
+"X-Poedit-SearchPath-0: .\n"
+"X-Poedit-Bookmarks: \n"
+"X-Textdomain-Support: yes\n"
+"X-Generator: grunt-wp-i18n 1.0.3\n"
+
+#: autoload/autoload.php:56
+#. translators: %s for the filepath
+msgid "The file attempting to be loaded at %s does not exist."
+msgstr ""
+
+#: devdiggers-framework/autoload/autoload.php:57
+#. translators: %1$s: class name, %2$s: file path
+msgid ""
+"Autoloader error: The file for class %1$s was expected at path %2$s but was "
+"not found."
+msgstr ""
+
+#: devdiggers-framework/autoload/autoload.php:58
+msgid "Autoloader Error"
+msgstr ""
+
+#: devdiggers-framework/global-functions.php:181
+msgid "PRO"
+msgstr ""
+
+#: devdiggers-framework/includes/class-ddfw-admin.php:57
+msgid "DevDiggers Plugins"
+msgstr ""
+
+#: devdiggers-framework/includes/class-ddfw-admin.php:59 functions.php:115
+#: includes/admin-dashboard.php:81
+msgid "Dashboard"
+msgstr ""
+
+#: devdiggers-framework/includes/class-ddfw-ajax.php:83
+#: devdiggers-framework/includes/class-ddfw-ajax.php:113
+#: devdiggers-framework/includes/class-ddfw-ajax.php:143
+#: includes/front/front-ajax-functions.php:86
+#: includes/front/front-ajax-functions.php:128
+msgid "Security check failed!"
+msgstr ""
+
+#: devdiggers-framework/includes/class-ddfw-ajax.php:156
+msgid "Security check failed."
+msgstr ""
+
+#: devdiggers-framework/includes/class-ddfw-ajax.php:162
+msgid "Please enter a valid email address."
+msgstr ""
+
+#: devdiggers-framework/includes/class-ddfw-ajax.php:167
+msgid "You must be logged in to subscribe."
+msgstr ""
+
+#: devdiggers-framework/includes/class-ddfw-ajax.php:173
+msgid "You are already subscribed to our newsletter."
+msgstr ""
+
+#: devdiggers-framework/includes/class-ddfw-ajax.php:194
+msgid "Failed to connect to newsletter service. Please try again."
+msgstr ""
+
+#: devdiggers-framework/includes/class-ddfw-ajax.php:205
+#: devdiggers-framework/includes/class-ddfw-assets.php:100
+msgid "Thank you for subscribing!"
+msgstr ""
+
+#: devdiggers-framework/includes/class-ddfw-ajax.php:207
+msgid "Subscription failed. Please try again."
+msgstr ""
+
+#: devdiggers-framework/includes/class-ddfw-assets.php:98
+msgid "Subscribing..."
+msgstr ""
+
+#: devdiggers-framework/includes/class-ddfw-assets.php:99
+#: devdiggers-framework/templates/layout/dashboard.php:90
+msgid "Subscribe"
+msgstr ""
+
+#: devdiggers-framework/includes/class-ddfw-assets.php:101
+msgid "An error occurred. Please try again."
+msgstr ""
+
+#: devdiggers-framework/includes/class-ddfw-assets.php:119
+msgid "Select Image"
+msgstr ""
+
+#: devdiggers-framework/includes/class-ddfw-assets.php:120
+msgid "Use Image"
+msgstr ""
+
+#: devdiggers-framework/includes/class-ddfw-assets.php:121
+msgid "Please enter"
+msgstr ""
+
+#: devdiggers-framework/includes/class-ddfw-assets.php:122
+msgid "or more character"
+msgstr ""
+
+#: devdiggers-framework/includes/class-ddfw-assets.php:123
+msgid "No result Found"
+msgstr ""
+
+#: devdiggers-framework/includes/class-ddfw-assets.php:124
+msgid "Are you sure you want to delete?"
+msgstr ""
+
+#: devdiggers-framework/includes/class-ddfw-form-field.php:95
+#: includes/import-wizard.php:385
+msgid "required"
+msgstr ""
+
+#: devdiggers-framework/includes/class-ddfw-form-field.php:169
+#: devdiggers-framework/includes/class-ddfw-form-field.php:170
+msgid "Select a country / region&hellip;"
+msgstr ""
+
+#: devdiggers-framework/includes/class-ddfw-form-field.php:176
+#: devdiggers-framework/includes/class-ddfw-form-field.php:177
+msgid "Update country / region"
+msgstr ""
+
+#: devdiggers-framework/includes/class-ddfw-form-field.php:197
+#: devdiggers-framework/includes/class-ddfw-form-field.php:198
+msgid "Select an option&hellip;"
+msgstr ""
+
+#: devdiggers-framework/includes/class-ddfw-form-field.php:267
+#: templates/admin/points-rules/points-earning/manage-points-earning-rule-template.php:218
+#: templates/admin/points-rules/points-redeeming/manage-points-redeeming-rule-template.php:224
+msgid "Choose an option"
+msgstr ""
+
+#: devdiggers-framework/includes/class-ddfw-form-field.php:343
+msgid "Replace Image"
+msgstr ""
+
+#: devdiggers-framework/includes/class-ddfw-form-field.php:346
+msgid "Remove Image"
+msgstr ""
+
+#: devdiggers-framework/includes/class-ddfw-form-field.php:351
+msgid "Hover on the image to replace or remove"
+msgstr ""
+
+#: devdiggers-framework/includes/class-ddfw-form-field.php:357
+msgid "Upload Image"
+msgstr ""
+
+#: devdiggers-framework/includes/class-ddfw-form-field.php:358
+msgid ""
+"Click the upload button to select an image from your media library or "
+"upload a new one."
+msgstr ""
+
+#: devdiggers-framework/includes/class-ddfw-form-field.php:368
+msgid "Choose Image"
+msgstr ""
+
+#: devdiggers-framework/includes/class-ddfw-form-field.php:389
+#: devdiggers-framework/includes/class-ddfw-form-field.php:419
+msgid "Search by name"
+msgstr ""
+
+#: devdiggers-framework/includes/class-ddfw-form-field.php:448
+msgid "Search Users"
+msgstr ""
+
+#: devdiggers-framework/includes/class-ddfw-form-field.php:518
+msgid "Search by role"
+msgstr ""
+
+#: devdiggers-framework/includes/class-ddfw-plugin-dashboard.php:47
+msgid "Plugin Dashboard"
+msgstr ""
+
+#: devdiggers-framework/includes/class-ddfw-plugin-dashboard.php:48
+msgid "Plugin"
+msgstr ""
+
+#: devdiggers-framework/includes/class-ddfw-plugin-dashboard.php:128
+msgid "Extensions"
+msgstr ""
+
+#: devdiggers-framework/templates/header/header.php:39
+msgid "More"
+msgstr ""
+
+#: devdiggers-framework/templates/header/header.php:71
+#: devdiggers-framework/templates/layout/upgrade-to-pro.php:18
+#: functions.php:119
+msgid "Upgrade to Pro"
+msgstr ""
+
+#: devdiggers-framework/templates/layout/dashboard.php:68
+#. translators: %s: current user display name
+msgid "Welcome to DevDiggers, %s! 👋🏻"
+msgstr ""
+
+#: devdiggers-framework/templates/layout/dashboard.php:71
+msgid "Manage all your DevDiggers plugins from one central dashboard"
+msgstr ""
+
+#: devdiggers-framework/templates/layout/dashboard.php:83
+msgid "Stay Updated with DevDiggers"
+msgstr ""
+
+#: devdiggers-framework/templates/layout/dashboard.php:84
+msgid ""
+"Subscribe to our newsletter for the latest updates, tips and exclusive "
+"offers on WooCommerce plugins."
+msgstr ""
+
+#: devdiggers-framework/templates/layout/dashboard.php:88
+msgid "Enter your email address"
+msgstr ""
+
+#: devdiggers-framework/templates/layout/dashboard.php:104
+msgid "Latest Updates"
+msgstr ""
+
+#: devdiggers-framework/templates/layout/dashboard.php:105
+msgid "Get notified about new features and improvements"
+msgstr ""
+
+#: devdiggers-framework/templates/layout/dashboard.php:115
+msgid "Expert Tips"
+msgstr ""
+
+#: devdiggers-framework/templates/layout/dashboard.php:116
+msgid "Learn best practices and optimization techniques"
+msgstr ""
+
+#: devdiggers-framework/templates/layout/dashboard.php:126
+msgid "Special Offers"
+msgstr ""
+
+#: devdiggers-framework/templates/layout/dashboard.php:127
+msgid "Exclusive discounts and promotional deals"
+msgstr ""
+
+#: devdiggers-framework/templates/layout/dashboard.php:137
+msgid "Community"
+msgstr ""
+
+#: devdiggers-framework/templates/layout/dashboard.php:138
+msgid "Connect with other WooCommerce developers"
+msgstr ""
+
+#: devdiggers-framework/templates/layout/dashboard.php:159
+msgid "Installed Plugins"
+msgstr ""
+
+#: devdiggers-framework/templates/layout/dashboard.php:171
+msgid "Active Plugins"
+msgstr ""
+
+#: devdiggers-framework/templates/layout/dashboard.php:183
+msgid "Inactive Plugins"
+msgstr ""
+
+#: devdiggers-framework/templates/layout/dashboard.php:194
+msgid "Activation Rate"
+msgstr ""
+
+#: devdiggers-framework/templates/layout/dashboard.php:202
+msgid "Installed DevDiggers Plugins"
+msgstr ""
+
+#: devdiggers-framework/templates/layout/dashboard.php:203
+msgid "Manage your installed DevDiggers WooCommerce extensions"
+msgstr ""
+
+#: devdiggers-framework/templates/layout/dashboard.php:224
+#: includes/global-functions.php:28
+#: templates/admin/points-rules/points-earning/manage-points-earning-rule-template.php:292
+#: templates/admin/points-rules/points-redeeming/manage-points-redeeming-rule-template.php:282
+msgid "Active"
+msgstr ""
+
+#: devdiggers-framework/templates/layout/dashboard.php:228
+#: includes/global-functions.php:29
+#: templates/admin/points-rules/points-earning/manage-points-earning-rule-template.php:293
+#: templates/admin/points-rules/points-redeeming/manage-points-redeeming-rule-template.php:283
+msgid "Inactive"
+msgstr ""
+
+#: devdiggers-framework/templates/layout/dashboard.php:252
+msgid "Visit"
+msgstr ""
+
+#: devdiggers-framework/templates/layout/dashboard.php:256
+msgid "Activate"
+msgstr ""
+
+#: devdiggers-framework/templates/layout/dashboard.php:269
+msgid "System Information"
+msgstr ""
+
+#: devdiggers-framework/templates/layout/dashboard.php:270
+msgid "Your WordPress environment details"
+msgstr ""
+
+#: devdiggers-framework/templates/layout/dashboard.php:275
+msgid "WordPress Version"
+msgstr ""
+
+#: devdiggers-framework/templates/layout/dashboard.php:279
+msgid "PHP Version"
+msgstr ""
+
+#: devdiggers-framework/templates/layout/dashboard.php:283
+msgid "Memory Limit"
+msgstr ""
+
+#: devdiggers-framework/templates/layout/dashboard.php:287
+msgid "Max Execution Time"
+msgstr ""
+
+#: devdiggers-framework/templates/layout/dashboard.php:297
+msgid "Need Help?"
+msgstr ""
+
+#: devdiggers-framework/templates/layout/dashboard.php:298
+msgid "Get support and resources for your DevDiggers plugins"
+msgstr ""
+
+#: devdiggers-framework/templates/layout/dashboard.php:310 functions.php:137
+msgid "Documentation"
+msgstr ""
+
+#: devdiggers-framework/templates/layout/dashboard.php:311
+msgid "Comprehensive guides and tutorials"
+msgstr ""
+
+#: devdiggers-framework/templates/layout/dashboard.php:313
+msgid "View Docs"
+msgstr ""
+
+#: devdiggers-framework/templates/layout/dashboard.php:324 functions.php:136
+msgid "Support"
+msgstr ""
+
+#: devdiggers-framework/templates/layout/dashboard.php:325
+msgid "Get help from our support team"
+msgstr ""
+
+#: devdiggers-framework/templates/layout/dashboard.php:327
+msgid "Contact Us"
+msgstr ""
+
+#: devdiggers-framework/templates/layout/dashboard.php:336
+msgid "Want Extra Features?"
+msgstr ""
+
+#: devdiggers-framework/templates/layout/dashboard.php:337
+msgid "Contact us for custom development"
+msgstr ""
+
+#: devdiggers-framework/templates/layout/dashboard.php:339
+msgid "Hire Us"
+msgstr ""
+
+#: devdiggers-framework/templates/layout/default.php:13
+msgid ""
+"No specific template found for this section. Please select a valid menu "
+"item."
+msgstr ""
+
+#: devdiggers-framework/templates/layout/field-section-header.php:28
+#: includes/import-wizard.php:452
+msgid "Back"
+msgstr ""
+
+#: devdiggers-framework/templates/layout/field-section.php:47
+#: devdiggers-framework/templates/layout/field-section.php:54
+#: devdiggers-framework/templates/layout/form-section.php:44
+#: devdiggers-framework/templates/layout/form-section.php:51
+msgid "Save"
+msgstr ""
+
+#: devdiggers-framework/templates/layout/form-section.php:34
+msgid "Save Changes"
+msgstr ""
+
+#: devdiggers-framework/templates/layout/sidebar.php:23
+msgid "Toggle Sidebar"
+msgstr ""
+
+#: devdiggers-framework/templates/layout/sidebar.php:34
+msgid "Close Sidebar"
+msgstr ""
+
+#: functions.php:94
+#. translators: %1$s for a opening tag and %2$s for a closing tag
+msgid ""
+"LoyaltyX is activated but not effective. It requires %1$sWooCommerce "
+"Plugin%2$s in order to use its functionalities."
+msgstr ""
+
+#: functions.php:117 includes/admin-dashboard.php:131
+msgid "Configuration"
+msgstr ""
+
+#: functions.php:138 includes/admin/admin-functions.php:62
+msgid "Review"
+msgstr ""
+
+#: helper/dashboard/dashboard-helper.php:281
+#: templates/admin/dashboard/dashboard-template.php:127
+msgid "Today"
+msgstr ""
+
+#: helper/dashboard/dashboard-helper.php:287
+#: templates/admin/dashboard/dashboard-template.php:128
+msgid "This Week"
+msgstr ""
+
+#: helper/dashboard/dashboard-helper.php:293
+#: helper/dashboard/dashboard-helper.php:351
+#: templates/admin/dashboard/dashboard-template.php:130
+msgid "This Month"
+msgstr ""
+
+#: helper/dashboard/dashboard-helper.php:301
+#: templates/admin/dashboard/dashboard-template.php:129
+msgid "Last Week"
+msgstr ""
+
+#: helper/dashboard/dashboard-helper.php:307
+#: templates/admin/dashboard/dashboard-template.php:131
+msgid "Last Month"
+msgstr ""
+
+#: helper/dashboard/dashboard-helper.php:313
+#: templates/admin/dashboard/dashboard-template.php:132
+msgid "Last 3 Months"
+msgstr ""
+
+#: helper/dashboard/dashboard-helper.php:319
+#: templates/admin/dashboard/dashboard-template.php:133
+msgid "Last 6 Months"
+msgstr ""
+
+#: helper/dashboard/dashboard-helper.php:325
+#: templates/admin/dashboard/dashboard-template.php:134
+msgid "Year to Date"
+msgstr ""
+
+#: helper/dashboard/dashboard-helper.php:331
+#: templates/admin/dashboard/dashboard-template.php:135
+msgid "Last Year"
+msgstr ""
+
+#: helper/dashboard/dashboard-helper.php:337
+#: templates/admin/dashboard/dashboard-template.php:136
+msgid "All Time"
+msgstr ""
+
+#: helper/dashboard/dashboard-helper.php:345
+msgid "%s to %s"
+msgstr ""
+
+#: helper/log/log-helper.php:237
+#: templates/admin/logs/logs-list-template.php:148
+msgid "Product: %s"
+msgstr ""
+
+#: helper/log/log-helper.php:242
+#: templates/admin/logs/logs-list-template.php:153
+msgid "Order: %s"
+msgstr ""
+
+#: helper/log/log-helper.php:247
+#: templates/admin/logs/logs-list-template.php:159
+msgid "Coupon: %s"
+msgstr ""
+
+#: helper/reward/reward-helper.php:66
+msgid "Coupon Details"
+msgstr ""
+
+#: helper/reward/reward-helper.php:71
+msgid "Amount"
+msgstr ""
+
+#: helper/reward/reward-helper.php:78
+#: templates/admin/points-rules/points-redeeming/manage-points-redeeming-rule-template.php:379
+#: templates/shortcodes/redeem-points.php:43
+msgid "Minimum Cart Amount"
+msgstr ""
+
+#: helper/reward/reward-helper.php:86
+#: templates/admin/points-rules/points-redeeming/manage-points-redeeming-rule-template.php:391
+#: templates/shortcodes/redeem-points.php:52
+msgid "Maximum Cart Amount"
+msgstr ""
+
+#: helper/reward/reward-helper.php:94 templates/shortcodes/redeem-points.php:79
+msgid "Applicable Products"
+msgstr ""
+
+#: helper/reward/reward-helper.php:113
+#: templates/shortcodes/redeem-points.php:99
+msgid "Applicable Categories"
+msgstr ""
+
+#: helper/reward/reward-helper.php:132
+#: templates/shortcodes/redeem-points.php:263
+msgid "Excluded Products"
+msgstr ""
+
+#: helper/reward/reward-helper.php:151
+#: templates/shortcodes/redeem-points.php:283
+msgid "Excluded Categories"
+msgstr ""
+
+#: helper/reward/reward-helper.php:170
+msgid "Excludes Sale Items"
+msgstr ""
+
+#: helper/reward/reward-helper.php:171 helper/reward/reward-helper.php:241
+#: templates/admin/points-rules/points-redeeming/manage-points-redeeming-rule-template.php:319
+#: templates/shortcodes/redeem-points.php:304
+msgid "Yes"
+msgstr ""
+
+#: helper/reward/reward-helper.php:195
+msgid "Code:"
+msgstr ""
+
+#: helper/reward/reward-helper.php:196
+msgid "Type:"
+msgstr ""
+
+#: helper/reward/reward-helper.php:197
+msgid "Amount:"
+msgstr ""
+
+#: helper/reward/reward-helper.php:198
+msgid "Usage Limit:"
+msgstr ""
+
+#: helper/reward/reward-helper.php:198
+msgid "No limit"
+msgstr ""
+
+#: helper/reward/reward-helper.php:199
+msgid "Expiry Date:"
+msgstr ""
+
+#: helper/reward/reward-helper.php:199 helper/reward/reward-helper.php:592
+msgid "Never"
+msgstr ""
+
+#: helper/reward/reward-helper.php:203
+msgid "Minimum Cart Amount:"
+msgstr ""
+
+#: helper/reward/reward-helper.php:208
+msgid "Maximum Cart Amount:"
+msgstr ""
+
+#: helper/reward/reward-helper.php:213
+msgid "Applicable Products:"
+msgstr ""
+
+#: helper/reward/reward-helper.php:227
+msgid "Applicable Categories:"
+msgstr ""
+
+#: helper/reward/reward-helper.php:241
+msgid "Excludes Sale Items:"
+msgstr ""
+
+#: helper/reward/reward-helper.php:295
+msgid "You do not have sufficient points to redeem this reward."
+msgstr ""
+
+#: helper/reward/reward-helper.php:317
+msgid "Please enter a valid number of points to redeem."
+msgstr ""
+
+#: helper/reward/reward-helper.php:328
+msgid "You must redeem at least %d points."
+msgstr ""
+
+#: helper/reward/reward-helper.php:331
+msgid "You can redeem a maximum of %d points per order."
+msgstr ""
+
+#: helper/reward/reward-helper.php:334
+msgid "You do not have enough points to redeem."
+msgstr ""
+
+#: helper/reward/reward-helper.php:337
+msgid "Invalid points conversion configuration."
+msgstr ""
+
+#: helper/reward/reward-helper.php:343
+msgid "Calculated discount is invalid."
+msgstr ""
+
+#: helper/reward/reward-helper.php:407
+msgid "Redeemed %d %s for %s reward."
+msgstr ""
+
+#: helper/reward/reward-helper.php:412
+msgid "Coupon %s created successfully!%s"
+msgstr ""
+
+#: helper/reward/reward-helper.php:412
+msgid "It will expire in %d days."
+msgstr ""
+
+#: helper/reward/reward-helper.php:419 helper/reward/reward-helper.php:471
+msgid "There was an error creating your coupon."
+msgstr ""
+
+#: helper/reward/reward-helper.php:459
+msgid "Redeemed %d %s for global points conversion."
+msgstr ""
+
+#: helper/reward/reward-helper.php:464
+msgid "Coupon %s created successfully!"
+msgstr ""
+
+#: helper/reward/reward-helper.php:601
+msgid "Apply"
+msgstr ""
+
+#: helper/reward/reward-helper.php:605
+#: includes/email-notification-handler.php:193
+msgid "N/A"
+msgstr ""
+
+#: helper/rule/rule-helper.php:126 helper/rule/rule-helper.php:328
+msgid "Please fill all mandatory fields"
+msgstr ""
+
+#: helper/rule/rule-helper.php:525
+msgid "Choose Rewards"
+msgstr ""
+
+#: helper/rule/rule-helper.php:933
+#. translators: 1: Points label
+msgid "Points awarded for birthday (%s)"
+msgstr ""
+
+#: includes/admin/admin-ajax-functions.php:59
+msgid "Invalid parameters."
+msgstr ""
+
+#: includes/admin/admin-ajax-functions.php:92
+#. translators: %s: added points
+msgid "%s point(s) added successfully"
+msgstr ""
+
+#: includes/admin/admin-ajax-functions.php:103
+#. translators: %s: deducted points
+msgid "%s point(s) deducted successfully"
+msgstr ""
+
+#: includes/admin/admin-ajax-functions.php:106
+msgid "Insufficient points to deduct"
+msgstr ""
+
+#: includes/admin/admin-ajax-functions.php:110
+msgid "Invalid action type"
+msgstr ""
+
+#: includes/admin/admin-ajax-functions.php:114
+msgid "Error processing user: "
+msgstr ""
+
+#: includes/admin/admin-functions.php:62
+#. translators: %s for a tag
+msgid ""
+"If you really like our plugin, please leave us a %s rating, we'll really "
+"appreciate it."
+msgstr ""
+
+#: includes/admin/admin-functions.php:187
+msgid "Birthday Information"
+msgstr ""
+
+#: includes/admin/admin-functions.php:190 includes/global-functions.php:36
+#: includes/global-functions.php:137
+#: templates/admin/configuration/emails-configuration-template.php:89
+msgid "Birthday"
+msgstr ""
+
+#: includes/admin/admin-functions.php:193
+msgid "Enter the user's birthday. This field can only be edited by the admin."
+msgstr ""
+
+#: includes/admin/admin-functions.php:296
+#. translators: %1$d: revoked points and %2$s: points label
+msgid "Refunded items resulted in revocation of %1$d %2$s."
+msgstr ""
+
+#: includes/admin/admin-functions.php:337
+#. translators: %1$s: opening strong tag, %2$s: closing strong tag, %3$s:
+#. opening anchor tag, %4$s: closing anchor tag
+msgid ""
+"Want to take your loyalty program to the next level? %1$sUpgrade to "
+"LoyaltyX Pro%2$s now to unlock advanced features like Referral Program, "
+"Points Expiration, Gamification Tiers, and more! %3$sGet Pro Version "
+"&gt;%4$s"
+msgstr ""
+
+#: includes/admin-dashboard.php:68 includes/admin-dashboard.php:73
+#: includes/admin-dashboard.php:74
+msgid "LoyaltyX"
+msgstr ""
+
+#: includes/admin-dashboard.php:86 includes/admin-dashboard.php:301
+msgid "Users"
+msgstr ""
+
+#: includes/admin-dashboard.php:91 includes/admin-dashboard.php:344
+#: templates/shortcodes/navigation.php:18
+msgid "Logs"
+msgstr ""
+
+#: includes/admin-dashboard.php:96
+msgid "Expiring Points"
+msgstr ""
+
+#: includes/admin-dashboard.php:101
+msgid "Points Rules"
+msgstr ""
+
+#: includes/admin-dashboard.php:106
+#: templates/admin/points-rules/points-earning-template.php:42
+msgid "Points Earning Rules"
+msgstr ""
+
+#: includes/admin-dashboard.php:115
+#: templates/admin/points-rules/points-redeeming-template.php:42
+msgid "Points Redeeming Rules"
+msgstr ""
+
+#: includes/admin-dashboard.php:126
+msgid "Levels & Badges"
+msgstr ""
+
+#: includes/admin-dashboard.php:135
+msgid "General"
+msgstr ""
+
+#: includes/admin-dashboard.php:144
+msgid "Display Messages"
+msgstr ""
+
+#: includes/admin-dashboard.php:153
+msgid "Points Earning"
+msgstr ""
+
+#: includes/admin-dashboard.php:162
+msgid "Points Redeeming"
+msgstr ""
+
+#: includes/admin-dashboard.php:171
+#: templates/admin/configuration/points-expiration-configuration-template.php:29
+msgid "Points Expiration"
+msgstr ""
+
+#: includes/admin-dashboard.php:180
+msgid "Layout"
+msgstr ""
+
+#: includes/admin-dashboard.php:189
+msgid "Emails"
+msgstr ""
+
+#: includes/admin-dashboard.php:198
+msgid "Shortcodes"
+msgstr ""
+
+#: includes/admin-dashboard.php:225
+msgid "Results Per Page"
+msgstr ""
+
+#: includes/admin-dashboard.php:275
+msgid "Advanced User Insights"
+msgstr ""
+
+#: includes/admin-dashboard.php:276
+msgid ""
+"Get deep insights into individual user behavior, points performance, and "
+"revenue impact with detailed analytics and visualizations."
+msgstr ""
+
+#: includes/admin-dashboard.php:278
+msgid "Detailed User Profile with Activity Timeline"
+msgstr ""
+
+#: includes/admin-dashboard.php:279
+msgid "Comprehensive Points Summary Cards (Earned, Available, Redeemed, Expired)"
+msgstr ""
+
+#: includes/admin-dashboard.php:280
+msgid "User Level & Rank Tracking with Progress Indicators"
+msgstr ""
+
+#: includes/admin-dashboard.php:281
+msgid "Revenue Impact Analysis Charts"
+msgstr ""
+
+#: includes/admin-dashboard.php:282
+msgid "Points Performance Timeline Visualization"
+msgstr ""
+
+#: includes/admin-dashboard.php:283
+msgid "Earning Sources Breakdown by Activity Type"
+msgstr ""
+
+#: includes/admin-dashboard.php:284
+msgid "Recent Activities and Transactions History"
+msgstr ""
+
+#: includes/admin-dashboard.php:285
+msgid "Points Expiration Alerts and Tracking"
+msgstr ""
+
+#: includes/admin-dashboard.php:286
+msgid "Quick Actions for User Management"
+msgstr ""
+
+#: includes/admin-dashboard.php:287
+msgid "Date Range Filtering for Custom Analysis Periods"
+msgstr ""
+
+#: includes/admin-dashboard.php:309
+#: templates/admin/points-rules/points-earning-template.php:50
+#: templates/admin/points-rules/points-redeeming-template.php:50
+msgid "Add New"
+msgstr ""
+
+#: includes/admin-dashboard.php:312
+msgid "Manual Adjustment"
+msgstr ""
+
+#: includes/admin-dashboard.php:313
+msgid "Import"
+msgstr ""
+
+#: includes/admin-dashboard.php:316
+msgid "Export"
+msgstr ""
+
+#: includes/admin-dashboard.php:326 includes/admin-dashboard.php:352
+#: templates/admin/points-rules/points-earning-template.php:61
+#: templates/admin/points-rules/points-redeeming-template.php:61
+msgid "Search"
+msgstr ""
+
+#: includes/admin-dashboard.php:368
+msgid "Advanced Points Expiration Management"
+msgstr ""
+
+#: includes/admin-dashboard.php:369
+msgid ""
+"Proactively manage expiring points to prevent revenue loss and encourage "
+"timely redemptions."
+msgstr ""
+
+#: includes/admin-dashboard.php:371
+msgid "Comprehensive Expiring Points Dashboard with Real-time Tracking"
+msgstr ""
+
+#: includes/admin-dashboard.php:372
+msgid "Advanced Filtering by Status, Date Range, and Specific Users"
+msgstr ""
+
+#: includes/admin-dashboard.php:373
+msgid "Points Expiration Alerts and Notifications System"
+msgstr ""
+
+#: includes/admin-dashboard.php:374
+msgid "Detailed Points History with Earned vs Used Breakdown"
+msgstr ""
+
+#: includes/admin-dashboard.php:375
+msgid "Automated Expiration Reminders via Email"
+msgstr ""
+
+#: includes/admin-dashboard.php:400
+msgid "Advanced Gamification"
+msgstr ""
+
+#: includes/admin-dashboard.php:401
+msgid ""
+"Create engaging user levels and badges to gamify your loyalty program and "
+"increase customer retention."
+msgstr ""
+
+#: includes/admin-dashboard.php:403
+msgid "Create Unlimited User Levels with Custom Point Thresholds"
+msgstr ""
+
+#: includes/admin-dashboard.php:404
+msgid "Design Custom Badges for Each Level Achievement"
+msgstr ""
+
+#: includes/admin-dashboard.php:405
+msgid "Track User Progress and Level Advancement"
+msgstr ""
+
+#: includes/admin-dashboard.php:406
+msgid "View Users Reached Each Level with Detailed Statistics"
+msgstr ""
+
+#: includes/admin-dashboard.php:407
+msgid "Automated Level Assignment Based on Points Earned"
+msgstr ""
+
+#: includes/admin-dashboard.php:408
+msgid "Visual Level Progression Indicators for Users"
+msgstr ""
+
+#: includes/admin-dashboard.php:409
+msgid "Bulk Level Management (Activate, Deactivate, Delete)"
+msgstr ""
+
+#: includes/admin-dashboard.php:410
+msgid "Level-Based User Segmentation and Filtering"
+msgstr ""
+
+#: includes/admin-dashboard.php:411
+msgid "Enhanced User Engagement Through Gamification"
+msgstr ""
+
+#: includes/admin-dashboard.php:533
+msgid "No rows imported."
+msgstr ""
+
+#: includes/admin-dashboard.php:534
+msgid "All rows imported."
+msgstr ""
+
+#: includes/admin-dashboard.php:535
+msgid "Processing import..."
+msgstr ""
+
+#: includes/admin-dashboard.php:536
+msgid "Import error occurred"
+msgstr ""
+
+#: includes/admin-dashboard.php:537
+msgid "Please map at least one of ID, Username, or Email to identify users."
+msgstr ""
+
+#: includes/admin-dashboard.php:538
+msgid "Please map the Points field."
+msgstr ""
+
+#: includes/admin-dashboard.php:539
+msgid "Unknown error occurred"
+msgstr ""
+
+#: includes/admin-dashboard.php:540
+msgid "AJAX error:"
+msgstr ""
+
+#: includes/admin-dashboard.php:555
+#: templates/admin/manual-adjustment/manual-adjustment-template.php:63
+msgid "Processing points adjustment..."
+msgstr ""
+
+#: includes/admin-dashboard.php:556
+msgid "Points adjustment completed successfully."
+msgstr ""
+
+#: includes/admin-dashboard.php:557
+msgid "Adjustment error occurred"
+msgstr ""
+
+#: includes/admin-dashboard.php:558
+#: templates/admin/manual-adjustment/manual-adjustment-template.php:61
+msgid "Please select at least one user."
+msgstr ""
+
+#: includes/admin-dashboard.php:559
+msgid "Please enter valid points amount."
+msgstr ""
+
+#: includes/admin-dashboard.php:560
+msgid "No users found. Please try again."
+msgstr ""
+
+#: includes/common/common-functions.php:156
+#. translators: %1$d: points, %2$s: points label
+msgid "Earned %1$d %2$s for this purchase."
+msgstr ""
+
+#: includes/common/common-functions.php:162
+msgid "Customer have earned %d %s for this purchase."
+msgstr ""
+
+#: includes/common/common-functions.php:182
+#: includes/common/common-functions.php:189
+#. translators: %1$d: points, %2$s: points label, %3$s: order status
+msgid "Revocation of %1$d %2$s due to order status %3$s."
+msgstr ""
+
+#: includes/email-notification-handler.php:33
+#: includes/email-notification-handler.php:34
+#: includes/email-notification-handler.php:35
+#: includes/email-notification-handler.php:53
+#: includes/email-notification-handler.php:57
+msgid "LoyaltyX Notification"
+msgstr ""
+
+#: includes/email-notification-handler.php:36
+msgid ""
+"This email is sent to customers when their reward points balance changes, "
+"including earning, redeeming, or expiring points."
+msgstr ""
+
+#: includes/email-notification-handler.php:40
+msgid "Thank you for being a valued member of our rewards program!"
+msgstr ""
+
+#: includes/email-notification-handler.php:156
+#. translators: %s: list of placeholders
+msgid "Available placeholders: %s"
+msgstr ""
+
+#: includes/email-notification-handler.php:159
+#: templates/admin/configuration/display-messages-configuration-template.php:37
+#: templates/admin/configuration/display-messages-configuration-template.php:124
+#: templates/admin/configuration/display-messages-configuration-template.php:164
+#: templates/admin/configuration/display-messages-configuration-template.php:204
+#: templates/admin/configuration/display-messages-configuration-template.php:243
+#: templates/admin/configuration/display-messages-configuration-template.php:311
+#: templates/admin/configuration/display-messages-configuration-template.php:391
+#: templates/admin/configuration/general-configuration-template.php:35
+#: templates/admin/configuration/general-configuration-template.php:115
+#: templates/admin/configuration/points-expiration-configuration-template.php:36
+msgid "Enable/Disable"
+msgstr ""
+
+#: includes/email-notification-handler.php:161
+msgid "Enable this email notification"
+msgstr ""
+
+#: includes/email-notification-handler.php:165
+msgid "Recipient(s)"
+msgstr ""
+
+#: includes/email-notification-handler.php:168
+#. translators: %s: WP admin email
+msgid "Enter recipients (comma separated) for this email. Defaults to %s."
+msgstr ""
+
+#: includes/email-notification-handler.php:174
+#: templates/admin/configuration/emails-configuration-template.php:44
+#: templates/admin/configuration/emails-configuration-template.php:151
+#: templates/admin/configuration/emails-configuration-template.php:187
+#: templates/admin/configuration/emails-configuration-template.php:226
+#: templates/admin/configuration/emails-configuration-template.php:269
+#: templates/admin/configuration/emails-configuration-template.php:312
+msgid "Subject"
+msgstr ""
+
+#: includes/email-notification-handler.php:182
+msgid "Email heading"
+msgstr ""
+
+#: includes/email-notification-handler.php:190
+msgid "Additional content"
+msgstr ""
+
+#: includes/email-notification-handler.php:191
+msgid "Text to appear below the main email content."
+msgstr ""
+
+#: includes/email-notification-handler.php:199
+msgid "Email type"
+msgstr ""
+
+#: includes/email-notification-handler.php:201
+msgid "Choose which format of email to send."
+msgstr ""
+
+#: includes/file-handler.php:95
+#. translators: %1$s: points earning icon, %2$s: opening strong tag, %3$s:
+#. closing strong tag
+msgid ""
+"%1$s Welcome to our loyalty program! Earn %2$s{points_value}%3$s "
+"{points_label} for creating your account and unlock exclusive rewards."
+msgstr ""
+
+#: includes/file-handler.php:101
+#. translators: %1$s: points earning icon, %2$s: opening strong tag, %3$s:
+#. closing strong tag
+msgid "%1$s Earn %2$s{points_value}%3$s {points_label} with this purchase!"
+msgstr ""
+
+#: includes/file-handler.php:107
+#. translators: %1$s: points earning icon, %2$s: opening strong tag, %3$s:
+#. closing strong tag
+msgid "%1$s Earn %2$s{points_value}%3$s {points_label}"
+msgstr ""
+
+#: includes/file-handler.php:114
+#. translators: %1$s: points earning icon, %2$s: opening strong tag, %3$s:
+#. closing strong tag
+msgid "%1$s You'll earn %2$s{points_value}%3$s {points_label} for this order!"
+msgstr ""
+
+#: includes/file-handler.php:120
+#. translators: %1$s: points redeeming icon, %2$s: opening span tag, %3$s:
+#. opening strong tag, %4$s: closing strong tag, %5$s: closing span tag
+msgid ""
+"%1$s %2$sGood news! Your %3$s{user_available_points}%4$s {points_label} can "
+"be redeemed for instant savings — {choose_rewards_link}.%5$s"
+msgstr ""
+
+#: includes/file-handler.php:128
+#. translators: %1$s: points earning icon, %2$s: opening strong tag, %3$s:
+#. closing strong tag
+msgid "%1$s Complete your order now to earn %2$s{points_value}%3$s {points_label}!"
+msgstr ""
+
+#: includes/file-handler.php:134
+#. translators: %1$s: points redeeming icon, %2$s: opening strong tag, %3$s:
+#. closing strong tag
+msgid ""
+"%1$s You still have %2$s{user_available_points}%3$s {points_label} "
+"available! Redeem them now for instant savings before placing your order — "
+"{choose_rewards_link}."
+msgstr ""
+
+#: includes/file-handler.php:141
+#. translators: %1$s: points earning icon, %2$s: opening strong tag, %3$s:
+#. closing strong tag
+msgid ""
+"%1$s Congratulations! You've earned %2$s{points_value}%3$s {points_label} "
+"for your purchase."
+msgstr ""
+
+#: includes/file-handler.php:147
+msgid "placing an order on our store"
+msgstr ""
+
+#: includes/file-handler.php:148
+msgid "referring a friend to our store"
+msgstr ""
+
+#: includes/file-handler.php:149
+msgid "celebrating your birthday with us"
+msgstr ""
+
+#: includes/file-handler.php:150
+msgid "leaving a valuable review on our product"
+msgstr ""
+
+#: includes/file-handler.php:151
+msgid "creating a new account"
+msgstr ""
+
+#: includes/file-handler.php:152
+msgid "reaching a new level"
+msgstr ""
+
+#: includes/file-handler.php:153
+msgid "logging in daily to engage with our store"
+msgstr ""
+
+#: includes/file-handler.php:223
+msgid "Points and Rewards"
+msgstr ""
+
+#: includes/front/front-ajax-functions.php:74
+msgid "Table rows fetched!"
+msgstr ""
+
+#: includes/front/front-ajax-functions.php:80
+msgid "Arguments are missing."
+msgstr ""
+
+#: includes/front/front-ajax-functions.php:116
+msgid "Points earning message fetched!"
+msgstr ""
+
+#: includes/front/front-ajax-functions.php:122
+msgid "Variation ID not exists!"
+msgstr ""
+
+#: includes/front/front-functions.php:169
+msgid "Copied"
+msgstr ""
+
+#: includes/global-functions.php:22
+#: templates/admin/logs/logs-list-template.php:269
+msgid "Manual Adjustment by Admin"
+msgstr ""
+
+#: includes/global-functions.php:23
+#: templates/admin/configuration/emails-configuration-template.php:71
+#: templates/admin/logs/logs-list-template.php:270
+msgid "Order Completion"
+msgstr ""
+
+#: includes/global-functions.php:24
+#: templates/admin/logs/logs-list-template.php:271
+msgid "Order Refunded"
+msgstr ""
+
+#: includes/global-functions.php:25
+#: templates/admin/logs/logs-list-template.php:272
+msgid "Order Cancelled"
+msgstr ""
+
+#: includes/global-functions.php:26
+#: templates/admin/logs/logs-list-template.php:273
+msgid "Order Failed"
+msgstr ""
+
+#: includes/global-functions.php:27
+msgid "Points Expired"
+msgstr ""
+
+#: includes/global-functions.php:30 includes/global-functions.php:107
+msgid "Purchase Amount"
+msgstr ""
+
+#: includes/global-functions.php:31 includes/global-functions.php:112
+msgid "Product Purchase"
+msgstr ""
+
+#: includes/global-functions.php:32 includes/global-functions.php:117
+#: templates/admin/configuration/emails-configuration-template.php:80
+msgid "Referral"
+msgstr ""
+
+#: includes/global-functions.php:33 includes/global-functions.php:122
+msgid "Signup"
+msgstr ""
+
+#: includes/global-functions.php:34 includes/global-functions.php:127
+msgid "Review Submission"
+msgstr ""
+
+#: includes/global-functions.php:35 includes/global-functions.php:132
+#: templates/admin/configuration/emails-configuration-template.php:125
+msgid "Daily Login"
+msgstr ""
+
+#: includes/global-functions.php:37 includes/global-functions.php:142
+msgid "Level-Up Points"
+msgstr ""
+
+#: includes/global-functions.php:38
+#: templates/admin/configuration/emails-configuration-template.php:116
+msgid "Level-Up"
+msgstr ""
+
+#: includes/global-functions.php:39 includes/global-functions.php:159
+#: templates/admin/configuration/points-redeeming-configuration-template.php:36
+#: templates/shortcodes/redeem-points.php:231
+#: templates/shortcodes/redeem-points.php:235
+msgid "Points Conversion"
+msgstr ""
+
+#: includes/global-functions.php:40 includes/global-functions.php:164
+msgid "Fixed Discount"
+msgstr ""
+
+#: includes/global-functions.php:41 includes/global-functions.php:170
+msgid "Percentage Discount"
+msgstr ""
+
+#: includes/global-functions.php:42 includes/global-functions.php:175
+msgid "Buy X Get Y"
+msgstr ""
+
+#: includes/global-functions.php:43 includes/global-functions.php:180
+msgid "Bundle Reward"
+msgstr ""
+
+#: includes/global-functions.php:44 includes/global-functions.php:185
+msgid "Free Shipping"
+msgstr ""
+
+#: includes/global-functions.php:45 includes/global-functions.php:190
+msgid "Free Product"
+msgstr ""
+
+#: includes/global-functions.php:46
+msgid "Expired"
+msgstr ""
+
+#: includes/global-functions.php:47
+msgid "Redeemed"
+msgstr ""
+
+#: includes/global-functions.php:48
+msgid "Imported via CSV"
+msgstr ""
+
+#: includes/global-functions.php:80
+msgid "Copy"
+msgstr ""
+
+#: includes/global-functions.php:108
+msgid "Points earned based on the order total."
+msgstr ""
+
+#: includes/global-functions.php:113
+msgid "Points earned for purchasing specific products."
+msgstr ""
+
+#: includes/global-functions.php:118
+msgid "Points awarded for referring others."
+msgstr ""
+
+#: includes/global-functions.php:123
+msgid "Points for creating a new account."
+msgstr ""
+
+#: includes/global-functions.php:128
+msgid "Points for submitting a product review."
+msgstr ""
+
+#: includes/global-functions.php:133
+msgid "Earn by logging in every day and claiming points."
+msgstr ""
+
+#: includes/global-functions.php:138
+msgid "Points awarded on customer's birthday."
+msgstr ""
+
+#: includes/global-functions.php:143
+msgid "Additional points awarded when a customer reaches a new loyalty level."
+msgstr ""
+
+#: includes/global-functions.php:160
+msgid ""
+"Allow customers to convert any number of points into coupon value based on "
+"the set ratio."
+msgstr ""
+
+#: includes/global-functions.php:166
+#. translators: %s: coupon value
+msgid "Preset rewards like 500 points = %s coupon."
+msgstr ""
+
+#: includes/global-functions.php:171
+msgid "Redeem points for a percentage discount on the cart total."
+msgstr ""
+
+#: includes/global-functions.php:176
+msgid ""
+"Redeem points to buy specific product(s) and get other product(s) for free "
+"or discounted."
+msgstr ""
+
+#: includes/global-functions.php:181
+msgid "Redeem points to get product bundles at a fixed points cost."
+msgstr ""
+
+#: includes/global-functions.php:186
+msgid "Redeem points to get free shipping on the order."
+msgstr ""
+
+#: includes/global-functions.php:191
+msgid "Redeem points to receive specific product for free."
+msgstr ""
+
+#: includes/import-wizard.php:59
+msgid "No data."
+msgstr ""
+
+#: includes/import-wizard.php:95
+msgid "User not found"
+msgstr ""
+
+#: includes/import-wizard.php:107
+msgid "Invalid points value"
+msgstr ""
+
+#: includes/import-wizard.php:125
+msgid "Points added"
+msgstr ""
+
+#: includes/import-wizard.php:130
+msgid "Points subtracted"
+msgstr ""
+
+#: includes/import-wizard.php:137
+msgid "Points overridden (added)"
+msgstr ""
+
+#: includes/import-wizard.php:141
+msgid "Points overridden (subtracted)"
+msgstr ""
+
+#: includes/import-wizard.php:143
+msgid "Points already match"
+msgstr ""
+
+#: includes/import-wizard.php:151
+msgid "Unknown action"
+msgstr ""
+
+#: includes/import-wizard.php:197
+msgid "Import Error"
+msgstr ""
+
+#: includes/import-wizard.php:199
+#: templates/admin/manual-adjustment/manual-adjustment-template.php:96
+msgid "Try Again"
+msgstr ""
+
+#: includes/import-wizard.php:217
+msgid "Row"
+msgstr ""
+
+#: includes/import-wizard.php:220
+msgid "User ID"
+msgstr ""
+
+#: includes/import-wizard.php:237
+msgid "Import CSV Summary"
+msgstr ""
+
+#: includes/import-wizard.php:241
+msgid "rows"
+msgstr ""
+
+#: includes/import-wizard.php:241
+msgid "columns"
+msgstr ""
+
+#: includes/import-wizard.php:245
+msgid "Total rows in file"
+msgstr ""
+
+#: includes/import-wizard.php:249
+msgid "Duplicated rows in file"
+msgstr ""
+
+#: includes/import-wizard.php:253
+msgid "Imported to the system"
+msgstr ""
+
+#: includes/import-wizard.php:258
+msgid "Not Imported"
+msgstr ""
+
+#: includes/import-wizard.php:264
+msgid "Total rows imported"
+msgstr ""
+
+#: includes/import-wizard.php:268
+#: templates/admin/manual-adjustment/manual-adjustment-template.php:164
+msgid "Done"
+msgstr ""
+
+#: includes/import-wizard.php:277
+msgid "Select File"
+msgstr ""
+
+#: includes/import-wizard.php:281
+msgid "Mapping"
+msgstr ""
+
+#: includes/import-wizard.php:285
+msgid "Data Import"
+msgstr ""
+
+#: includes/import-wizard.php:291
+msgid "Upload a CSV file"
+msgstr ""
+
+#: includes/import-wizard.php:292
+msgid "Make sure file includes user ID, email, and points data"
+msgstr ""
+
+#: includes/import-wizard.php:310
+msgid "Drop a file or click to browse"
+msgstr ""
+
+#: includes/import-wizard.php:311
+msgid "CSV files of any size are supported with batch processing"
+msgstr ""
+
+#: includes/import-wizard.php:317
+msgid "Download a sample CSV file"
+msgstr ""
+
+#: includes/import-wizard.php:321
+msgid "Cancel"
+msgstr ""
+
+#: includes/import-wizard.php:322
+msgid "Continue"
+msgstr ""
+
+#: includes/import-wizard.php:327
+msgid "CSV Fields Mapping"
+msgstr ""
+
+#: includes/import-wizard.php:328
+msgid ""
+"Map columns from imported CSV to the default fields required for points. "
+"Not required columns could be skipped."
+msgstr ""
+
+#: includes/import-wizard.php:332
+msgid "User Identification:"
+msgstr ""
+
+#: includes/import-wizard.php:333
+msgid ""
+"You need to map at least one of ID, Username, or Email to identify users. "
+"Points field is required."
+msgstr ""
+
+#: includes/import-wizard.php:340
+msgid "Fields"
+msgstr ""
+
+#: includes/import-wizard.php:341
+msgid "CSV Column"
+msgstr ""
+
+#: includes/import-wizard.php:342
+msgid "CSV Example Data"
+msgstr ""
+
+#: includes/import-wizard.php:350
+#: templates/admin/logs/logs-list-template.php:223
+msgid "ID"
+msgstr ""
+
+#: includes/import-wizard.php:356
+msgid "Username"
+msgstr ""
+
+#: includes/import-wizard.php:362
+#: templates/admin/users/users-list-template.php:268
+msgid "Email"
+msgstr ""
+
+#: includes/import-wizard.php:368
+#: templates/admin/configuration/points-earning-configuration-template.php:54
+#: templates/admin/configuration/points-redeeming-configuration-template.php:43
+#: templates/admin/dashboard/dashboard-template.php:74
+#: templates/admin/logs/logs-list-template.php:225
+#: templates/admin/points-rules/points-earning/manage-points-earning-rule-template.php:259
+#: templates/admin/points-rules/points-redeeming/manage-points-redeeming-rule-template.php:239
+#: templates/shortcodes/logs-table.php:24
+msgid "Points"
+msgstr ""
+
+#: includes/import-wizard.php:373
+#: templates/admin/logs/logs-list-template.php:227
+#: templates/admin/manual-adjustment/manual-adjustment-template.php:277
+#: templates/shortcodes/logs-table.php:25
+msgid "Description"
+msgstr ""
+
+#: includes/import-wizard.php:389
+msgid "at least one required"
+msgstr ""
+
+#: includes/import-wizard.php:396
+msgid "Select column"
+msgstr ""
+
+#: includes/import-wizard.php:409
+msgid "Points Action"
+msgstr ""
+
+#: includes/import-wizard.php:416
+msgid "Add to existing points"
+msgstr ""
+
+#: includes/import-wizard.php:421
+msgid "Subtract from existing points"
+msgstr ""
+
+#: includes/import-wizard.php:426
+msgid "Override points (set to value)"
+msgstr ""
+
+#: includes/import-wizard.php:447
+msgid "Manual Description (if not in CSV):"
+msgstr ""
+
+#: includes/import-wizard.php:448
+msgid "Enter description for all rows if not mapped"
+msgstr ""
+
+#: includes/import-wizard.php:453 includes/import-wizard.php:458
+msgid "Import Points"
+msgstr ""
+
+#: includes/import-wizard.php:459
+msgid "Processing your import..."
+msgstr ""
+
+#: templates/admin/configuration/display-messages-configuration-template.php:26
+msgid ""
+"You can use placeholders for dynamic values: %1$s %2$s[[points_value]]:%3$s "
+"For number of points earned. %1$s %2$s[[points_label]]:%3$s For points "
+"label. %1$s %2$s[[user_available_points]]:%3$s For user available points. "
+"%1$s %2$s[[choose_rewards_link]]:%3$s For choose rewards link. %1$s %2$s"
+msgstr ""
+
+#: templates/admin/configuration/display-messages-configuration-template.php:31
+#: templates/admin/configuration/general-configuration-template.php:29
+msgid "Global Settings"
+msgstr ""
+
+#: templates/admin/configuration/display-messages-configuration-template.php:32
+#: templates/admin/configuration/general-configuration-template.php:30
+msgid "Configure some global settings to use the plugin."
+msgstr ""
+
+#: templates/admin/configuration/display-messages-configuration-template.php:38
+msgid "Enable Display Messages"
+msgstr ""
+
+#: templates/admin/configuration/display-messages-configuration-template.php:39
+msgid "This allows the display messages functionality to be used on the frontend."
+msgstr ""
+
+#: templates/admin/configuration/display-messages-configuration-template.php:45
+msgid "Point Singular Label"
+msgstr ""
+
+#: templates/admin/configuration/display-messages-configuration-template.php:46
+msgid "Singular label replacing \"Point\"."
+msgstr ""
+
+#: templates/admin/configuration/display-messages-configuration-template.php:52
+msgid "Point Plural Label"
+msgstr ""
+
+#: templates/admin/configuration/display-messages-configuration-template.php:53
+msgid "Plural label replacing \"Point\"."
+msgstr ""
+
+#: templates/admin/configuration/display-messages-configuration-template.php:61
+msgid "Message Styling"
+msgstr ""
+
+#: templates/admin/configuration/display-messages-configuration-template.php:62
+msgid ""
+"Customize the appearance of your points messages across various positions "
+"on your store. Use this section to set the background, text color, padding, "
+"border radius, and other visual aspects of the messages."
+msgstr ""
+
+#: templates/admin/configuration/display-messages-configuration-template.php:67
+#: templates/admin/configuration/layout-configuration-template.php:144
+msgid "Text Color"
+msgstr ""
+
+#: templates/admin/configuration/display-messages-configuration-template.php:68
+msgid "Set the text color for the points message."
+msgstr ""
+
+#: templates/admin/configuration/display-messages-configuration-template.php:74
+#: templates/admin/configuration/layout-configuration-template.php:130
+msgid "Background Color"
+msgstr ""
+
+#: templates/admin/configuration/display-messages-configuration-template.php:75
+msgid "Set the background color of the points message."
+msgstr ""
+
+#: templates/admin/configuration/display-messages-configuration-template.php:81
+#: templates/admin/configuration/layout-configuration-template.php:137
+msgid "Border Color"
+msgstr ""
+
+#: templates/admin/configuration/display-messages-configuration-template.php:82
+msgid "Set the border color of the points message."
+msgstr ""
+
+#: templates/admin/configuration/display-messages-configuration-template.php:88
+msgid "Font Size"
+msgstr ""
+
+#: templates/admin/configuration/display-messages-configuration-template.php:89
+msgid "Define the font size for the points message text (in pixels)."
+msgstr ""
+
+#: templates/admin/configuration/display-messages-configuration-template.php:95
+msgid "Padding"
+msgstr ""
+
+#: templates/admin/configuration/display-messages-configuration-template.php:96
+msgid "Enter the inner spacing of the points message box (in pixels)."
+msgstr ""
+
+#: templates/admin/configuration/display-messages-configuration-template.php:102
+msgid "Margin"
+msgstr ""
+
+#: templates/admin/configuration/display-messages-configuration-template.php:103
+msgid "Enter the outer spacing of the points message box (in pixels)."
+msgstr ""
+
+#: templates/admin/configuration/display-messages-configuration-template.php:109
+msgid "Border Radius"
+msgstr ""
+
+#: templates/admin/configuration/display-messages-configuration-template.php:110
+msgid "Add rounded corners to the message box (in pixels)."
+msgstr ""
+
+#: templates/admin/configuration/display-messages-configuration-template.php:118
+msgid "Message in My Accounts Page"
+msgstr ""
+
+#: templates/admin/configuration/display-messages-configuration-template.php:119
+msgid ""
+"Configure the message that displays on the my accounts page, showing "
+"customers the points they can earn for signing up or completing "
+"account-related actions."
+msgstr ""
+
+#: templates/admin/configuration/display-messages-configuration-template.php:125
+msgid "Enable Points Message on My Accounts Page"
+msgstr ""
+
+#: templates/admin/configuration/display-messages-configuration-template.php:126
+msgid "Enable to show the points-earning message on the my accounts page."
+msgstr ""
+
+#: templates/admin/configuration/display-messages-configuration-template.php:132
+#: templates/admin/configuration/display-messages-configuration-template.php:172
+#: templates/admin/configuration/display-messages-configuration-template.php:212
+#: templates/admin/configuration/display-messages-configuration-template.php:251
+#: templates/admin/configuration/display-messages-configuration-template.php:319
+#: templates/admin/configuration/display-messages-configuration-template.php:399
+msgid "Points Message"
+msgstr ""
+
+#: templates/admin/configuration/display-messages-configuration-template.php:133
+#: templates/admin/configuration/display-messages-configuration-template.php:173
+#: templates/admin/configuration/display-messages-configuration-template.php:213
+#: templates/admin/configuration/display-messages-configuration-template.php:252
+#: templates/admin/configuration/display-messages-configuration-template.php:320
+#: templates/admin/configuration/display-messages-configuration-template.php:400
+msgid "Enter the message text to display to customers. %s"
+msgstr ""
+
+#: templates/admin/configuration/display-messages-configuration-template.php:141
+#: templates/admin/configuration/display-messages-configuration-template.php:181
+#: templates/admin/configuration/display-messages-configuration-template.php:221
+#: templates/admin/configuration/display-messages-configuration-template.php:260
+#: templates/admin/configuration/display-messages-configuration-template.php:290
+#: templates/admin/configuration/display-messages-configuration-template.php:328
+#: templates/admin/configuration/display-messages-configuration-template.php:364
+#: templates/admin/configuration/display-messages-configuration-template.php:408
+msgid "Display Position"
+msgstr ""
+
+#: templates/admin/configuration/display-messages-configuration-template.php:142
+msgid "Choose a position where the message will appear on the my accounts page."
+msgstr ""
+
+#: templates/admin/configuration/display-messages-configuration-template.php:146
+msgid "Before Login/Registration Form (Default)"
+msgstr ""
+
+#: templates/admin/configuration/display-messages-configuration-template.php:147
+msgid "After Login/Registration Form"
+msgstr ""
+
+#: templates/admin/configuration/display-messages-configuration-template.php:148
+msgid "Login Form Start"
+msgstr ""
+
+#: templates/admin/configuration/display-messages-configuration-template.php:149
+msgid "Login Form End"
+msgstr ""
+
+#: templates/admin/configuration/display-messages-configuration-template.php:150
+msgid "Registration Form Start"
+msgstr ""
+
+#: templates/admin/configuration/display-messages-configuration-template.php:151
+msgid "Registration Form End"
+msgstr ""
+
+#: templates/admin/configuration/display-messages-configuration-template.php:158
+msgid "Message in Product Page"
+msgstr ""
+
+#: templates/admin/configuration/display-messages-configuration-template.php:159
+msgid ""
+"Configure the message that displays on product pages, showing customers the "
+"points they can earn for purchasing a specific product."
+msgstr ""
+
+#: templates/admin/configuration/display-messages-configuration-template.php:165
+msgid "Enable Points Message on Product Page"
+msgstr ""
+
+#: templates/admin/configuration/display-messages-configuration-template.php:166
+msgid "Enable to show the points-earning message on product pages."
+msgstr ""
+
+#: templates/admin/configuration/display-messages-configuration-template.php:182
+#: templates/admin/configuration/display-messages-configuration-template.php:222
+#: templates/admin/configuration/display-messages-configuration-template.php:261
+#: templates/admin/configuration/display-messages-configuration-template.php:329
+msgid "Choose a position where the message will appear on the product page."
+msgstr ""
+
+#: templates/admin/configuration/display-messages-configuration-template.php:186
+#: templates/admin/configuration/display-messages-configuration-template.php:226
+msgid "Before Add to Cart Button (Default)"
+msgstr ""
+
+#: templates/admin/configuration/display-messages-configuration-template.php:187
+msgid "After Add To Cart Button"
+msgstr ""
+
+#: templates/admin/configuration/display-messages-configuration-template.php:188
+msgid "After Product Image"
+msgstr ""
+
+#: templates/admin/configuration/display-messages-configuration-template.php:189
+msgid "After Product Title"
+msgstr ""
+
+#: templates/admin/configuration/display-messages-configuration-template.php:190
+msgid "Before Product Title"
+msgstr ""
+
+#: templates/admin/configuration/display-messages-configuration-template.php:191
+msgid "Before Tab Information"
+msgstr ""
+
+#: templates/admin/configuration/display-messages-configuration-template.php:198
+msgid "Message in Shop Page"
+msgstr ""
+
+#: templates/admin/configuration/display-messages-configuration-template.php:199
+msgid ""
+"Configure the message that displays on the shop/category pages, showing "
+"customers the points they can earn for products displayed in the shop grid."
+msgstr ""
+
+#: templates/admin/configuration/display-messages-configuration-template.php:205
+msgid "Enable Points Message on Shop Page"
+msgstr ""
+
+#: templates/admin/configuration/display-messages-configuration-template.php:206
+msgid ""
+"Enable to show the points earning message below each product listing on the "
+"shop/category page."
+msgstr ""
+
+#: templates/admin/configuration/display-messages-configuration-template.php:227
+msgid "After Add to Cart Button"
+msgstr ""
+
+#: templates/admin/configuration/display-messages-configuration-template.php:228
+msgid "After the Product Title and Before the Price"
+msgstr ""
+
+#: templates/admin/configuration/display-messages-configuration-template.php:229
+msgid "Before the Product Title"
+msgstr ""
+
+#: templates/admin/configuration/display-messages-configuration-template.php:230
+msgid "Before the Product Wrapper Starts"
+msgstr ""
+
+#: templates/admin/configuration/display-messages-configuration-template.php:237
+msgid "Message in Cart Page"
+msgstr ""
+
+#: templates/admin/configuration/display-messages-configuration-template.php:238
+msgid ""
+"Configure the message displayed on the cart page, summarizing the points "
+"customers can earn for their current cart contents."
+msgstr ""
+
+#: templates/admin/configuration/display-messages-configuration-template.php:244
+msgid "Enable Points Message on Cart Page"
+msgstr ""
+
+#: templates/admin/configuration/display-messages-configuration-template.php:245
+msgid "Enable to show the points earning message in the cart summary."
+msgstr ""
+
+#: templates/admin/configuration/display-messages-configuration-template.php:265
+#: templates/admin/configuration/display-messages-configuration-template.php:295
+msgid "Before the Cart Table (Default)"
+msgstr ""
+
+#: templates/admin/configuration/display-messages-configuration-template.php:266
+#: templates/admin/configuration/display-messages-configuration-template.php:296
+msgid "Before the Cart Wrapper Starts"
+msgstr ""
+
+#: templates/admin/configuration/display-messages-configuration-template.php:267
+#: templates/admin/configuration/display-messages-configuration-template.php:297
+msgid "After the Cart Table"
+msgstr ""
+
+#: templates/admin/configuration/display-messages-configuration-template.php:268
+#: templates/admin/configuration/display-messages-configuration-template.php:298
+msgid "After the Entire Cart Section"
+msgstr ""
+
+#: templates/admin/configuration/display-messages-configuration-template.php:273
+#: templates/admin/configuration/display-messages-configuration-template.php:347
+msgid "Enable Redeem Message"
+msgstr ""
+
+#: templates/admin/configuration/display-messages-configuration-template.php:274
+msgid "Enable Points Redeem Message on Cart Page"
+msgstr ""
+
+#: templates/admin/configuration/display-messages-configuration-template.php:275
+msgid "Show the points redeeming message in the cart summary."
+msgstr ""
+
+#: templates/admin/configuration/display-messages-configuration-template.php:281
+#: templates/admin/configuration/display-messages-configuration-template.php:355
+msgid "Points Redeem Message"
+msgstr ""
+
+#: templates/admin/configuration/display-messages-configuration-template.php:282
+#: templates/admin/configuration/display-messages-configuration-template.php:356
+msgid "Message for points customers can redeem. %s"
+msgstr ""
+
+#: templates/admin/configuration/display-messages-configuration-template.php:291
+msgid "Choose a position where the messages will appear on the cart page."
+msgstr ""
+
+#: templates/admin/configuration/display-messages-configuration-template.php:305
+msgid "Message in Checkout Page"
+msgstr ""
+
+#: templates/admin/configuration/display-messages-configuration-template.php:306
+msgid ""
+"Configure the message displayed on the checkout page, reminding customers "
+"about points they'll earn for completing their order."
+msgstr ""
+
+#: templates/admin/configuration/display-messages-configuration-template.php:312
+msgid "Enable Points Message on Checkout Page"
+msgstr ""
+
+#: templates/admin/configuration/display-messages-configuration-template.php:313
+msgid "Enable to show the points earning message before placing an order."
+msgstr ""
+
+#: templates/admin/configuration/display-messages-configuration-template.php:333
+msgid "Displays Content Before The Checkout Form Begins. (Default)"
+msgstr ""
+
+#: templates/admin/configuration/display-messages-configuration-template.php:334
+msgid "Displays Content After The Checkout Form Ends."
+msgstr ""
+
+#: templates/admin/configuration/display-messages-configuration-template.php:335
+msgid "Displays Content Before The \"Order Review Table\" (The List Of Products)."
+msgstr ""
+
+#: templates/admin/configuration/display-messages-configuration-template.php:336
+msgid "Displays Content After The \"Order Review Table.\""
+msgstr ""
+
+#: templates/admin/configuration/display-messages-configuration-template.php:337
+msgid "Displays Content Before The Billing Details Form."
+msgstr ""
+
+#: templates/admin/configuration/display-messages-configuration-template.php:338
+msgid "Displays Content After The Billing Details Form."
+msgstr ""
+
+#: templates/admin/configuration/display-messages-configuration-template.php:339
+msgid "Displays Content Before The Shipping Details Form."
+msgstr ""
+
+#: templates/admin/configuration/display-messages-configuration-template.php:340
+msgid "Displays Content After The Shipping Details Form."
+msgstr ""
+
+#: templates/admin/configuration/display-messages-configuration-template.php:341
+msgid "Displays Content Before The Payment Section."
+msgstr ""
+
+#: templates/admin/configuration/display-messages-configuration-template.php:342
+msgid "Displays Content After The Payment Section."
+msgstr ""
+
+#: templates/admin/configuration/display-messages-configuration-template.php:348
+msgid "Enable Points Redeem Message on Checkout Page"
+msgstr ""
+
+#: templates/admin/configuration/display-messages-configuration-template.php:349
+msgid "Show the points redeeming message before placing an order."
+msgstr ""
+
+#: templates/admin/configuration/display-messages-configuration-template.php:365
+msgid "Choose a position where the messages will appear on the checkout page."
+msgstr ""
+
+#: templates/admin/configuration/display-messages-configuration-template.php:369
+msgid "Before The Checkout Form (Default)"
+msgstr ""
+
+#: templates/admin/configuration/display-messages-configuration-template.php:370
+msgid "After The Checkout Form"
+msgstr ""
+
+#: templates/admin/configuration/display-messages-configuration-template.php:371
+msgid "Before The \"Order Review Table\""
+msgstr ""
+
+#: templates/admin/configuration/display-messages-configuration-template.php:372
+msgid "After The \"Order Review Table\""
+msgstr ""
+
+#: templates/admin/configuration/display-messages-configuration-template.php:373
+msgid "Before The Billing Details Form"
+msgstr ""
+
+#: templates/admin/configuration/display-messages-configuration-template.php:374
+msgid "After The Billing Details Form"
+msgstr ""
+
+#: templates/admin/configuration/display-messages-configuration-template.php:375
+msgid "Before The Shipping Details Form"
+msgstr ""
+
+#: templates/admin/configuration/display-messages-configuration-template.php:376
+msgid "After The Shipping Details Form"
+msgstr ""
+
+#: templates/admin/configuration/display-messages-configuration-template.php:377
+msgid "Before The Payment Section"
+msgstr ""
+
+#: templates/admin/configuration/display-messages-configuration-template.php:378
+msgid "After The Payment Section"
+msgstr ""
+
+#: templates/admin/configuration/display-messages-configuration-template.php:385
+msgid "Message in Order View & Received Page"
+msgstr ""
+
+#: templates/admin/configuration/display-messages-configuration-template.php:386
+msgid ""
+"Configure the message displayed on the order view and received pages after "
+"a successful order, informing customers about the points they've earned. "
+"This message helps reinforce engagement and encourages repeat purchases."
+msgstr ""
+
+#: templates/admin/configuration/display-messages-configuration-template.php:392
+msgid "Enable Points Message on Order View & Received Pages"
+msgstr ""
+
+#: templates/admin/configuration/display-messages-configuration-template.php:393
+msgid ""
+"Enable to show the points earning message on the order view and received "
+"(thank you) page."
+msgstr ""
+
+#: templates/admin/configuration/display-messages-configuration-template.php:409
+msgid "Choose where the message will appear on the order received page."
+msgstr ""
+
+#: templates/admin/configuration/display-messages-configuration-template.php:413
+msgid "Before Order Details Table (Default)"
+msgstr ""
+
+#: templates/admin/configuration/display-messages-configuration-template.php:414
+msgid "After Order Details Table"
+msgstr ""
+
+#: templates/admin/configuration/display-messages-configuration-template.php:415
+msgid "After Customer Details"
+msgstr ""
+
+#: templates/admin/configuration/emails-configuration-template.php:29
+msgid "Points Earned Email"
+msgstr ""
+
+#: templates/admin/configuration/emails-configuration-template.php:30
+msgid ""
+"When customers earn points through purchases or other actions, they should "
+"be notified promptly. This email not only informs them of their new points "
+"but also encourages further engagement with the store."
+msgstr ""
+
+#: templates/admin/configuration/emails-configuration-template.php:35
+#: templates/admin/configuration/emails-configuration-template.php:142
+#: templates/admin/configuration/emails-configuration-template.php:178
+#: templates/admin/configuration/emails-configuration-template.php:215
+#: templates/admin/configuration/emails-configuration-template.php:258
+#: templates/admin/configuration/emails-configuration-template.php:301
+msgid "Heading"
+msgstr ""
+
+#: templates/admin/configuration/emails-configuration-template.php:36
+#: templates/admin/configuration/emails-configuration-template.php:143
+#: templates/admin/configuration/emails-configuration-template.php:179
+#: templates/admin/configuration/emails-configuration-template.php:216
+#: templates/admin/configuration/emails-configuration-template.php:259
+#: templates/admin/configuration/emails-configuration-template.php:302
+msgid "Enter Heading"
+msgstr ""
+
+#: templates/admin/configuration/emails-configuration-template.php:40
+msgid ""
+"The main title that appears at the top of the email sent to customers when "
+"they earn points."
+msgstr ""
+
+#: templates/admin/configuration/emails-configuration-template.php:45
+#: templates/admin/configuration/emails-configuration-template.php:152
+#: templates/admin/configuration/emails-configuration-template.php:188
+#: templates/admin/configuration/emails-configuration-template.php:227
+#: templates/admin/configuration/emails-configuration-template.php:270
+#: templates/admin/configuration/emails-configuration-template.php:313
+msgid "Enter subject"
+msgstr ""
+
+#: templates/admin/configuration/emails-configuration-template.php:49
+msgid ""
+"The subject line of the email notification that appears in the customer's "
+"inbox when they earn points."
+msgstr ""
+
+#: templates/admin/configuration/emails-configuration-template.php:53
+#: templates/admin/configuration/emails-configuration-template.php:160
+#: templates/admin/configuration/emails-configuration-template.php:196
+#: templates/admin/configuration/emails-configuration-template.php:237
+#: templates/admin/configuration/emails-configuration-template.php:280
+#: templates/admin/configuration/emails-configuration-template.php:323
+msgid "Email Message"
+msgstr ""
+
+#: templates/admin/configuration/emails-configuration-template.php:54
+#: templates/admin/configuration/emails-configuration-template.php:161
+#: templates/admin/configuration/emails-configuration-template.php:197
+#: templates/admin/configuration/emails-configuration-template.php:238
+#: templates/admin/configuration/emails-configuration-template.php:281
+#: templates/admin/configuration/emails-configuration-template.php:324
+msgid "Enter Email Message"
+msgstr ""
+
+#: templates/admin/configuration/emails-configuration-template.php:59
+msgid ""
+"The body of the email that informs the customer about the points they've "
+"earned, along with details like the order number and total points balance. \n"
+"\n"
+" Available Placeholders: %s, %s and %s."
+msgstr ""
+
+#: templates/admin/configuration/emails-configuration-template.php:65
+msgid "Points Earned Reason Fields Descriptions"
+msgstr ""
+
+#: templates/admin/configuration/emails-configuration-template.php:66
+msgid ""
+"Customize the %s text that will appear in email notifications when users "
+"earn points. This helps users understand why they received points and "
+"encourages ongoing engagement."
+msgstr ""
+
+#: templates/admin/configuration/emails-configuration-template.php:72
+#: templates/admin/configuration/emails-configuration-template.php:81
+#: templates/admin/configuration/emails-configuration-template.php:90
+#: templates/admin/configuration/emails-configuration-template.php:99
+#: templates/admin/configuration/emails-configuration-template.php:108
+#: templates/admin/configuration/emails-configuration-template.php:117
+#: templates/admin/configuration/emails-configuration-template.php:126
+msgid "Enter Reason"
+msgstr ""
+
+#: templates/admin/configuration/emails-configuration-template.php:76
+msgid ""
+"Enter the reason text for points earned when a user successfully completes "
+"an order."
+msgstr ""
+
+#: templates/admin/configuration/emails-configuration-template.php:85
+msgid ""
+"Enter the reason text for points earned when a user successfully refers a "
+"friend to your store."
+msgstr ""
+
+#: templates/admin/configuration/emails-configuration-template.php:94
+msgid "Enter the reason text for points awarded to a user on their birthday."
+msgstr ""
+
+#: templates/admin/configuration/emails-configuration-template.php:98
+msgid "Product Review"
+msgstr ""
+
+#: templates/admin/configuration/emails-configuration-template.php:103
+msgid "Enter the reason text for points earned when a user leaves a product review."
+msgstr ""
+
+#: templates/admin/configuration/emails-configuration-template.php:107
+#: templates/shortcodes/earn-points.php:167
+msgid "Sign Up"
+msgstr ""
+
+#: templates/admin/configuration/emails-configuration-template.php:112
+msgid "Enter the reason text for points awarded when a user creates a new account."
+msgstr ""
+
+#: templates/admin/configuration/emails-configuration-template.php:121
+msgid "Enter the reason text for points awarded when a user levels up."
+msgstr ""
+
+#: templates/admin/configuration/emails-configuration-template.php:130
+msgid "Enter the reason text for points earned when a user logs in daily."
+msgstr ""
+
+#: templates/admin/configuration/emails-configuration-template.php:136
+msgid "Manual Adjustment by Admin Email"
+msgstr ""
+
+#: templates/admin/configuration/emails-configuration-template.php:137
+msgid ""
+"This section contains the email settings that will be used to notify users "
+"when their points balance is manually adjusted by an admin."
+msgstr ""
+
+#: templates/admin/configuration/emails-configuration-template.php:147
+msgid ""
+"The title of the email that notifies users of manual adjustments made to "
+"their points balance by an admin."
+msgstr ""
+
+#: templates/admin/configuration/emails-configuration-template.php:156
+msgid ""
+"The subject line of the email notifying users of manual adjustments to "
+"their points balance."
+msgstr ""
+
+#: templates/admin/configuration/emails-configuration-template.php:166
+msgid ""
+"The body content of the email informing users about the manual adjustment "
+"of their points."
+msgstr ""
+
+#: templates/admin/configuration/emails-configuration-template.php:172
+msgid "Points Redeemed Email"
+msgstr ""
+
+#: templates/admin/configuration/emails-configuration-template.php:173
+#: templates/admin/configuration/emails-configuration-template.php:252
+msgid ""
+"This email confirms that the customer has successfully redeemed their "
+"points. It should provide all necessary details and encourage future "
+"redemptions."
+msgstr ""
+
+#: templates/admin/configuration/emails-configuration-template.php:183
+msgid ""
+"The main title that appears at the top of the email when customers redeem "
+"points."
+msgstr ""
+
+#: templates/admin/configuration/emails-configuration-template.php:192
+msgid "The subject line for the points redemption confirmation email."
+msgstr ""
+
+#: templates/admin/configuration/emails-configuration-template.php:202
+msgid ""
+"The body of the email that confirms the redemption of points and provides "
+"details such as the discount amount and remaining points balance."
+msgstr ""
+
+#: templates/admin/configuration/emails-configuration-template.php:208
+msgid "Points Expiration Reminder Email"
+msgstr ""
+
+#: templates/admin/configuration/emails-configuration-template.php:209
+msgid ""
+"This email is crucial for creating urgency and encouraging customers to use "
+"their points before they expire."
+msgstr ""
+
+#: templates/admin/configuration/emails-configuration-template.php:219
+msgid ""
+"The main title that appears at the top of the email reminding customers "
+"that their points are about to expire."
+msgstr ""
+
+#: templates/admin/configuration/emails-configuration-template.php:230
+msgid "The subject line for the points expiration reminder email."
+msgstr ""
+
+#: templates/admin/configuration/emails-configuration-template.php:242
+msgid ""
+"The body of the email that informs customers of their expiring points and "
+"encourages them to redeem them before the deadline. Use extra variables "
+"like [[user_expiring_points]] and [[user_points_expiration_date]] for this "
+"message."
+msgstr ""
+
+#: templates/admin/configuration/emails-configuration-template.php:251
+msgid "Points Expired Email"
+msgstr ""
+
+#: templates/admin/configuration/emails-configuration-template.php:262
+msgid ""
+"The title of the email sent to users to notify them that their points have "
+"expired."
+msgstr ""
+
+#: templates/admin/configuration/emails-configuration-template.php:273
+msgid "The subject line of the email sent to users when their points have expired."
+msgstr ""
+
+#: templates/admin/configuration/emails-configuration-template.php:285
+msgid ""
+"The body content of the email that will inform users about their expired "
+"points and encourage future engagement with the rewards program."
+msgstr ""
+
+#: templates/admin/configuration/emails-configuration-template.php:294
+msgid "Automatic Level Up Notifications"
+msgstr ""
+
+#: templates/admin/configuration/emails-configuration-template.php:295
+msgid ""
+"These notifications help keep users informed and excited about their "
+"progress, increasing motivation to continue earning points."
+msgstr ""
+
+#: templates/admin/configuration/emails-configuration-template.php:305
+msgid "Set the email heading that will appear at the top of the level-up email."
+msgstr ""
+
+#: templates/admin/configuration/emails-configuration-template.php:316
+msgid "Customize the subject line of the level-up notification email."
+msgstr ""
+
+#: templates/admin/configuration/emails-configuration-template.php:328
+msgid ""
+"Write the email body text that congratulates the user on reaching a new "
+"level. You can include dynamic variables."
+msgstr ""
+
+#: templates/admin/configuration/general-configuration-template.php:36
+msgid "Enable WooCommerce Points and Rewards"
+msgstr ""
+
+#: templates/admin/configuration/general-configuration-template.php:37
+msgid "This allows the module functionality to be used on the frontend."
+msgstr ""
+
+#: templates/admin/configuration/general-configuration-template.php:45
+msgid "Order Status Settings for Points Earning and Redeeming"
+msgstr ""
+
+#: templates/admin/configuration/general-configuration-template.php:46
+msgid ""
+"Configure how order statuses affect the earning and redeeming of points. "
+"You can define when points are awarded, or revoked based on specific "
+"WooCommerce order statuses."
+msgstr ""
+
+#: templates/admin/configuration/general-configuration-template.php:51
+msgid "Award Points on Order Status"
+msgstr ""
+
+#: templates/admin/configuration/general-configuration-template.php:52
+msgid "Select order statuses where points will be awarded to customers."
+msgstr ""
+
+#: templates/admin/configuration/general-configuration-template.php:63
+msgid "Revoke Points on Order Status"
+msgstr ""
+
+#: templates/admin/configuration/general-configuration-template.php:64
+msgid "Select order statuses where earned or redeemed points will be revoked."
+msgstr ""
+
+#: templates/admin/configuration/general-configuration-template.php:77
+msgid "My Account Menu"
+msgstr ""
+
+#: templates/admin/configuration/general-configuration-template.php:78
+msgid "Configure settings for the My Accounts menu."
+msgstr ""
+
+#: templates/admin/configuration/general-configuration-template.php:84
+msgid "Show Menu"
+msgstr ""
+
+#: templates/admin/configuration/general-configuration-template.php:85
+msgid "Enable Points and Rewards Menu on the My Account Page"
+msgstr ""
+
+#: templates/admin/configuration/general-configuration-template.php:86
+msgid ""
+"Disable this if you want to use the custom page with the shortcode to "
+"provide the points and rewards access to your customers."
+msgstr ""
+
+#: templates/admin/configuration/general-configuration-template.php:95
+msgid "Endpoint"
+msgstr ""
+
+#: templates/admin/configuration/general-configuration-template.php:96
+msgid "Default: points-and-rewards"
+msgstr ""
+
+#: templates/admin/configuration/general-configuration-template.php:105
+msgid "Endpoint Title"
+msgstr ""
+
+#: templates/admin/configuration/general-configuration-template.php:106
+msgid "Default: Points and Rewards"
+msgstr ""
+
+#: templates/admin/configuration/general-configuration-template.php:116
+msgid "Enable Sidebar Widgets"
+msgstr ""
+
+#: templates/admin/configuration/general-configuration-template.php:117
+msgid ""
+"This allows the widgets to be shown on the sidebar on the points and "
+"rewards menu."
+msgstr ""
+
+#: templates/admin/configuration/layout-configuration-template.php:29
+msgid "Icons"
+msgstr ""
+
+#: templates/admin/configuration/layout-configuration-template.php:30
+msgid ""
+"This section allows you to customize the icons displayed alongside points "
+"details on the layout. Icons visually enhance the user interface, making "
+"the points and rewards section more engaging and easier to understand."
+msgstr ""
+
+#: templates/admin/configuration/layout-configuration-template.php:35
+msgid "Show Icons"
+msgstr ""
+
+#: templates/admin/configuration/layout-configuration-template.php:36
+msgid "Enable Icons for Points Details"
+msgstr ""
+
+#: templates/admin/configuration/layout-configuration-template.php:37
+msgid ""
+"Enable this option to display icons next to points details such as total "
+"earned points, available points, etc."
+msgstr ""
+
+#: templates/admin/configuration/layout-configuration-template.php:43
+msgid "Show Wrapper"
+msgstr ""
+
+#: templates/admin/configuration/layout-configuration-template.php:44
+msgid "Enable Wrapper for Details Icons"
+msgstr ""
+
+#: templates/admin/configuration/layout-configuration-template.php:45
+msgid ""
+"Enable this option to display a wrapper around the icons next to points "
+"details such as total earned points, available points, etc."
+msgstr ""
+
+#: templates/admin/configuration/layout-configuration-template.php:51
+msgid "Show Wrapper in Rule Icons"
+msgstr ""
+
+#: templates/admin/configuration/layout-configuration-template.php:52
+msgid "Enable Wrapper for Rule Icons"
+msgstr ""
+
+#: templates/admin/configuration/layout-configuration-template.php:53
+msgid ""
+"Enable this option to display a wrapper around the icons next to points "
+"rules such as earning rules, redemption rules, etc."
+msgstr ""
+
+#: templates/admin/configuration/layout-configuration-template.php:59
+msgid "Icon Size"
+msgstr ""
+
+#: templates/admin/configuration/layout-configuration-template.php:60
+msgid ""
+"Set the size for the icons displayed next to points details such as total "
+"earned points, available points, etc. (in pixels)"
+msgstr ""
+
+#: templates/admin/configuration/layout-configuration-template.php:66
+msgid "Icon for Total Earned Points"
+msgstr ""
+
+#: templates/admin/configuration/layout-configuration-template.php:67
+msgid "Choose an icon (100x100px) to represent total earned points."
+msgstr ""
+
+#: templates/admin/configuration/layout-configuration-template.php:73
+msgid "Icon for Available Points"
+msgstr ""
+
+#: templates/admin/configuration/layout-configuration-template.php:74
+msgid ""
+"Choose an icon (100x100px) that represents the points currently available "
+"for redemption."
+msgstr ""
+
+#: templates/admin/configuration/layout-configuration-template.php:80
+msgid "Icon for Redeemed Points"
+msgstr ""
+
+#: templates/admin/configuration/layout-configuration-template.php:81
+msgid ""
+"Choose an icon (100x100px) to visually represent points redeemed by the "
+"customer."
+msgstr ""
+
+#: templates/admin/configuration/layout-configuration-template.php:87
+msgid "Icon for Expired Points [PRO]"
+msgstr ""
+
+#: templates/admin/configuration/layout-configuration-template.php:88
+msgid "Choose an icon (100x100px) to represent points that have expired."
+msgstr ""
+
+#: templates/admin/configuration/layout-configuration-template.php:94
+msgid "Icon for Coupon Rewards"
+msgstr ""
+
+#: templates/admin/configuration/layout-configuration-template.php:95
+msgid "Choose an icon (100x100px) to represent coupon reward."
+msgstr ""
+
+#: templates/admin/configuration/layout-configuration-template.php:101
+msgid "Icon for Referrals"
+msgstr ""
+
+#: templates/admin/configuration/layout-configuration-template.php:102
+msgid "Choose an icon (100x100px) to represent referrals."
+msgstr ""
+
+#: templates/admin/configuration/layout-configuration-template.php:110
+msgid "Color"
+msgstr ""
+
+#: templates/admin/configuration/layout-configuration-template.php:111
+msgid ""
+"This section allows you to customize the colors displayed alongside points "
+"details on the My Account page. Add visual appeal by customizing the text "
+"or background colors for cards displayed to customers."
+msgstr ""
+
+#: templates/admin/configuration/layout-configuration-template.php:116
+msgid "Details Icon Color"
+msgstr ""
+
+#: templates/admin/configuration/layout-configuration-template.php:117
+msgid ""
+"Choose a color for the icons displayed next to points details such as total "
+"earned points, available points, etc."
+msgstr ""
+
+#: templates/admin/configuration/layout-configuration-template.php:123
+msgid "Details Icon Wrapper Background Color"
+msgstr ""
+
+#: templates/admin/configuration/layout-configuration-template.php:124
+msgid ""
+"Choose a background color for the icon wrappers displayed next to points "
+"details such as total earned points, available points, etc."
+msgstr ""
+
+#: templates/admin/configuration/layout-configuration-template.php:131
+msgid "Choose a background color for the cards."
+msgstr ""
+
+#: templates/admin/configuration/layout-configuration-template.php:138
+msgid "Choose a border color for the cards."
+msgstr ""
+
+#: templates/admin/configuration/layout-configuration-template.php:145
+msgid "Choose a text color for the cards."
+msgstr ""
+
+#: templates/admin/configuration/layout-configuration-template.php:151
+msgid "Value Color"
+msgstr ""
+
+#: templates/admin/configuration/layout-configuration-template.php:152
+msgid "Choose a value color for the cards."
+msgstr ""
+
+#: templates/admin/configuration/layout-configuration-template.php:158
+msgid "Level Progress Bar Background Color"
+msgstr ""
+
+#: templates/admin/configuration/layout-configuration-template.php:159
+msgid "Choose a background color for the level progress bar."
+msgstr ""
+
+#: templates/admin/configuration/layout-configuration-template.php:165
+msgid "Level Progress Bar Color"
+msgstr ""
+
+#: templates/admin/configuration/layout-configuration-template.php:166
+msgid "Choose a color for the level progress bar."
+msgstr ""
+
+#: templates/admin/configuration/layout-configuration-template.php:172
+msgid "Table Header Text Color"
+msgstr ""
+
+#: templates/admin/configuration/layout-configuration-template.php:173
+msgid "Choose a text color for the table headings"
+msgstr ""
+
+#: templates/admin/configuration/layout-configuration-template.php:179
+msgid "Table Header Background Color"
+msgstr ""
+
+#: templates/admin/configuration/layout-configuration-template.php:180
+msgid "Choose a background color for the table heading."
+msgstr ""
+
+#: templates/admin/configuration/layout-configuration-template.php:186
+msgid "Rule Icons Wrapper Background Color"
+msgstr ""
+
+#: templates/admin/configuration/layout-configuration-template.php:187
+msgid ""
+"Choose a background color for the icon wrappers displayed next to points "
+"rules such as earning rules, redemption rules, etc."
+msgstr ""
+
+#: templates/admin/configuration/points-earning-configuration-template.php:29
+msgid "Global Points Value"
+msgstr ""
+
+#: templates/admin/configuration/points-earning-configuration-template.php:30
+msgid ""
+"Customize the basic earning structure applicable to all purchases in your "
+"store."
+msgstr ""
+
+#: templates/admin/configuration/points-earning-configuration-template.php:36
+msgid "Earn Points"
+msgstr ""
+
+#: templates/admin/configuration/points-earning-configuration-template.php:37
+#: templates/admin/configuration/points-redeeming-configuration-template.php:55
+msgid "You can override this by creating %sadvanced rules%s."
+msgstr ""
+
+#: templates/admin/configuration/points-earning-configuration-template.php:38
+msgid "Set a global default value for points earned per currency unit spent."
+msgstr ""
+
+#: templates/admin/configuration/points-earning-configuration-template.php:41
+#: templates/admin/points-rules/points-earning/manage-points-earning-rule-template.php:249
+msgid "For each"
+msgstr ""
+
+#: templates/admin/configuration/points-earning-configuration-template.php:63
+msgid "Points Calculation"
+msgstr ""
+
+#: templates/admin/configuration/points-earning-configuration-template.php:64
+msgid ""
+"Configure whether taxes, shipping fees, and coupon discounts are included "
+"or excluded in the calculation of points earned. You can also specify how "
+"points should be rounded."
+msgstr ""
+
+#: templates/admin/configuration/points-earning-configuration-template.php:70
+msgid "Include Taxes"
+msgstr ""
+
+#: templates/admin/configuration/points-earning-configuration-template.php:71
+msgid "Include Taxes in Points Calculation"
+msgstr ""
+
+#: templates/admin/configuration/points-earning-configuration-template.php:72
+msgid ""
+"Enable this option to include taxes when calculating points earned from "
+"orders."
+msgstr ""
+
+#: templates/admin/configuration/points-earning-configuration-template.php:81
+msgid "Include Shipping"
+msgstr ""
+
+#: templates/admin/configuration/points-earning-configuration-template.php:82
+msgid "Include Shipping in Points Calculation"
+msgstr ""
+
+#: templates/admin/configuration/points-earning-configuration-template.php:83
+msgid "Enable this option to include shipping costs when calculating points earned."
+msgstr ""
+
+#: templates/admin/configuration/points-earning-configuration-template.php:92
+msgid "Exclude Coupon Discounts"
+msgstr ""
+
+#: templates/admin/configuration/points-earning-configuration-template.php:93
+msgid "Exclude Coupon Discounts from Points Calculation"
+msgstr ""
+
+#: templates/admin/configuration/points-earning-configuration-template.php:94
+msgid "Enable this option to exclude coupon discounts from the points calculation."
+msgstr ""
+
+#: templates/admin/configuration/points-earning-configuration-template.php:103
+msgid "Points Rounding"
+msgstr ""
+
+#: templates/admin/configuration/points-earning-configuration-template.php:104
+msgid "Specify how to round the points earned from purchases."
+msgstr ""
+
+#: templates/admin/configuration/points-earning-configuration-template.php:108
+msgid "Round Up"
+msgstr ""
+
+#: templates/admin/configuration/points-earning-configuration-template.php:109
+msgid "Round Down"
+msgstr ""
+
+#: templates/admin/configuration/points-earning-configuration-template.php:110
+msgid "Round to Nearest"
+msgstr ""
+
+#: templates/admin/configuration/points-earning-configuration-template.php:120
+#: templates/admin/configuration/points-redeeming-configuration-template.php:93
+msgid "Exclude Products and Categories"
+msgstr ""
+
+#: templates/admin/configuration/points-earning-configuration-template.php:121
+msgid ""
+"Configure the products and categories that should be excluded from earning "
+"points. Use this section to define exceptions to your points earning rules "
+"and ensure specific items or groups are not eligible for points."
+msgstr ""
+
+#: templates/admin/configuration/points-earning-configuration-template.php:127
+#: templates/admin/configuration/points-redeeming-configuration-template.php:100
+msgid "Exclude Specific Products"
+msgstr ""
+
+#: templates/admin/configuration/points-earning-configuration-template.php:128
+msgid "Select the products that should not be eligible for earning points."
+msgstr ""
+
+#: templates/admin/configuration/points-earning-configuration-template.php:139
+#: templates/admin/configuration/points-redeeming-configuration-template.php:112
+msgid "Exclude Specific Categories"
+msgstr ""
+
+#: templates/admin/configuration/points-earning-configuration-template.php:140
+msgid ""
+"Select the product categories that should not be eligible for earning "
+"points."
+msgstr ""
+
+#: templates/admin/configuration/points-earning-configuration-template.php:151
+#: templates/admin/configuration/points-redeeming-configuration-template.php:124
+#: templates/admin/points-rules/points-redeeming/manage-points-redeeming-rule-template.php:341
+#: templates/shortcodes/redeem-points.php:303
+msgid "Exclude Sale Products"
+msgstr ""
+
+#: templates/admin/configuration/points-earning-configuration-template.php:152
+msgid "Exclude Products on Sale"
+msgstr ""
+
+#: templates/admin/configuration/points-earning-configuration-template.php:153
+msgid ""
+"Enable this option to exclude products that are currently on sale from "
+"earning points."
+msgstr ""
+
+#: templates/admin/configuration/points-expiration-configuration-template.php:30
+msgid "Configure if you want to enable points expiration for users."
+msgstr ""
+
+#: templates/admin/configuration/points-expiration-configuration-template.php:37
+msgid "Enable Points Expiration"
+msgstr ""
+
+#: templates/admin/configuration/points-expiration-configuration-template.php:38
+msgid ""
+"Enable if you want to set an expiration time on the points rewarded to your "
+"users."
+msgstr ""
+
+#: templates/admin/configuration/points-expiration-configuration-template.php:47
+msgid "Points will expire in"
+msgstr ""
+
+#: templates/admin/configuration/points-expiration-configuration-template.php:48
+msgid "Set a default expiration time on the rewarded points on your store."
+msgstr ""
+
+#: templates/admin/configuration/points-expiration-configuration-template.php:51
+msgid "In Days"
+msgstr ""
+
+#: templates/admin/configuration/points-expiration-configuration-template.php:59
+msgid "Send Email"
+msgstr ""
+
+#: templates/admin/configuration/points-expiration-configuration-template.php:60
+msgid "Send an Email Before Expiration of Points"
+msgstr ""
+
+#: templates/admin/configuration/points-expiration-configuration-template.php:61
+msgid ""
+"Enable if you want to send an email to notify your users for their rewarded "
+"points before its expiration."
+msgstr ""
+
+#: templates/admin/configuration/points-expiration-configuration-template.php:70
+msgid "Send Email Notification Before Expiration"
+msgstr ""
+
+#: templates/admin/configuration/points-expiration-configuration-template.php:71
+msgid ""
+"Enter the number of days before the expiration date when the email "
+"notification should be sent to the user."
+msgstr ""
+
+#: templates/admin/configuration/points-expiration-configuration-template.php:74
+msgid "Before Number of Days"
+msgstr ""
+
+#: templates/admin/configuration/points-redeeming-configuration-template.php:29
+msgid "Global Points Conversion Rate"
+msgstr ""
+
+#: templates/admin/configuration/points-redeeming-configuration-template.php:30
+msgid ""
+"Customize how points are converted into discounts across your store. These "
+"settings define the basic structure of your redemption system."
+msgstr ""
+
+#: templates/admin/configuration/points-redeeming-configuration-template.php:56
+msgid ""
+"Set the base rate of points when customers choose to redeem them at "
+"checkout."
+msgstr ""
+
+#: templates/admin/configuration/points-redeeming-configuration-template.php:62
+msgid "Restrictions"
+msgstr ""
+
+#: templates/admin/configuration/points-redeeming-configuration-template.php:63
+msgid "Configure minimum and maximum points that can be redeemed per reward."
+msgstr ""
+
+#: templates/admin/configuration/points-redeeming-configuration-template.php:69
+#: templates/shortcodes/redeem-points.php:251
+msgid "Minimum Points to Redeem"
+msgstr ""
+
+#: templates/admin/configuration/points-redeeming-configuration-template.php:70
+msgid ""
+"Set the minimum number of points a customer must have before they can "
+"redeem them."
+msgstr ""
+
+#: templates/admin/configuration/points-redeeming-configuration-template.php:80
+#: templates/shortcodes/redeem-points.php:255
+msgid "Maximum Redeemable Points"
+msgstr ""
+
+#: templates/admin/configuration/points-redeeming-configuration-template.php:81
+msgid ""
+"Set the maximum number of points that can be redeemed. Leave empty for no "
+"limit."
+msgstr ""
+
+#: templates/admin/configuration/points-redeeming-configuration-template.php:94
+msgid ""
+"Configure the products and categories that should be excluded from "
+"redeeming points. Use this section to define exceptions to your points "
+"redeeming rules and ensure specific items or groups are not eligible for "
+"points redemption."
+msgstr ""
+
+#: templates/admin/configuration/points-redeeming-configuration-template.php:101
+msgid "Choose individual products where points cannot be redeemed."
+msgstr ""
+
+#: templates/admin/configuration/points-redeeming-configuration-template.php:113
+msgid "Choose entire product categories where points cannot be redeemed."
+msgstr ""
+
+#: templates/admin/configuration/points-redeeming-configuration-template.php:125
+msgid "Exclude On Sale Products from Redemption"
+msgstr ""
+
+#: templates/admin/configuration/points-redeeming-configuration-template.php:126
+msgid "Prevent customers from redeeming points on already discounted products."
+msgstr ""
+
+#: templates/admin/configuration/shortcodes-configuration-template.php:29
+msgid "Shortcodes Settings"
+msgstr ""
+
+#: templates/admin/configuration/shortcodes-configuration-template.php:30
+msgid "Configure some shortcode settings to use the plugin."
+msgstr ""
+
+#: templates/admin/configuration/shortcodes-configuration-template.php:35
+msgid "Points Dashboard"
+msgstr ""
+
+#: templates/admin/configuration/shortcodes-configuration-template.php:36
+msgid ""
+"Default: [ddwcpr_points_dashboard] — Displays the complete Points and "
+"Rewards layout, including user points summary, earning methods, redeeming "
+"options, and points log table."
+msgstr ""
+
+#: templates/admin/configuration/shortcodes-configuration-template.php:42
+msgid "Available Points Value"
+msgstr ""
+
+#: templates/admin/configuration/shortcodes-configuration-template.php:43
+msgid ""
+"Default: [ddwcpr_available_points_value] — Displays the total value of the "
+"user’s currently available points."
+msgstr ""
+
+#: templates/admin/dashboard/dashboard-template.php:72
+msgid "Points Earned"
+msgstr ""
+
+#: templates/admin/dashboard/dashboard-template.php:73
+msgid "Points Redeemed"
+msgstr ""
+
+#: templates/admin/dashboard/dashboard-template.php:75
+msgid "Revenue"
+msgstr ""
+
+#: templates/admin/dashboard/dashboard-template.php:76
+msgid "No performance data available"
+msgstr ""
+
+#: templates/admin/dashboard/dashboard-template.php:77
+msgid "Start earning and redeeming points to see your performance trends here."
+msgstr ""
+
+#: templates/admin/dashboard/dashboard-template.php:78
+msgid "No earning sources data"
+msgstr ""
+
+#: templates/admin/dashboard/dashboard-template.php:79
+msgid ""
+"Points will appear here once customers start earning through various "
+"activities."
+msgstr ""
+
+#: templates/admin/dashboard/dashboard-template.php:80
+msgid "No revenue data available"
+msgstr ""
+
+#: templates/admin/dashboard/dashboard-template.php:81
+msgid ""
+"Revenue comparison will appear once orders are placed with and without "
+"rewards."
+msgstr ""
+
+#: templates/admin/dashboard/dashboard-template.php:101
+msgid "Welcome back, %s! 👋🏻"
+msgstr ""
+
+#: templates/admin/dashboard/dashboard-template.php:102
+msgid "Here's what's happening with your points and rewards program"
+msgstr ""
+
+#: templates/admin/dashboard/dashboard-template.php:125
+msgid "Quick Select"
+msgstr ""
+
+#: templates/admin/dashboard/dashboard-template.php:141
+msgid "Custom Range"
+msgstr ""
+
+#: templates/admin/dashboard/dashboard-template.php:142
+msgid "Select specific start and end dates for your analysis"
+msgstr ""
+
+#: templates/admin/dashboard/dashboard-template.php:146
+msgid "From Date"
+msgstr ""
+
+#: templates/admin/dashboard/dashboard-template.php:150
+msgid "To Date"
+msgstr ""
+
+#: templates/admin/dashboard/dashboard-template.php:154
+msgid "Apply Custom Range"
+msgstr ""
+
+#: templates/admin/dashboard/dashboard-template.php:172
+msgid "Total Points Issued"
+msgstr ""
+
+#: templates/admin/dashboard/dashboard-template.php:180
+msgid "Total Points Redeemed"
+msgstr ""
+
+#: templates/admin/dashboard/dashboard-template.php:188
+msgid "Outstanding Points"
+msgstr ""
+
+#: templates/admin/dashboard/dashboard-template.php:196
+msgid "Active Coupons"
+msgstr ""
+
+#: templates/admin/dashboard/dashboard-template.php:204
+msgid "Revenue from Rewards"
+msgstr ""
+
+#: templates/admin/dashboard/dashboard-template.php:213
+msgid "Total Discount Given"
+msgstr ""
+
+#: templates/admin/dashboard/dashboard-template.php:228
+msgid "Revenue Impact Analysis"
+msgstr ""
+
+#: templates/admin/dashboard/dashboard-template.php:237
+msgid "Points Performance"
+msgstr ""
+
+#: templates/admin/dashboard/dashboard-template.php:251
+msgid "Recent Activities"
+msgstr ""
+
+#: templates/admin/dashboard/dashboard-template.php:259
+msgid "Top Customers"
+msgstr ""
+
+#: templates/admin/dashboard/dashboard-template.php:358
+msgid "Guest"
+msgstr ""
+
+#: templates/admin/dashboard/dashboard-template.php:389
+msgid "No recent activities"
+msgstr ""
+
+#: templates/admin/dashboard/dashboard-template.php:420
+msgid "points"
+msgstr ""
+
+#: templates/admin/dashboard/dashboard-template.php:429
+msgid "No customer data"
+msgstr ""
+
+#: templates/admin/logs/logs-list-template.php:52
+msgid "Log List"
+msgstr ""
+
+#: templates/admin/logs/logs-list-template.php:53
+msgid "Logs List"
+msgstr ""
+
+#: templates/admin/logs/logs-list-template.php:204
+msgid "No logs avaliable."
+msgstr ""
+
+#: templates/admin/logs/logs-list-template.php:224
+msgid "User"
+msgstr ""
+
+#: templates/admin/logs/logs-list-template.php:226
+#: templates/shortcodes/logs-table.php:23
+msgid "Event"
+msgstr ""
+
+#: templates/admin/logs/logs-list-template.php:228
+#: templates/shortcodes/logs-table.php:26
+msgid "Related ID"
+msgstr ""
+
+#: templates/admin/logs/logs-list-template.php:229
+#: templates/shortcodes/logs-table.php:27
+msgid "Date"
+msgstr ""
+
+#: templates/admin/logs/logs-list-template.php:274
+msgid "Points Conversion Reward"
+msgstr ""
+
+#: templates/admin/logs/logs-list-template.php:279
+msgid "All Events"
+msgstr ""
+
+#: templates/admin/logs/logs-list-template.php:290
+msgid "From:"
+msgstr ""
+
+#: templates/admin/logs/logs-list-template.php:293
+msgid "To:"
+msgstr ""
+
+#: templates/admin/logs/logs-list-template.php:296
+msgid "Select User"
+msgstr ""
+
+#: templates/admin/logs/logs-list-template.php:307
+msgid "Filter"
+msgstr ""
+
+#: templates/admin/logs/logs-list-template.php:314
+msgid "Reset"
+msgstr ""
+
+#: templates/admin/manual-adjustment/manual-adjustment-template.php:59
+msgid "Please enter a valid points amount."
+msgstr ""
+
+#: templates/admin/manual-adjustment/manual-adjustment-template.php:60
+msgid "No users found for processing."
+msgstr ""
+
+#: templates/admin/manual-adjustment/manual-adjustment-template.php:62
+msgid "An error occurred while processing. Please try again."
+msgstr ""
+
+#: templates/admin/manual-adjustment/manual-adjustment-template.php:94
+msgid "Processing Error"
+msgstr ""
+
+#: templates/admin/manual-adjustment/manual-adjustment-template.php:107
+msgid "Manual Adjustment Complete"
+msgstr ""
+
+#: templates/admin/manual-adjustment/manual-adjustment-template.php:112
+msgid "Total users processed"
+msgstr ""
+
+#: templates/admin/manual-adjustment/manual-adjustment-template.php:116
+msgid "Successfully processed"
+msgstr ""
+
+#: templates/admin/manual-adjustment/manual-adjustment-template.php:120
+msgid "Failed to process"
+msgstr ""
+
+#: templates/admin/manual-adjustment/manual-adjustment-template.php:129
+msgid "View Failed Process Details"
+msgstr ""
+
+#: templates/admin/manual-adjustment/manual-adjustment-template.php:138
+msgid "Failed"
+msgstr ""
+
+#: templates/admin/manual-adjustment/manual-adjustment-template.php:143
+msgid "Action:"
+msgstr ""
+
+#: templates/admin/manual-adjustment/manual-adjustment-template.php:147
+msgid "Points Requested:"
+msgstr ""
+
+#: templates/admin/manual-adjustment/manual-adjustment-template.php:151
+msgid "Current Balance:"
+msgstr ""
+
+#: templates/admin/manual-adjustment/manual-adjustment-template.php:163
+msgid "Start Again"
+msgstr ""
+
+#: templates/admin/manual-adjustment/manual-adjustment-template.php:173
+msgid "Select Users & Points"
+msgstr ""
+
+#: templates/admin/manual-adjustment/manual-adjustment-template.php:177
+msgid "Process Adjustment"
+msgstr ""
+
+#: templates/admin/manual-adjustment/manual-adjustment-template.php:181
+msgid "Complete"
+msgstr ""
+
+#: templates/admin/manual-adjustment/manual-adjustment-template.php:190
+msgid "Manual Add or Deduct Points"
+msgstr ""
+
+#: templates/admin/manual-adjustment/manual-adjustment-template.php:191
+msgid "You can add or deduct points for single or multiple users from here."
+msgstr ""
+
+#: templates/admin/manual-adjustment/manual-adjustment-template.php:197
+msgid "User Selection"
+msgstr ""
+
+#: templates/admin/manual-adjustment/manual-adjustment-template.php:203
+msgid "Select All Users"
+msgstr ""
+
+#: templates/admin/manual-adjustment/manual-adjustment-template.php:204
+msgid "Apply points adjustment to all users in the system"
+msgstr ""
+
+#: templates/admin/manual-adjustment/manual-adjustment-template.php:222
+msgid "OR"
+msgstr ""
+
+#: templates/admin/manual-adjustment/manual-adjustment-template.php:227
+msgid "Select Users"
+msgstr ""
+
+#: templates/admin/manual-adjustment/manual-adjustment-template.php:228
+#: templates/admin/manual-adjustment/manual-adjustment-template.php:244
+#: templates/admin/manual-adjustment/manual-adjustment-template.php:263
+msgid "Required"
+msgstr ""
+
+#: templates/admin/manual-adjustment/manual-adjustment-template.php:230
+msgid "Search Users..."
+msgstr ""
+
+#: templates/admin/manual-adjustment/manual-adjustment-template.php:231
+msgid "Select single or multiple users for the operation."
+msgstr ""
+
+#: templates/admin/manual-adjustment/manual-adjustment-template.php:237
+msgid "Points Configuration"
+msgstr ""
+
+#: templates/admin/manual-adjustment/manual-adjustment-template.php:243
+msgid "Points Amount"
+msgstr ""
+
+#: templates/admin/manual-adjustment/manual-adjustment-template.php:257
+msgid "Enter the number of points to add or deduct."
+msgstr ""
+
+#: templates/admin/manual-adjustment/manual-adjustment-template.php:262
+msgid "Action Type"
+msgstr ""
+
+#: templates/admin/manual-adjustment/manual-adjustment-template.php:266
+msgid "Add Points"
+msgstr ""
+
+#: templates/admin/manual-adjustment/manual-adjustment-template.php:267
+msgid "Deduct Points"
+msgstr ""
+
+#: templates/admin/manual-adjustment/manual-adjustment-template.php:269
+msgid "Choose whether to add or deduct points."
+msgstr ""
+
+#: templates/admin/manual-adjustment/manual-adjustment-template.php:278
+msgid "Optional"
+msgstr ""
+
+#: templates/admin/manual-adjustment/manual-adjustment-template.php:284
+msgid "e.g., Manual adjustment for customer service"
+msgstr ""
+
+#: templates/admin/manual-adjustment/manual-adjustment-template.php:285
+msgid "Add a description that will be logged and visible to users."
+msgstr ""
+
+#: templates/admin/manual-adjustment/manual-adjustment-template.php:293
+msgid "Start Adjustment"
+msgstr ""
+
+#: templates/admin/manual-adjustment/manual-adjustment-template.php:299
+msgid "Processing Points Adjustment"
+msgstr ""
+
+#: templates/admin/manual-adjustment/manual-adjustment-template.php:300
+msgid "Please wait while we process your points adjustment..."
+msgstr ""
+
+#: templates/admin/manual-adjustment/manual-adjustment-template.php:309
+msgid "Adjustment Complete"
+msgstr ""
+
+#: templates/admin/manual-adjustment/manual-adjustment-template.php:310
+msgid "Your points adjustment has been processed successfully"
+msgstr ""
+
+#: templates/admin/points-rules/points-earning/manage-points-earning-rule-template.php:106
+#: templates/admin/points-rules/points-redeeming/manage-points-redeeming-rule-template.php:114
+msgid "Add Rule"
+msgstr ""
+
+#: templates/admin/points-rules/points-earning/manage-points-earning-rule-template.php:108
+#: templates/admin/points-rules/points-redeeming/manage-points-redeeming-rule-template.php:116
+msgid "Edit Rule"
+msgstr ""
+
+#: templates/admin/points-rules/points-earning/manage-points-earning-rule-template.php:129
+#: templates/admin/points-rules/points-redeeming/manage-points-redeeming-rule-template.php:137
+msgid "Rule Type"
+msgstr ""
+
+#: templates/admin/points-rules/points-earning/manage-points-earning-rule-template.php:131
+#: templates/admin/points-rules/points-redeeming/manage-points-redeeming-rule-template.php:139
+msgid "Choose Rule Type"
+msgstr ""
+
+#: templates/admin/points-rules/points-earning/manage-points-earning-rule-template.php:135
+#: templates/admin/points-rules/points-redeeming/manage-points-redeeming-rule-template.php:143
+msgid "Change"
+msgstr ""
+
+#: templates/admin/points-rules/points-earning/manage-points-earning-rule-template.php:167
+msgid ""
+"Configure the conditions under which customers can earn points on your "
+"store."
+msgstr ""
+
+#: templates/admin/points-rules/points-earning/manage-points-earning-rule-template.php:173
+#: templates/admin/points-rules/points-redeeming/manage-points-redeeming-rule-template.php:181
+msgid "Rule Details"
+msgstr ""
+
+#: templates/admin/points-rules/points-earning/manage-points-earning-rule-template.php:174
+msgid ""
+"Define the basic information for this earning rule, including its name, "
+"description, and priority."
+msgstr ""
+
+#: templates/admin/points-rules/points-earning/manage-points-earning-rule-template.php:180
+#: templates/admin/points-rules/points-redeeming/manage-points-redeeming-rule-template.php:188
+msgid "Rule Name"
+msgstr ""
+
+#: templates/admin/points-rules/points-earning/manage-points-earning-rule-template.php:181
+msgid ""
+"Enter a meaningful name for the earning rule (e.g., \"Points for Product "
+"Purchase\")."
+msgstr ""
+
+#: templates/admin/points-rules/points-earning/manage-points-earning-rule-template.php:188
+#: templates/admin/points-rules/points-redeeming/manage-points-redeeming-rule-template.php:196
+msgid "Rule Description"
+msgstr ""
+
+#: templates/admin/points-rules/points-earning/manage-points-earning-rule-template.php:189
+msgid "Enter a meaningful description for the earning rule."
+msgstr ""
+
+#: templates/admin/points-rules/points-earning/manage-points-earning-rule-template.php:195
+#: templates/admin/points-rules/points-earning/points-earning-rules-list-template.php:262
+#: templates/admin/points-rules/points-redeeming/manage-points-redeeming-rule-template.php:203
+#: templates/admin/points-rules/points-redeeming/points-redeeming-rules-list-template.php:261
+msgid "Priority"
+msgstr ""
+
+#: templates/admin/points-rules/points-earning/manage-points-earning-rule-template.php:196
+#: templates/admin/points-rules/points-redeeming/manage-points-redeeming-rule-template.php:204
+msgid ""
+"Assign a priority to this rule. Lower numbers (e.g., \"1\") mean higher "
+"priority and take effect first."
+msgstr ""
+
+#: templates/admin/points-rules/points-earning/manage-points-earning-rule-template.php:206
+#: templates/admin/points-rules/points-earning/points-earning-rules-list-template.php:261
+#: templates/admin/points-rules/points-redeeming/manage-points-redeeming-rule-template.php:212
+#: templates/admin/points-rules/points-redeeming/points-redeeming-rules-list-template.php:260
+#: templates/shortcodes/rewards-table.php:22
+msgid "Type"
+msgstr ""
+
+#: templates/admin/points-rules/points-earning/manage-points-earning-rule-template.php:207
+msgid "Choose the event or action that will award points to customers."
+msgstr ""
+
+#: templates/admin/points-rules/points-earning/manage-points-earning-rule-template.php:226
+msgid "Points Type"
+msgstr ""
+
+#: templates/admin/points-rules/points-earning/manage-points-earning-rule-template.php:227
+msgid "Choose the type of points to award for this rule."
+msgstr ""
+
+#: templates/admin/points-rules/points-earning/manage-points-earning-rule-template.php:232
+msgid "Fixed Points Based on Amount"
+msgstr ""
+
+#: templates/admin/points-rules/points-earning/manage-points-earning-rule-template.php:233
+msgid "Fixed Points"
+msgstr ""
+
+#: templates/admin/points-rules/points-earning/manage-points-earning-rule-template.php:234
+msgid "Percentage Points"
+msgstr ""
+
+#: templates/admin/points-rules/points-earning/manage-points-earning-rule-template.php:240
+#: templates/admin/points-rules/points-redeeming/manage-points-redeeming-rule-template.php:230
+msgid "Points Value"
+msgstr ""
+
+#: templates/admin/points-rules/points-earning/manage-points-earning-rule-template.php:241
+msgid "Enter the number of points to be awarded."
+msgstr ""
+
+#: templates/admin/points-rules/points-earning/manage-points-earning-rule-template.php:266
+#: templates/admin/points-rules/points-redeeming/manage-points-redeeming-rule-template.php:256
+msgid "Icon"
+msgstr ""
+
+#: templates/admin/points-rules/points-earning/manage-points-earning-rule-template.php:267
+#: templates/admin/points-rules/points-redeeming/manage-points-redeeming-rule-template.php:257
+msgid "Choose an icon (100x100px) to represent rule."
+msgstr ""
+
+#: templates/admin/points-rules/points-earning/manage-points-earning-rule-template.php:274
+#: templates/admin/points-rules/points-redeeming/manage-points-redeeming-rule-template.php:264
+msgid "Show to Customer"
+msgstr ""
+
+#: templates/admin/points-rules/points-earning/manage-points-earning-rule-template.php:275
+msgid ""
+"Choose whether to display this rule in the customer’s dashboard so they are "
+"informed about it."
+msgstr ""
+
+#: templates/admin/points-rules/points-earning/manage-points-earning-rule-template.php:280
+#: templates/admin/points-rules/points-redeeming/manage-points-redeeming-rule-template.php:270
+msgid "Show"
+msgstr ""
+
+#: templates/admin/points-rules/points-earning/manage-points-earning-rule-template.php:281
+#: templates/admin/points-rules/points-redeeming/manage-points-redeeming-rule-template.php:271
+msgid "Hide"
+msgstr ""
+
+#: templates/admin/points-rules/points-earning/manage-points-earning-rule-template.php:286
+#: templates/admin/points-rules/points-earning/points-earning-rules-list-template.php:265
+#: templates/admin/points-rules/points-redeeming/manage-points-redeeming-rule-template.php:276
+#: templates/admin/points-rules/points-redeeming/points-redeeming-rules-list-template.php:264
+#: templates/shortcodes/rewards-table.php:25
+msgid "Status"
+msgstr ""
+
+#: templates/admin/points-rules/points-earning/manage-points-earning-rule-template.php:287
+msgid "Set the status to 'active' if you want users earn points from this rule."
+msgstr ""
+
+#: templates/admin/points-rules/points-earning/manage-points-earning-rule-template.php:300
+#: templates/admin/points-rules/points-redeeming/manage-points-redeeming-rule-template.php:327
+msgid "Conditions"
+msgstr ""
+
+#: templates/admin/points-rules/points-earning/manage-points-earning-rule-template.php:301
+#: templates/admin/points-rules/points-redeeming/manage-points-redeeming-rule-template.php:328
+msgid ""
+"These settings help use the reward to particular use-cases or marketing "
+"goals."
+msgstr ""
+
+#: templates/admin/points-rules/points-earning/manage-points-earning-rule-template.php:307
+#: templates/shortcodes/earn-points.php:53
+msgid "Minimum Order Value"
+msgstr ""
+
+#: templates/admin/points-rules/points-earning/manage-points-earning-rule-template.php:308
+msgid "Set the minimum order value required to earn points."
+msgstr ""
+
+#: templates/admin/points-rules/points-earning/manage-points-earning-rule-template.php:317
+msgid "Maximum Points Per Order"
+msgstr ""
+
+#: templates/admin/points-rules/points-earning/manage-points-earning-rule-template.php:318
+msgid "Enter the number of points earned, regardless of order size."
+msgstr ""
+
+#: templates/admin/points-rules/points-earning/manage-points-earning-rule-template.php:327
+#: templates/admin/points-rules/points-redeeming/manage-points-redeeming-rule-template.php:443
+msgid "Applicable on Days"
+msgstr ""
+
+#: templates/admin/points-rules/points-earning/manage-points-earning-rule-template.php:328
+#: templates/admin/points-rules/points-redeeming/manage-points-redeeming-rule-template.php:444
+msgid "All Days"
+msgstr ""
+
+#: templates/admin/points-rules/points-earning/manage-points-earning-rule-template.php:329
+#: templates/admin/points-rules/points-redeeming/manage-points-redeeming-rule-template.php:445
+msgid ""
+"Choose the days of the week when this rule can be applied. Leave empty to "
+"allow all days."
+msgstr ""
+
+#: templates/admin/points-rules/points-earning/manage-points-earning-rule-template.php:334
+#: templates/admin/points-rules/points-redeeming/manage-points-redeeming-rule-template.php:450
+msgid "Monday"
+msgstr ""
+
+#: templates/admin/points-rules/points-earning/manage-points-earning-rule-template.php:335
+#: templates/admin/points-rules/points-redeeming/manage-points-redeeming-rule-template.php:451
+msgid "Tuesday"
+msgstr ""
+
+#: templates/admin/points-rules/points-earning/manage-points-earning-rule-template.php:336
+#: templates/admin/points-rules/points-redeeming/manage-points-redeeming-rule-template.php:452
+msgid "Wednesday"
+msgstr ""
+
+#: templates/admin/points-rules/points-earning/manage-points-earning-rule-template.php:337
+#: templates/admin/points-rules/points-redeeming/manage-points-redeeming-rule-template.php:453
+msgid "Thursday"
+msgstr ""
+
+#: templates/admin/points-rules/points-earning/manage-points-earning-rule-template.php:338
+#: templates/admin/points-rules/points-redeeming/manage-points-redeeming-rule-template.php:454
+msgid "Friday"
+msgstr ""
+
+#: templates/admin/points-rules/points-earning/manage-points-earning-rule-template.php:339
+#: templates/admin/points-rules/points-redeeming/manage-points-redeeming-rule-template.php:455
+msgid "Saturday"
+msgstr ""
+
+#: templates/admin/points-rules/points-earning/manage-points-earning-rule-template.php:340
+#: templates/admin/points-rules/points-redeeming/manage-points-redeeming-rule-template.php:456
+msgid "Sunday"
+msgstr ""
+
+#: templates/admin/points-rules/points-earning/manage-points-earning-rule-template.php:349
+#: templates/admin/points-rules/points-redeeming/manage-points-redeeming-rule-template.php:465
+msgid "Applicable to"
+msgstr ""
+
+#: templates/admin/points-rules/points-earning/manage-points-earning-rule-template.php:350
+#: templates/admin/points-rules/points-redeeming/manage-points-redeeming-rule-template.php:466
+msgid "Choose which users this rule should apply to."
+msgstr ""
+
+#: templates/admin/points-rules/points-earning/manage-points-earning-rule-template.php:355
+#: templates/admin/points-rules/points-redeeming/manage-points-redeeming-rule-template.php:471
+msgid "All Users"
+msgstr ""
+
+#: templates/admin/points-rules/points-earning/manage-points-earning-rule-template.php:356
+#: templates/admin/points-rules/points-redeeming/manage-points-redeeming-rule-template.php:472
+msgid "Specific User Roles"
+msgstr ""
+
+#: templates/admin/points-rules/points-earning/manage-points-earning-rule-template.php:357
+#: templates/admin/points-rules/points-redeeming/manage-points-redeeming-rule-template.php:473
+msgid "Specific Levels"
+msgstr ""
+
+#: templates/admin/points-rules/points-earning/manage-points-earning-rule-template.php:368
+#: templates/admin/points-rules/points-redeeming/manage-points-redeeming-rule-template.php:484
+msgid "Choose User Roles"
+msgstr ""
+
+#: templates/admin/points-rules/points-earning/manage-points-earning-rule-template.php:369
+#: templates/admin/points-rules/points-redeeming/manage-points-redeeming-rule-template.php:485
+msgid "Restrict earning rule to specific user roles."
+msgstr ""
+
+#: templates/admin/points-rules/points-earning/manage-points-earning-rule-template.php:382
+#: templates/admin/points-rules/points-redeeming/manage-points-redeeming-rule-template.php:498
+msgid "Schedule"
+msgstr ""
+
+#: templates/admin/points-rules/points-earning/manage-points-earning-rule-template.php:383
+#: templates/admin/points-rules/points-redeeming/manage-points-redeeming-rule-template.php:499
+msgid ""
+"Set a time window during which this earning rule will be active and visible "
+"to customers."
+msgstr ""
+
+#: templates/admin/points-rules/points-earning/manage-points-earning-rule-template.php:392
+#: templates/admin/points-rules/points-redeeming/manage-points-redeeming-rule-template.php:508
+msgid "Leave empty to start immediately."
+msgstr ""
+
+#: templates/admin/points-rules/points-earning/manage-points-earning-rule-template.php:396
+#: templates/admin/points-rules/points-earning/points-earning-rules-list-template.php:263
+#: templates/admin/points-rules/points-redeeming/manage-points-redeeming-rule-template.php:512
+#: templates/admin/points-rules/points-redeeming/points-redeeming-rules-list-template.php:262
+msgid "Start Date"
+msgstr ""
+
+#: templates/admin/points-rules/points-earning/manage-points-earning-rule-template.php:405
+#: templates/admin/points-rules/points-earning/points-earning-rules-list-template.php:264
+#: templates/admin/points-rules/points-redeeming/manage-points-redeeming-rule-template.php:521
+#: templates/admin/points-rules/points-redeeming/points-redeeming-rules-list-template.php:263
+msgid "End Date"
+msgstr ""
+
+#: templates/admin/points-rules/points-earning/manage-points-earning-rule-template.php:424
+#: templates/admin/points-rules/points-redeeming/manage-points-redeeming-rule-template.php:540
+msgid "Save Rule"
+msgstr ""
+
+#: templates/admin/points-rules/points-earning/points-earning-rules-list-template.php:45
+#: templates/admin/points-rules/points-redeeming/points-redeeming-rules-list-template.php:44
+msgid "Rule List"
+msgstr ""
+
+#: templates/admin/points-rules/points-earning/points-earning-rules-list-template.php:46
+#: templates/admin/points-rules/points-redeeming/points-redeeming-rules-list-template.php:45
+msgid "Rules List"
+msgstr ""
+
+#: templates/admin/points-rules/points-earning/points-earning-rules-list-template.php:178
+#: templates/admin/points-rules/points-redeeming/points-redeeming-rules-list-template.php:177
+msgid "%d rule(s) deleted successfully."
+msgstr ""
+
+#: templates/admin/points-rules/points-earning/points-earning-rules-list-template.php:180
+#: templates/admin/points-rules/points-redeeming/points-redeeming-rules-list-template.php:179
+msgid "Status changed for %d rule(s) successfully."
+msgstr ""
+
+#: templates/admin/points-rules/points-earning/points-earning-rules-list-template.php:187
+#: templates/admin/points-rules/points-redeeming/points-redeeming-rules-list-template.php:186
+msgid "%d rule(s) not exists."
+msgstr ""
+
+#: templates/admin/points-rules/points-earning/points-earning-rules-list-template.php:192
+#: templates/admin/points-rules/points-redeeming/points-redeeming-rules-list-template.php:191
+msgid "Select rule(s) first."
+msgstr ""
+
+#: templates/admin/points-rules/points-earning/points-earning-rules-list-template.php:197
+#: templates/admin/points-rules/points-earning/points-earning-rules-list-template.php:228
+#: templates/admin/points-rules/points-redeeming/points-redeeming-rules-list-template.php:196
+#: templates/admin/points-rules/points-redeeming/points-redeeming-rules-list-template.php:227
+#: templates/admin/users/users-list-template.php:203
+#: templates/admin/users/users-list-template.php:235
+msgid "Invalid nonce. Security check failed!!!"
+msgstr ""
+
+#: templates/admin/points-rules/points-earning/points-earning-rules-list-template.php:219
+#: templates/admin/points-rules/points-redeeming/points-redeeming-rules-list-template.php:218
+msgid "Rule is deleted successfully."
+msgstr ""
+
+#: templates/admin/points-rules/points-earning/points-earning-rules-list-template.php:222
+#: templates/admin/points-rules/points-redeeming/points-redeeming-rules-list-template.php:221
+msgid "Rule not exists."
+msgstr ""
+
+#: templates/admin/points-rules/points-earning/points-earning-rules-list-template.php:240
+#: templates/admin/points-rules/points-redeeming/points-redeeming-rules-list-template.php:239
+msgid "No rules avaliable."
+msgstr ""
+
+#: templates/admin/points-rules/points-earning/points-earning-rules-list-template.php:260
+#: templates/admin/points-rules/points-redeeming/points-redeeming-rules-list-template.php:259
+#: templates/admin/users/users-list-template.php:267
+msgid "Name"
+msgstr ""
+
+#: templates/admin/points-rules/points-earning/points-earning-rules-list-template.php:321
+#: templates/admin/points-rules/points-redeeming/points-redeeming-rules-list-template.php:320
+msgid "Edit"
+msgstr ""
+
+#: templates/admin/points-rules/points-earning/points-earning-rules-list-template.php:322
+#: templates/admin/points-rules/points-earning/points-earning-rules-list-template.php:337
+#: templates/admin/points-rules/points-redeeming/points-redeeming-rules-list-template.php:321
+#: templates/admin/points-rules/points-redeeming/points-redeeming-rules-list-template.php:336
+#: templates/admin/users/users-list-template.php:330
+#: templates/admin/users/users-list-template.php:343
+msgid "Delete"
+msgstr ""
+
+#: templates/admin/points-rules/points-earning/points-earning-rules-list-template.php:335
+#: templates/admin/points-rules/points-redeeming/points-redeeming-rules-list-template.php:334
+msgid "Set Active"
+msgstr ""
+
+#: templates/admin/points-rules/points-earning/points-earning-rules-list-template.php:336
+#: templates/admin/points-rules/points-redeeming/points-redeeming-rules-list-template.php:335
+msgid "Set Inactive"
+msgstr ""
+
+#: templates/admin/points-rules/points-earning-template.php:32
+#: templates/admin/points-rules/points-redeeming-template.php:32
+msgid "Rule is saved successfully."
+msgstr ""
+
+#: templates/admin/points-rules/points-redeeming/manage-points-redeeming-rule-template.php:175
+msgid ""
+"Configure the conditions under which customers can redeem points on your "
+"store."
+msgstr ""
+
+#: templates/admin/points-rules/points-redeeming/manage-points-redeeming-rule-template.php:182
+msgid "These settings define how the rule works and how it appears to customers."
+msgstr ""
+
+#: templates/admin/points-rules/points-redeeming/manage-points-redeeming-rule-template.php:189
+msgid ""
+"Enter a meaningful name for the redeeming rule (e.g., \"100 Points for $10 "
+"Discount\")."
+msgstr ""
+
+#: templates/admin/points-rules/points-redeeming/manage-points-redeeming-rule-template.php:197
+msgid "Enter a meaningful description for the redeeming rule."
+msgstr ""
+
+#: templates/admin/points-rules/points-redeeming/manage-points-redeeming-rule-template.php:213
+msgid "Choose the event or action that will allow customers to redeem points."
+msgstr ""
+
+#: templates/admin/points-rules/points-redeeming/manage-points-redeeming-rule-template.php:231
+msgid "Enter the number of points used to redeem this reward."
+msgstr ""
+
+#: templates/admin/points-rules/points-redeeming/manage-points-redeeming-rule-template.php:249
+#: templates/admin/points-rules/points-redeeming/manage-points-redeeming-rule-template.php:250
+msgid "Discount"
+msgstr ""
+
+#: templates/admin/points-rules/points-redeeming/manage-points-redeeming-rule-template.php:265
+msgid ""
+"Choose whether to display this rule in the customer's dashboard so they are "
+"informed about it."
+msgstr ""
+
+#: templates/admin/points-rules/points-redeeming/manage-points-redeeming-rule-template.php:277
+msgid "Set the status to 'active' if you want users redeem points from this rule."
+msgstr ""
+
+#: templates/admin/points-rules/points-redeeming/manage-points-redeeming-rule-template.php:290
+msgid "Coupon"
+msgstr ""
+
+#: templates/admin/points-rules/points-redeeming/manage-points-redeeming-rule-template.php:291
+msgid ""
+"Define the basic details of the coupon your customers will receive—name it, "
+"set its expiry, and choose whether it can be shared."
+msgstr ""
+
+#: templates/admin/points-rules/points-redeeming/manage-points-redeeming-rule-template.php:297
+msgid "Coupon Label"
+msgstr ""
+
+#: templates/admin/points-rules/points-redeeming/manage-points-redeeming-rule-template.php:298
+msgid "Set the coupon label for the reward which gets shown in the cart."
+msgstr ""
+
+#: templates/admin/points-rules/points-redeeming/manage-points-redeeming-rule-template.php:305
+msgid "Coupon Expiry"
+msgstr ""
+
+#: templates/admin/points-rules/points-redeeming/manage-points-redeeming-rule-template.php:306
+msgid "Set the coupon expiry for the reward. Leave empty for no expiry."
+msgstr ""
+
+#: templates/admin/points-rules/points-redeeming/manage-points-redeeming-rule-template.php:309
+msgid "Days"
+msgstr ""
+
+#: templates/admin/points-rules/points-redeeming/manage-points-redeeming-rule-template.php:313
+msgid "Allow Sharing"
+msgstr ""
+
+#: templates/admin/points-rules/points-redeeming/manage-points-redeeming-rule-template.php:314
+msgid "Choose whether the generated coupon can be shared and used by others."
+msgstr ""
+
+#: templates/admin/points-rules/points-redeeming/manage-points-redeeming-rule-template.php:320
+msgid "No"
+msgstr ""
+
+#: templates/admin/points-rules/points-redeeming/manage-points-redeeming-rule-template.php:334
+msgid "Apply Rule To Products"
+msgstr ""
+
+#: templates/admin/points-rules/points-redeeming/manage-points-redeeming-rule-template.php:335
+msgid "Choose products for which you want your users to redeem reward."
+msgstr ""
+
+#: templates/admin/points-rules/points-redeeming/manage-points-redeeming-rule-template.php:340
+msgid "All Products"
+msgstr ""
+
+#: templates/admin/points-rules/points-redeeming/manage-points-redeeming-rule-template.php:342
+msgid "Specific Products"
+msgstr ""
+
+#: templates/admin/points-rules/points-redeeming/manage-points-redeeming-rule-template.php:343
+msgid "Products of Specific Categories"
+msgstr ""
+
+#: templates/admin/points-rules/points-redeeming/manage-points-redeeming-rule-template.php:355
+msgid "Choose Products"
+msgstr ""
+
+#: templates/admin/points-rules/points-redeeming/manage-points-redeeming-rule-template.php:356
+msgid "Select specific products for this rule."
+msgstr ""
+
+#: templates/admin/points-rules/points-redeeming/manage-points-redeeming-rule-template.php:367
+msgid "Choose Categories"
+msgstr ""
+
+#: templates/admin/points-rules/points-redeeming/manage-points-redeeming-rule-template.php:368
+msgid "Select specific categories for this rule."
+msgstr ""
+
+#: templates/admin/points-rules/points-redeeming/manage-points-redeeming-rule-template.php:380
+msgid ""
+"Set the minimum cart total (in currency) required for this rule to apply. "
+"Leave empty for no limit."
+msgstr ""
+
+#: templates/admin/points-rules/points-redeeming/manage-points-redeeming-rule-template.php:392
+msgid ""
+"Set the maximum cart total (in currency) required for this rule to apply. "
+"Leave empty for no limit."
+msgstr ""
+
+#: templates/admin/points-rules/points-redeeming/manage-points-redeeming-rule-template.php:403
+#: templates/shortcodes/redeem-points.php:61
+msgid "Minimum Points Required"
+msgstr ""
+
+#: templates/admin/points-rules/points-redeeming/manage-points-redeeming-rule-template.php:404
+msgid ""
+"Minimum points a customer must convert in a single coupon. Leave empty for "
+"no limit."
+msgstr ""
+
+#: templates/admin/points-rules/points-redeeming/manage-points-redeeming-rule-template.php:413
+msgid "Maximum Points Required"
+msgstr ""
+
+#: templates/admin/points-rules/points-redeeming/manage-points-redeeming-rule-template.php:414
+msgid ""
+"Maximum points a customer can convert in a single coupon. Leave empty for "
+"no limit."
+msgstr ""
+
+#: templates/admin/points-rules/points-redeeming/manage-points-redeeming-rule-template.php:423
+msgid "Minimum User Points Balance"
+msgstr ""
+
+#: templates/admin/points-rules/points-redeeming/manage-points-redeeming-rule-template.php:424
+msgid ""
+"Only apply this rule if the user has at least this many points in their "
+"account. Leave empty for no limit."
+msgstr ""
+
+#: templates/admin/points-rules/points-redeeming/manage-points-redeeming-rule-template.php:433
+msgid "Maximum User Points Balance"
+msgstr ""
+
+#: templates/admin/points-rules/points-redeeming/manage-points-redeeming-rule-template.php:434
+msgid ""
+"Only apply this rule if the user has this many points or fewer in their "
+"account. Leave empty for no limit."
+msgstr ""
+
+#: templates/admin/users/users-list-template.php:45
+msgid "User List"
+msgstr ""
+
+#: templates/admin/users/users-list-template.php:46
+msgid "Users List"
+msgstr ""
+
+#: templates/admin/users/users-list-template.php:184
+msgid "%d user(s) deleted successfully."
+msgstr ""
+
+#: templates/admin/users/users-list-template.php:186
+msgid "Status changed for %d user(s) successfully."
+msgstr ""
+
+#: templates/admin/users/users-list-template.php:193
+msgid "%d user(s) not exists."
+msgstr ""
+
+#: templates/admin/users/users-list-template.php:198
+msgid "Select user(s) to delete."
+msgstr ""
+
+#: templates/admin/users/users-list-template.php:226
+msgid "User is deleted successfully."
+msgstr ""
+
+#: templates/admin/users/users-list-template.php:229
+msgid "User not exists."
+msgstr ""
+
+#: templates/admin/users/users-list-template.php:247
+msgid "No users avaliable."
+msgstr ""
+
+#: templates/admin/users/users-list-template.php:269
+msgid "Earned Points"
+msgstr ""
+
+#: templates/admin/users/users-list-template.php:270
+msgid "Points to Redeem"
+msgstr ""
+
+#: templates/admin/users/users-list-template.php:271
+msgid "Rank"
+msgstr ""
+
+#: templates/admin/users/users-list-template.php:329
+msgid "View"
+msgstr ""
+
+#: templates/admin/users/users-list-template.php:344
+msgid "Change Affiliate Status to Pending"
+msgstr ""
+
+#: templates/admin/users/users-list-template.php:345
+msgid "Approve Affiliate"
+msgstr ""
+
+#: templates/admin/users/users-list-template.php:346
+msgid "Reject Affiliate"
+msgstr ""
+
+#: templates/admin/users/users-list-template.php:347
+msgid "Ban Affiliate"
+msgstr ""
+
+#: templates/emails/plain/points-and-rewards.php:18
+#: templates/emails/plain/points-and-rewards.php:21
+#: templates/emails/points-and-rewards.php:20
+#: templates/emails/points-and-rewards.php:25
+#. translators: %s Display name
+#. translators: %s Customer email
+msgid "Hi %s,"
+msgstr ""
+
+#: templates/emails/plain/points-and-rewards.php:28
+#: templates/emails/points-and-rewards.php:35
+msgid "We are looking forward to seeing you again."
+msgstr ""
+
+#: templates/shortcodes/details-info.php:31
+msgid "Total Earned %s"
+msgstr ""
+
+#: templates/shortcodes/details-info.php:36
+msgid "Available %s"
+msgstr ""
+
+#: templates/shortcodes/details-info.php:41
+msgid "Redeemed %s"
+msgstr ""
+
+#: templates/shortcodes/details-info.php:46
+msgid "Converted Coupons"
+msgstr ""
+
+#: templates/shortcodes/details-info.php:51
+msgid "Total Referrals"
+msgstr ""
+
+#: templates/shortcodes/earn-points.php:25
+msgid "Ways You Can Earn Points"
+msgstr ""
+
+#: templates/shortcodes/earn-points.php:61
+#: templates/shortcodes/redeem-points.php:119
+msgid "Max Points Per Order"
+msgstr ""
+
+#: templates/shortcodes/earn-points.php:89
+#: templates/shortcodes/earn-points.php:93
+msgid "+%d %s"
+msgstr ""
+
+#: templates/shortcodes/earn-points.php:91
+msgid "+%d %s for every %s spent"
+msgstr ""
+
+#: templates/shortcodes/earn-points.php:95
+msgid "+%s%% of order as %s"
+msgstr ""
+
+#: templates/shortcodes/earn-points.php:113
+#: templates/shortcodes/redeem-points.php:167
+msgid "Special Conditions"
+msgstr ""
+
+#: templates/shortcodes/earn-points.php:129
+msgid "On reaching %s"
+msgstr ""
+
+#: templates/shortcodes/earn-points.php:142
+msgid "Claim Points"
+msgstr ""
+
+#: templates/shortcodes/earn-points.php:148
+msgid "Claimed"
+msgstr ""
+
+#: templates/shortcodes/earn-points.php:155
+msgid "Shop Now"
+msgstr ""
+
+#: templates/shortcodes/earn-points.php:161
+msgid "Get Referral Link"
+msgstr ""
+
+#: templates/shortcodes/earn-points.php:174
+msgid "Set Birthday"
+msgstr ""
+
+#: templates/shortcodes/earn-points.php:180
+msgid "Birthday Set"
+msgstr ""
+
+#: templates/shortcodes/earn-points.php:200
+msgid ""
+"Share your referral link and earn %d %s when someone signs up using it. "
+"They'll also receive %d %s on registration as a welcome bonus!"
+msgstr ""
+
+#: templates/shortcodes/earn-points.php:202
+msgid "Share your referral link and earn %d %s when someone signs up using it."
+msgstr ""
+
+#: templates/shortcodes/earn-points.php:209
+msgid "Your Referral URL"
+msgstr ""
+
+#: templates/shortcodes/logs-table.php:37
+msgid "No logs yet."
+msgstr ""
+
+#: templates/shortcodes/logs-table.php:52
+#: templates/shortcodes/rewards-table.php:50
+msgid "Previous"
+msgstr ""
+
+#: templates/shortcodes/logs-table.php:53
+#: templates/shortcodes/rewards-table.php:51
+msgid "Next"
+msgstr ""
+
+#: templates/shortcodes/navigation.php:21
+msgid "Earn"
+msgstr ""
+
+#: templates/shortcodes/navigation.php:22
+msgid "Redeem"
+msgstr ""
+
+#: templates/shortcodes/navigation.php:23
+msgid "Rewards"
+msgstr ""
+
+#: templates/shortcodes/redeem-points.php:22
+msgid "Ways You Can Redeem Points"
+msgstr ""
+
+#: templates/shortcodes/redeem-points.php:70
+msgid "Maximum Points Allowed"
+msgstr ""
+
+#: templates/shortcodes/redeem-points.php:144
+#: templates/shortcodes/redeem-points.php:248
+#: templates/shortcodes/redeem-points.php:315
+msgid "%d %s = %s"
+msgstr ""
+
+#: templates/shortcodes/redeem-points.php:183
+#: templates/shortcodes/redeem-points.php:187
+msgid "%s discount"
+msgstr ""
+
+#: templates/shortcodes/redeem-points.php:209
+#: templates/shortcodes/redeem-points.php:329
+msgid "Redeem Now"
+msgstr ""
+
+#: templates/shortcodes/redeem-points.php:242
+msgid "Conversion Details"
+msgstr ""
+
+#: templates/shortcodes/redeem-points.php:247
+msgid "Conversion Rate"
+msgstr ""
+
+#: templates/shortcodes/redeem-points.php:256
+msgid "No Limit"
+msgstr ""
+
+#: templates/shortcodes/redeem-points.php:313
+msgid ""
+"Redeem your points for a discount. Enter the number of points you want to "
+"redeem below."
+msgstr ""
+
+#: templates/shortcodes/rewards-table.php:21
+msgid "Code"
+msgstr ""
+
+#: templates/shortcodes/rewards-table.php:23
+msgid "Created On"
+msgstr ""
+
+#: templates/shortcodes/rewards-table.php:24
+msgid "Expiry"
+msgstr ""
+
+#: templates/shortcodes/rewards-table.php:26
+msgid "Action"
+msgstr ""
+
+#: templates/shortcodes/rewards-table.php:36
+msgid "No rewards yet."
+msgstr ""
+
+#. Plugin Name of the plugin/theme
+msgid "LoyaltyX - Points and Rewards for WooCommerce"
+msgstr ""
+
+#. Plugin URI of the plugin/theme
+msgid ""
+"https://devdiggers.com/woocommerce-points-and-rewards/?utm_source=LoyaltyX%2"
+"0-%20Points%20and%20Rewards%20for%20WooCommerce&utm_medium=Plugins%20List&"
+"utm_campaign=WooCommerce%20Extensions"
+msgstr ""
+
+#. Description of the plugin/theme
+msgid ""
+"Reward customers with points for purchases and activities, redeemable for "
+"discounts, free products, and special rewards."
+msgstr ""
+
+#. Author of the plugin/theme
+msgid "DevDiggers"
+msgstr ""
+
+#. Author URI of the plugin/theme
+msgid "https://devdiggers.com/"
+msgstr ""
