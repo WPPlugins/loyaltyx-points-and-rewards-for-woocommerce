@@ -5,7 +5,7 @@
  * Plugin URI: https://devdiggers.com/product/woocommerce-points-and-rewards/?utm_source=LoyaltyX%20-%20Points%20and%20Rewards%20for%20WooCommerce&utm_medium=Plugins%20List&utm_campaign=WooCommerce%20Extensions
  * Author: DevDiggers
  * Author URI: https://devdiggers.com/
- * Version: 1.0.1
+ * Version: 1.0.2
  * Text Domain: loyaltyx-points-and-rewards-for-woocommerce
  * Domain Path: /i18n
  * WC requires at least: 9.0.0
@@ -26,8 +26,6 @@ use DDWCPointsAndRewards\Includes\DDWCPR_File_Handler;
 defined( 'ABSPATH' ) || exit();
 
 // Define Constants.
-defined( 'DDWCPR_PLUGIN_FILE' ) || define( 'DDWCPR_PLUGIN_FILE', plugin_dir_path( __FILE__ ) );
-defined( 'DDWCPR_PLUGIN_URL' ) || define( 'DDWCPR_PLUGIN_URL', plugin_dir_url( __FILE__ ) );
 defined( 'DEVDIGGERS_FREE_PLUGIN' ) || define( 'DEVDIGGERS_FREE_PLUGIN', true );
 
 if ( ! class_exists( 'DDWCPR_Free_Init' ) ) {
@@ -149,6 +147,8 @@ if ( ! class_exists( 'DDWCPR_Free_Init' ) ) {
 // Load DevDiggers Framework if not loaded already.
 add_action( 'plugins_loaded', function() {
 	if ( ! class_exists( 'DDWCPR_Init' ) ) {
+		defined( 'DDWCPR_PLUGIN_FILE' ) || define( 'DDWCPR_PLUGIN_FILE', plugin_dir_path( __FILE__ ) );
+		defined( 'DDWCPR_PLUGIN_URL' ) || define( 'DDWCPR_PLUGIN_URL', plugin_dir_url( __FILE__ ) );
 		// Load Free version.
 		DDWCPR_Free_Init::get_instance();
 
@@ -161,7 +161,10 @@ add_action( 'plugins_loaded', function() {
 				$prefix       = explode( '-', $current_page )[0];
 
 				if ( 0 === strpos( $prefix, 'ddwc' ) || 0 === strpos( $prefix, 'ddwp' ) ) {
-					if ( 'ddwcpr' !== $prefix ) {
+					$pro_class  = strtoupper( $prefix ) . '_Init';
+					$free_class = strtoupper( $prefix ) . '_Free_Init';
+
+					if ( class_exists( $free_class ) && ! class_exists( $pro_class ) && 'ddwcpr' !== $prefix ) {
 						$should_load = false;
 					}
 				}
@@ -181,5 +184,5 @@ add_action( 'before_woocommerce_init', function() {
 	}
 } );
 
-require_once DDWCPR_PLUGIN_FILE . 'includes/install.php';
+require_once plugin_dir_path( __FILE__ ) . 'includes/install.php';
 register_activation_hook( __FILE__, [ 'DDWCPR_Install', 'ddwcpr_on_plugin_activation' ] );

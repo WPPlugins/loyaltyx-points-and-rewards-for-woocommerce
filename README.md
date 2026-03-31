@@ -1,11 +1,11 @@
 # LoyaltyX
 
-**Contributors:** DevDiggers  
-**Plugin URI:** https://devdiggers.com/woocommerce-extensions/  
-**Author:** DevDiggers  
-**Author URI:** https://devdiggers.com/  
-**Version:** 1.0.1  
-**License:** GNU General Public License v3.0  
+**Contributors:** DevDiggers
+**Plugin URI:** https://devdiggers.com/woocommerce-extensions/
+**Author:** DevDiggers
+**Author URI:** https://devdiggers.com/
+**Version:** 1.0.2
+**License:** GNU General Public License v3.0
 **License URI:** http://www.gnu.org/licenses/gpl-3.0.html
 
 **WordPress Requirements:**
@@ -157,6 +157,9 @@ Yes, points are automatically deducted when orders are cancelled, failed, or ref
 ---
 
 ## Changelog
+
+### Version 1.0.2
+- Resolved the issue of plugin conflict with other DevDiggers plugins.
 
 ### Version 1.0.1
 - Updated DevDiggers Framework code
