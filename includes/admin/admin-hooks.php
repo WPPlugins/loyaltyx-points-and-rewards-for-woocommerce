@@ -25,8 +25,6 @@ if ( ! class_exists( 'DDWCPR_Admin_Hooks' ) ) {
 
 			add_filter( 'woocommerce_enable_admin_help_tab', '__return_false' );
 
-			add_filter( 'admin_footer_text', [ $this, 'ddwcpr_set_admin_footer_text' ], 99 );
-
 			add_action( 'admin_init', [ $this, 'ddwcpr_register_settings' ] );
 
 			add_action( 'show_user_profile', [ $this, 'ddwcpr_add_custom_fields_in_user_data_form' ] );

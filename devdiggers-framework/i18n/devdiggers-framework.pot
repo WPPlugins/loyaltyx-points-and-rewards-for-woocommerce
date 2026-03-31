@@ -5,7 +5,7 @@ msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: "
 "https://wordpress.org/support/plugin/devdiggers-framework\n"
-"POT-Creation-Date: 2026-01-11 12:52:01+00:00\n"
+"POT-Creation-Date: 2026-03-03 19:06:25+00:00\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=utf-8\n"
 "Content-Transfer-Encoding: 8bit\n"
@@ -63,55 +63,60 @@ msgstr ""
 msgid "Dashboard"
 msgstr ""
 
-#: devdiggers-framework/includes/class-ddfw-ajax.php:90
-#: devdiggers-framework/includes/class-ddfw-ajax.php:134
-#: devdiggers-framework/includes/class-ddfw-ajax.php:164
-#: devdiggers-framework/includes/class-ddfw-ajax.php:194
-#: devdiggers-framework/includes/class-ddfw-ajax.php:219
-#: includes/class-ddfw-ajax.php:90 includes/class-ddfw-ajax.php:134
-#: includes/class-ddfw-ajax.php:164 includes/class-ddfw-ajax.php:194
-#: includes/class-ddfw-ajax.php:219
+#: devdiggers-framework/includes/class-ddfw-admin.php:60
+#: includes/class-ddfw-admin.php:60
+msgid "Extensions"
+msgstr ""
+
+#: devdiggers-framework/includes/class-ddfw-ajax.php:92
+#: devdiggers-framework/includes/class-ddfw-ajax.php:136
+#: devdiggers-framework/includes/class-ddfw-ajax.php:166
+#: devdiggers-framework/includes/class-ddfw-ajax.php:198
+#: devdiggers-framework/includes/class-ddfw-ajax.php:223
+#: includes/class-ddfw-ajax.php:92 includes/class-ddfw-ajax.php:136
+#: includes/class-ddfw-ajax.php:166 includes/class-ddfw-ajax.php:198
+#: includes/class-ddfw-ajax.php:223
 msgid "Security check failed!"
 msgstr ""
 
-#: devdiggers-framework/includes/class-ddfw-ajax.php:214
-#: includes/class-ddfw-ajax.php:214
+#: devdiggers-framework/includes/class-ddfw-ajax.php:218
+#: includes/class-ddfw-ajax.php:218
 msgid "Insufficient permissions"
 msgstr ""
 
-#: devdiggers-framework/includes/class-ddfw-ajax.php:231
-#: includes/class-ddfw-ajax.php:231
+#: devdiggers-framework/includes/class-ddfw-ajax.php:235
+#: includes/class-ddfw-ajax.php:235
 msgid "Security check failed."
 msgstr ""
 
-#: devdiggers-framework/includes/class-ddfw-ajax.php:237
-#: includes/class-ddfw-ajax.php:237
+#: devdiggers-framework/includes/class-ddfw-ajax.php:241
+#: includes/class-ddfw-ajax.php:241
 msgid "Please enter a valid email address."
 msgstr ""
 
-#: devdiggers-framework/includes/class-ddfw-ajax.php:242
-#: includes/class-ddfw-ajax.php:242
+#: devdiggers-framework/includes/class-ddfw-ajax.php:246
+#: includes/class-ddfw-ajax.php:246
 msgid "You must be logged in to subscribe."
 msgstr ""
 
-#: devdiggers-framework/includes/class-ddfw-ajax.php:248
-#: includes/class-ddfw-ajax.php:248
+#: devdiggers-framework/includes/class-ddfw-ajax.php:252
+#: includes/class-ddfw-ajax.php:252
 msgid "You are already subscribed to our newsletter."
 msgstr ""
 
-#: devdiggers-framework/includes/class-ddfw-ajax.php:269
-#: includes/class-ddfw-ajax.php:269
+#: devdiggers-framework/includes/class-ddfw-ajax.php:273
+#: includes/class-ddfw-ajax.php:273
 msgid "Failed to connect to newsletter service. Please try again."
 msgstr ""
 
-#: devdiggers-framework/includes/class-ddfw-ajax.php:280
+#: devdiggers-framework/includes/class-ddfw-ajax.php:284
 #: devdiggers-framework/includes/class-ddfw-assets.php:100
-#: includes/class-ddfw-ajax.php:280 includes/class-ddfw-assets.php:100
+#: includes/class-ddfw-ajax.php:284 includes/class-ddfw-assets.php:100
 msgid "Thank you for subscribing!"
 msgstr ""
 
-#: devdiggers-framework/includes/class-ddfw-ajax.php:282
-#: includes/class-ddfw-ajax.php:282
+#: devdiggers-framework/includes/class-ddfw-ajax.php:286
+#: includes/class-ddfw-ajax.php:286
 msgid "Subscription failed. Please try again."
 msgstr ""
 
@@ -161,83 +166,76 @@ msgstr ""
 msgid "Are you sure you want to delete?"
 msgstr ""
 
-#: devdiggers-framework/includes/class-ddfw-form-field.php:95
-#: includes/class-ddfw-form-field.php:95
+#: devdiggers-framework/includes/class-ddfw-form-field.php:96
+#: includes/class-ddfw-form-field.php:96
 msgid "required"
 msgstr ""
 
-#: devdiggers-framework/includes/class-ddfw-form-field.php:169
 #: devdiggers-framework/includes/class-ddfw-form-field.php:170
-#: includes/class-ddfw-form-field.php:169
+#: devdiggers-framework/includes/class-ddfw-form-field.php:171
 #: includes/class-ddfw-form-field.php:170
+#: includes/class-ddfw-form-field.php:171
 msgid "Select a country / region&hellip;"
 msgstr ""
 
-#: devdiggers-framework/includes/class-ddfw-form-field.php:176
 #: devdiggers-framework/includes/class-ddfw-form-field.php:177
-#: includes/class-ddfw-form-field.php:176
+#: devdiggers-framework/includes/class-ddfw-form-field.php:178
 #: includes/class-ddfw-form-field.php:177
+#: includes/class-ddfw-form-field.php:178
 msgid "Update country / region"
 msgstr ""
 
-#: devdiggers-framework/includes/class-ddfw-form-field.php:197
-#: devdiggers-framework/includes/class-ddfw-form-field.php:198
-#: includes/class-ddfw-form-field.php:197
-#: includes/class-ddfw-form-field.php:198
-msgid "Select an option&hellip;"
-msgstr ""
-
-#: devdiggers-framework/includes/class-ddfw-form-field.php:267
-#: includes/class-ddfw-form-field.php:267
+#: devdiggers-framework/includes/class-ddfw-form-field.php:249
+#: includes/class-ddfw-form-field.php:249
 msgid "Choose an option"
 msgstr ""
 
-#: devdiggers-framework/includes/class-ddfw-form-field.php:343
-#: includes/class-ddfw-form-field.php:343
+#: devdiggers-framework/includes/class-ddfw-form-field.php:325
+#: includes/class-ddfw-form-field.php:325
 msgid "Replace Image"
 msgstr ""
 
-#: devdiggers-framework/includes/class-ddfw-form-field.php:346
-#: includes/class-ddfw-form-field.php:346
+#: devdiggers-framework/includes/class-ddfw-form-field.php:328
+#: includes/class-ddfw-form-field.php:328
 msgid "Remove Image"
 msgstr ""
 
-#: devdiggers-framework/includes/class-ddfw-form-field.php:351
-#: includes/class-ddfw-form-field.php:351
+#: devdiggers-framework/includes/class-ddfw-form-field.php:333
+#: includes/class-ddfw-form-field.php:333
 msgid "Hover on the image to replace or remove"
 msgstr ""
 
-#: devdiggers-framework/includes/class-ddfw-form-field.php:357
-#: includes/class-ddfw-form-field.php:357
+#: devdiggers-framework/includes/class-ddfw-form-field.php:339
+#: includes/class-ddfw-form-field.php:339
 msgid "Upload Image"
 msgstr ""
 
-#: devdiggers-framework/includes/class-ddfw-form-field.php:358
-#: includes/class-ddfw-form-field.php:358
+#: devdiggers-framework/includes/class-ddfw-form-field.php:340
+#: includes/class-ddfw-form-field.php:340
 msgid ""
 "Click the upload button to select an image from your media library or "
 "upload a new one."
 msgstr ""
 
-#: devdiggers-framework/includes/class-ddfw-form-field.php:368
-#: includes/class-ddfw-form-field.php:368
+#: devdiggers-framework/includes/class-ddfw-form-field.php:350
+#: includes/class-ddfw-form-field.php:350
 msgid "Choose Image"
 msgstr ""
 
-#: devdiggers-framework/includes/class-ddfw-form-field.php:389
-#: devdiggers-framework/includes/class-ddfw-form-field.php:419
-#: includes/class-ddfw-form-field.php:389
-#: includes/class-ddfw-form-field.php:419
+#: devdiggers-framework/includes/class-ddfw-form-field.php:371
+#: devdiggers-framework/includes/class-ddfw-form-field.php:401
+#: includes/class-ddfw-form-field.php:371
+#: includes/class-ddfw-form-field.php:401
 msgid "Search by name"
 msgstr ""
 
-#: devdiggers-framework/includes/class-ddfw-form-field.php:448
-#: includes/class-ddfw-form-field.php:448
+#: devdiggers-framework/includes/class-ddfw-form-field.php:430
+#: includes/class-ddfw-form-field.php:430
 msgid "Search Users"
 msgstr ""
 
-#: devdiggers-framework/includes/class-ddfw-form-field.php:518
-#: includes/class-ddfw-form-field.php:518
+#: devdiggers-framework/includes/class-ddfw-form-field.php:500
+#: includes/class-ddfw-form-field.php:500
 msgid "Search by role"
 msgstr ""
 
@@ -251,20 +249,48 @@ msgstr ""
 msgid "Plugin"
 msgstr ""
 
-#: devdiggers-framework/includes/class-ddfw-plugin-dashboard.php:128
-#: includes/class-ddfw-plugin-dashboard.php:128
-msgid "Extensions"
+#: devdiggers-framework/includes/class-ddfw-review-notice.php:102
+#: includes/class-ddfw-review-notice.php:102
+#. translators: %s: Plugin Name
+msgid ""
+"Enjoying %s? We would love to hear your feedback! Could you take a moment "
+"to leave a review?"
 msgstr ""
 
-#: devdiggers-framework/templates/header/header.php:39
-#: templates/header/header.php:39
+#: devdiggers-framework/includes/class-ddfw-review-notice.php:106
+#: includes/class-ddfw-review-notice.php:106
+msgid "Leave a Review"
+msgstr ""
+
+#: devdiggers-framework/includes/class-ddfw-review-notice.php:107
+#: includes/class-ddfw-review-notice.php:107
+msgid "Maybe Later"
+msgstr ""
+
+#: devdiggers-framework/includes/class-ddfw-review-notice.php:108
+#: includes/class-ddfw-review-notice.php:108
+msgid "Already Did"
+msgstr ""
+
+#: devdiggers-framework/templates/header/header.php:29
+#: templates/header/header.php:29
+msgid "Open navigation menu"
+msgstr ""
+
+#: devdiggers-framework/templates/header/header.php:45
+#: templates/header/header.php:45
 msgid "More"
 msgstr ""
 
-#: devdiggers-framework/templates/header/header.php:71
+#: devdiggers-framework/templates/header/header.php:77
 #: devdiggers-framework/templates/layout/upgrade-to-pro.php:18
-#: templates/header/header.php:71 templates/layout/upgrade-to-pro.php:18
+#: templates/header/header.php:77 templates/layout/upgrade-to-pro.php:18
 msgid "Upgrade to Pro"
+msgstr ""
+
+#: devdiggers-framework/templates/header/header.php:95
+#: templates/header/header.php:95
+msgid "Close navigation menu"
 msgstr ""
 
 #: devdiggers-framework/templates/layout/dashboard.php:68
@@ -366,11 +392,7 @@ msgid "Manage your installed DevDiggers WooCommerce extensions"
 msgstr ""
 
 #: devdiggers-framework/templates/layout/dashboard.php:224
-#: devdiggers-framework/templates/layout/extensions.php:111
-#: devdiggers-framework/templates/layout/extensions.php:165
-#: devdiggers-framework/templates/layout/extensions.php:197
-#: templates/layout/dashboard.php:224 templates/layout/extensions.php:111
-#: templates/layout/extensions.php:165 templates/layout/extensions.php:197
+#: templates/layout/dashboard.php:224
 msgid "Active"
 msgstr ""
 
@@ -385,10 +407,7 @@ msgid "Visit"
 msgstr ""
 
 #: devdiggers-framework/templates/layout/dashboard.php:256
-#: devdiggers-framework/templates/layout/extensions.php:135
-#: devdiggers-framework/templates/layout/extensions.php:231
-#: templates/layout/dashboard.php:256 templates/layout/extensions.php:135
-#: templates/layout/extensions.php:231
+#: templates/layout/dashboard.php:256
 msgid "Activate"
 msgstr ""
 
@@ -433,7 +452,10 @@ msgid "Get support and resources for your DevDiggers plugins"
 msgstr ""
 
 #: devdiggers-framework/templates/layout/dashboard.php:310
-#: templates/layout/dashboard.php:310
+#: devdiggers-framework/templates/layout/extensions.php:127
+#: devdiggers-framework/templates/layout/extensions.php:170
+#: templates/layout/dashboard.php:310 templates/layout/extensions.php:127
+#: templates/layout/extensions.php:170
 msgid "Documentation"
 msgstr ""
 
@@ -484,80 +506,61 @@ msgid ""
 "item."
 msgstr ""
 
-#: devdiggers-framework/templates/layout/extensions.php:30
-#: templates/layout/extensions.php:30
-msgid "DevDiggers Extensions"
+#: devdiggers-framework/templates/layout/extensions.php:32
+#: templates/layout/extensions.php:32
+msgid "Hello, %s!"
 msgstr ""
 
-#: devdiggers-framework/templates/layout/extensions.php:31
-#: templates/layout/extensions.php:31
-msgid "Discover and manage all available DevDiggers WooCommerce extensions"
+#: devdiggers-framework/templates/layout/extensions.php:33
+#: templates/layout/extensions.php:33
+msgid "Browse and explore our premium extensions for your WooCommerce store."
 msgstr ""
 
-#: devdiggers-framework/templates/layout/extensions.php:36
-#: templates/layout/extensions.php:36
-msgid "Refresh"
-msgstr ""
-
-#: devdiggers-framework/templates/layout/extensions.php:49
-#: templates/layout/extensions.php:49
+#: devdiggers-framework/templates/layout/extensions.php:51
+#: templates/layout/extensions.php:51
 msgid "Total Extensions"
 msgstr ""
 
-#: devdiggers-framework/templates/layout/extensions.php:59
-#: templates/layout/extensions.php:59
-msgid "Average Rating"
+#: devdiggers-framework/templates/layout/extensions.php:64
+#: templates/layout/extensions.php:64
+msgid "Years Experience"
 msgstr ""
 
-#: devdiggers-framework/templates/layout/extensions.php:69
-#: templates/layout/extensions.php:69
-msgid "Total Downloads"
+#: devdiggers-framework/templates/layout/extensions.php:75
+#: templates/layout/extensions.php:75
+msgid "Excellent"
 msgstr ""
 
-#: devdiggers-framework/templates/layout/extensions.php:79
-#: devdiggers-framework/templates/layout/extensions.php:115
-#: devdiggers-framework/templates/layout/extensions.php:166
-#: devdiggers-framework/templates/layout/extensions.php:201
-#: templates/layout/extensions.php:79 templates/layout/extensions.php:115
-#: templates/layout/extensions.php:166 templates/layout/extensions.php:201
-msgid "Installed"
+#: devdiggers-framework/templates/layout/extensions.php:89
+#: templates/layout/extensions.php:89
+msgid "Online"
 msgstr ""
 
-#: devdiggers-framework/templates/layout/extensions.php:87
-#: templates/layout/extensions.php:87
+#: devdiggers-framework/templates/layout/extensions.php:90
+#: templates/layout/extensions.php:90
+msgid "24/7 Support"
+msgstr ""
+
+#: devdiggers-framework/templates/layout/extensions.php:99
+#: templates/layout/extensions.php:99
 msgid "Featured Extensions"
 msgstr ""
 
-#: devdiggers-framework/templates/layout/extensions.php:131
-#: devdiggers-framework/templates/layout/extensions.php:227
-#: templates/layout/extensions.php:131 templates/layout/extensions.php:227
-msgid "Configure"
+#: devdiggers-framework/templates/layout/extensions.php:117
+#: devdiggers-framework/templates/layout/extensions.php:160
+#: templates/layout/extensions.php:117 templates/layout/extensions.php:160
+msgid "Buy Now"
 msgstr ""
 
-#: devdiggers-framework/templates/layout/extensions.php:139
-#: devdiggers-framework/templates/layout/extensions.php:235
-#: templates/layout/extensions.php:139 templates/layout/extensions.php:235
-msgid "View Extension"
+#: devdiggers-framework/templates/layout/extensions.php:122
+#: devdiggers-framework/templates/layout/extensions.php:165
+#: templates/layout/extensions.php:122 templates/layout/extensions.php:165
+msgid "Live Demo"
 msgstr ""
 
-#: devdiggers-framework/templates/layout/extensions.php:153
-#: templates/layout/extensions.php:153
+#: devdiggers-framework/templates/layout/extensions.php:141
+#: templates/layout/extensions.php:141
 msgid "All Extensions"
-msgstr ""
-
-#: devdiggers-framework/templates/layout/extensions.php:156
-#: templates/layout/extensions.php:156
-msgid "All Categories"
-msgstr ""
-
-#: devdiggers-framework/templates/layout/extensions.php:164
-#: templates/layout/extensions.php:164
-msgid "All Status"
-msgstr ""
-
-#: devdiggers-framework/templates/layout/extensions.php:167
-#: templates/layout/extensions.php:167
-msgid "Available"
 msgstr ""
 
 #: devdiggers-framework/templates/layout/field-section-header.php:28
@@ -664,29 +667,10 @@ msgstr ""
 
 #: devdiggers-framework/templates/layout/sidebar.php:23
 #: templates/layout/sidebar.php:23
-msgid "Toggle Sidebar"
+msgid "Toggle Settings"
 msgstr ""
 
 #: devdiggers-framework/templates/layout/sidebar.php:34
 #: templates/layout/sidebar.php:34
-msgid "Close Sidebar"
-msgstr ""
-
-#: includes/class-ddfw-review-notice.php:102
-#. translators: %s: Plugin Name
-msgid ""
-"Enjoying %s? We would love to hear your feedback! Could you take a moment "
-"to leave a review?"
-msgstr ""
-
-#: includes/class-ddfw-review-notice.php:106
-msgid "Leave a Review"
-msgstr ""
-
-#: includes/class-ddfw-review-notice.php:107
-msgid "Maybe Later"
-msgstr ""
-
-#: includes/class-ddfw-review-notice.php:108
-msgid "Already Did"
+msgid "Close Settings"
 msgstr ""

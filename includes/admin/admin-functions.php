@@ -35,38 +35,6 @@ if ( ! class_exists( 'DDWCPR_Admin_Functions' ) ) {
 		}
 
 		/**
-		 * Change the admin footer text function.
-		 *
-		 * @param  string $footer_text text to be rendered in the footer.
-		 * @return string
-		 */
-		public function ddwcpr_set_admin_footer_text( $footer_text ) {
-			if ( ! current_user_can( 'manage_woocommerce' ) || ! function_exists( 'wc_get_screen_ids' ) ) {
-				return $footer_text;
-			}
-			$current_screen = get_current_screen();
-			$wc_pages       = wc_get_screen_ids();
-
-			// Set only WC pages.
-			$wc_pages = array_diff( $wc_pages, [ 'profile', 'user-edit' ] );
-
-			/**
-			 * Check to make sure we're on a plugin page.
-			 * 
-			 * @since 1.0.0
-			 */
-			if ( isset( $current_screen->base ) && 'devdiggers-plugins_page_ddwcpr-dashboard' === $current_screen->base ) {
-				// Change the footer text.
-				$footer_text = sprintf(
-					/* translators: %s for a tag */
-					esc_html__( 'If you really like our plugin, please leave us a %s rating, we\'ll really appreciate it.', 'loyaltyx-points-and-rewards-for-woocommerce' ), '<a href="//devdiggers.com/plugin/woocommerce-points-and-rewards" target="_blank" title="' . esc_attr__( 'Review', 'loyaltyx-points-and-rewards-for-woocommerce' ) . '" aria-label="' . esc_attr__( 'Review', 'loyaltyx-points-and-rewards-for-woocommerce' ) . '"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 192 32" height="10"><path d="M16 26.534L6.111 32 8 20.422l-8-8.2 11.056-1.688L16 0l4.944 10.534L32 12.223l-8 8.2L25.889 32zm40 0L46.111 32 48 20.422l-8-8.2 11.056-1.688L56 0l4.944 10.534L72 12.223l-8 8.2L65.889 32zm40 0L86.111 32 88 20.422l-8-8.2 11.056-1.688L96 0l4.944 10.534L112 12.223l-8 8.2L105.889 32zm40 0L126.111 32 128 20.422l-8-8.2 11.056-1.688L136 0l4.944 10.534L152 12.223l-8 8.2L145.889 32zm40 0L166.111 32 168 20.422l-8-8.2 11.056-1.688L176 0l4.944 10.534L192 12.223l-8 8.2L185.889 32z" fill="#F5A623" fill-rule="evenodd"/></svg></a>'
-				);
-			}
-
-			return $footer_text;
-		}
-
-		/**
 		 * Sanitize boolean value
 		 *
 		 * @param mixed $value
@@ -330,7 +298,7 @@ if ( ! class_exists( 'DDWCPR_Admin_Functions' ) ) {
 			}
 
 			// Only show on LoyaltyX specific pages.
-			$upgrade_url = '//devdiggers.com/plugin/woocommerce-points-and-rewards/?utm_source=admin_notice&utm_medium=upgrade_button&utm_campaign=plugin_upgrade';
+			$upgrade_url = '//devdiggers.com/product/woocommerce-points-and-rewards/?utm_source=admin_notice&utm_medium=upgrade_button&utm_campaign=plugin_upgrade';
 			
 			$message = sprintf(
 				/* translators: %1$s: opening strong tag, %2$s: closing strong tag, %3$s: opening anchor tag, %4$s: closing anchor tag */

@@ -12,7 +12,6 @@ use DevDiggers\Framework\Includes\DDFW_Plugin_Dashboard;
 use DevDiggers\Framework\Includes\DDFW_Assets;
 use DevDiggers\Framework\Includes\DDFW_SVG;
 use DDWCPointsAndRewards\Templates\Admin;
-use DDWCPointsAndRewards\Helper\Point\DDWCPR_Point_Helper;
 
 defined( 'ABSPATH' ) || exit();
 
@@ -44,6 +43,7 @@ if ( ! class_exists( 'DDWCPR_Admin_Dashboard' ) ) {
 			$this->ddwcpr_configuration = $ddwcpr_configuration;
 			$this->ddwcpr_add_dashboard_menu();
 			add_action( 'admin_enqueue_scripts', [ $this, 'ddwcpr_enqueue_admin_scripts' ] );
+			add_filter( 'admin_footer_text', [ $this, 'ddwcpr_set_admin_footer_text' ], 99 );
 		}
 
 		/**
@@ -75,7 +75,7 @@ if ( ! class_exists( 'DDWCPR_Admin_Dashboard' ) ) {
 				'slug'                    => 'ddwcpr-dashboard',
 				'plugin_name'             => $plugin_name,
 				'screen_options_callback' => [ $this, 'add_screen_options' ],
-				'upgrade_url'             => '//devdiggers.com/plugin/woocommerce-points-and-rewards/?utm_source=plugin_header&utm_medium=upgrade_button&utm_campaign=header_upgrade',
+				'upgrade_url'             => '//devdiggers.com/product/woocommerce-points-and-rewards/?utm_source=plugin_header&utm_medium=upgrade_button&utm_campaign=header_upgrade',
 				'menus'                   => [
 					'dashboard'         => [
 						'label'    => esc_html__( 'Dashboard', 'loyaltyx-points-and-rewards-for-woocommerce' ),
@@ -286,7 +286,7 @@ if ( ! class_exists( 'DDWCPR_Admin_Dashboard' ) ) {
 							esc_html__( 'Quick Actions for User Management', 'loyaltyx-points-and-rewards-for-woocommerce' ),
 							esc_html__( 'Date Range Filtering for Custom Analysis Periods', 'loyaltyx-points-and-rewards-for-woocommerce' ),
 						],
-						'upgrade_url' => '//devdiggers.com/plugin/woocommerce-points-and-rewards/?utm_source=plugin_dashboard&utm_medium=upgrade_notice&utm_campaign=view_users_pro_feature',
+						'upgrade_url' => '//devdiggers.com/product/woocommerce-points-and-rewards/?utm_source=plugin_dashboard&utm_medium=upgrade_notice&utm_campaign=view_users_pro_feature',
 					]
 				);
 			} else {
@@ -374,7 +374,7 @@ if ( ! class_exists( 'DDWCPR_Admin_Dashboard' ) ) {
 						esc_html__( 'Detailed Points History with Earned vs Used Breakdown', 'loyaltyx-points-and-rewards-for-woocommerce' ),
 						esc_html__( 'Automated Expiration Reminders via Email', 'loyaltyx-points-and-rewards-for-woocommerce' ),
 					],
-					'upgrade_url' => '//devdiggers.com/plugin/woocommerce-points-and-rewards/?utm_source=plugin_dashboard&utm_medium=upgrade_notice&utm_campaign=expiring_points_pro_feature',
+					'upgrade_url' => '//devdiggers.com/product/woocommerce-points-and-rewards/?utm_source=plugin_dashboard&utm_medium=upgrade_notice&utm_campaign=expiring_points_pro_feature',
 				]
 			);
 		}
@@ -410,7 +410,7 @@ if ( ! class_exists( 'DDWCPR_Admin_Dashboard' ) ) {
 						esc_html__( 'Level-Based User Segmentation and Filtering', 'loyaltyx-points-and-rewards-for-woocommerce' ),
 						esc_html__( 'Enhanced User Engagement Through Gamification', 'loyaltyx-points-and-rewards-for-woocommerce' ),
 					],
-					'upgrade_url' => '//devdiggers.com/plugin/woocommerce-points-and-rewards/?utm_source=plugin_dashboard&utm_medium=upgrade_notice&utm_campaign=levels_badges_pro_feature',
+					'upgrade_url' => '//devdiggers.com/product/woocommerce-points-and-rewards/?utm_source=plugin_dashboard&utm_medium=upgrade_notice&utm_campaign=levels_badges_pro_feature',
 				]
 			);
 		}
@@ -592,6 +592,38 @@ if ( ! class_exists( 'DDWCPR_Admin_Dashboard' ) ) {
 					wp_enqueue_style( 'ddwcpr-dashboard-style' );
 				}
 			}
+		}
+
+		/**
+		 * Change the admin footer text function.
+		 *
+		 * @param  string $footer_text text to be rendered in the footer.
+		 * @return string
+		 */
+		public function ddwcpr_set_admin_footer_text( $footer_text ) {
+			if ( ! current_user_can( 'manage_woocommerce' ) || ! function_exists( 'wc_get_screen_ids' ) ) {
+				return $footer_text;
+			}
+			$current_screen = get_current_screen();
+			$wc_pages       = wc_get_screen_ids();
+
+			// Set only WC pages.
+			$wc_pages = array_diff( $wc_pages, [ 'profile', 'user-edit' ] );
+
+			/**
+			 * Check to make sure we're on a plugin page.
+			 * 
+			 * @since 1.0.0
+			 */
+			if ( isset( $current_screen->base ) && 'devdiggers-plugins_page_ddwcpr-dashboard' === $current_screen->base ) {
+				// Change the footer text.
+				$footer_text = sprintf(
+					/* translators: %s for a tag */
+					esc_html__( 'If you really like our plugin, please leave us a %s rating, we\'ll really appreciate it.', 'loyaltyx-points-and-rewards-for-woocommerce' ), '<a href="//wordpress.org/support/plugin/loyaltyx-points-and-rewards-for-woocommerce/reviews/#new-post" target="_blank" title="' . esc_attr__( 'Review', 'loyaltyx-points-and-rewards-for-woocommerce' ) . '" aria-label="' . esc_attr__( 'Review', 'loyaltyx-points-and-rewards-for-woocommerce' ) . '"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 192 32" height="10"><path d="M16 26.534L6.111 32 8 20.422l-8-8.2 11.056-1.688L16 0l4.944 10.534L32 12.223l-8 8.2L25.889 32zm40 0L46.111 32 48 20.422l-8-8.2 11.056-1.688L56 0l4.944 10.534L72 12.223l-8 8.2L65.889 32zm40 0L86.111 32 88 20.422l-8-8.2 11.056-1.688L96 0l4.944 10.534L112 12.223l-8 8.2L105.889 32zm40 0L126.111 32 128 20.422l-8-8.2 11.056-1.688L136 0l4.944 10.534L152 12.223l-8 8.2L145.889 32zm40 0L166.111 32 168 20.422l-8-8.2 11.056-1.688L176 0l4.944 10.534L192 12.223l-8 8.2L185.889 32z" fill="#F5A623" fill-rule="evenodd"/></svg></a>'
+				);
+			}
+
+			return $footer_text;
 		}
 	}
 }

@@ -1,300 +1,360 @@
-=== LoyaltyX – Points and Rewards for WooCommerce – Build Customer Loyalty and Reward Purchases ===
+=== LoyaltyX – Points, Rewards & Loyalty Program for WooCommerce (Referral, Gamification & Customer Retention) ===
 
 Contributors: DevDiggers
 Plugin URI: https://devdiggers.com/product/woocommerce-points-and-rewards/
 Author: DevDiggers
 Author URI: https://devdiggers.com/
-Version: 1.0.0
+Version: 1.0.2
 License: GNU General Public License v3.0
 License URI: http://www.gnu.org/licenses/gpl-3.0.html
 Requires at least: 6.5
-Tested up to: 6.9
+Tested up to: 6.9.4
 Requires PHP: 7.4
 WC requires at least: 9.0.0
-WC tested up to: 10.4.3
-Stable tag: 1.0.0
-Tags: points, rewards, loyalty, coupons, discount
+WC tested up to: 10.6.1
+Stable tag: 1.0.2
+Tags: loyalty, points and rewards, loyalty program, woocommerce rewards, reward points
 
-Boost sales with a powerful WooCommerce points and rewards plugin. Create flexible loyalty programs that increase repeat purchases and engagement.
+Create a WooCommerce loyalty program with points, rewards, referrals & gamification. Customers earn points on purchases & redeem them for discounts.
 
 == Description ==
 
-**[LoyaltyX - Points and Rewards for WooCommerce](https://devdiggers.com/product/woocommerce-points-and-rewards/)** is a great plugin to increase customer retention in your online store. The all-in-one WooCommerce Loyalty Plugin is designed to help boost your sales by providing rewards for customers who continue to do business with you and engage with your store.
+LoyaltyX is a lightweight and performance-optimized **[WooCommerce points and rewards plugin](https://devdiggers.com/product/woocommerce-points-and-rewards/)** built for store owners who want to turn one-time buyers into regulars.
 
-It costs five times as much to acquire a new customer than it does to keep an existing one, making customer retention important in the eCommerce industry. Our WooCommerce points and rewards plugin bridges that gap through the set up of a comprehensive WooCommerce points system that encourages customers to return. Customers earn loyalty points for purchases and redeem them for store credit at checkout. Every time a customer interacts with your store, they're rewarded.
+Your customers are choosing between you and a competitor. LoyaltyX makes your store the obvious choice to return to. Your customers earn loyalty points automatically on every qualifying order, then redeem those points for discount coupons directly on the cart or checkout page. The whole system runs in the background with no manual work on your end after the initial setup.
 
-Our plugin is built for both performance and scalability. It's not just another WooCommerce plugin; it's a powerful growth engine for your business! Whether you're a small boutique or a larger-scale enterprise, this Points and Rewards for WooCommerce plugin offers you the flexibility to provide your shoppers with a unique and engaging experience.
+Repeat customers spend 67% more per order than new ones. Without a loyalty program, there's no reason for a customer who bought once to choose your store over a competitor the next time. LoyaltyX creates that reason. Points accumulate with each purchase, giving customers a balance they're motivated to come back and spend.
 
-Encouraging customers to return more often and spend more money by providing them with loyalty points for every dollar they spend will result in more customers returning repeatedly to your store. Customers love watching their loyalty points grow and having the option to redeem them for discounts creates a strong psychological incentive to shop at your store rather than at your competition.
+Setting up your basic loyalty program takes under 15 minutes. Define how many points customers earn per dollar spent, set how many points equal a discount, and the plugin handles everything from there.
 
-**👉 [View Free Version Demo](https://demo.devdiggers.com/woocommerce-loyaltyx-free/)** - See the free version in action
-**👉 [View Pro Version Demo](https://demo.devdiggers.com/woocommerce-loyaltyx/)** - Explore all pro features
-**👉 [Official Documentation](https://devdiggers.com/knowledge-base/woocommerce-points-and-rewards/)** - Complete setup guides and tutorials
-**👉 [View Free vs Pro](https://devdiggers.com/knowledge-base/loyaltyx-free-vs-pro/)** - Check free vs pro features
-**👉 [Upgrade to Pro](https://devdiggers.com/product/woocommerce-points-and-rewards/)** - Get all pro features
-**👉 [Official Website](https://devdiggers.com/)** - Get various premium WooCommerce plugins and services
+= Quick Links =
 
----
-
-### Why is it the best WooCommerce Points and Rewards plugin?
-
-It is the ultimate **WooCommerce loyalty program** solution to create customers loyalty and increase revenue. Unlike other plugins, it focuses on simplicity, performance, and real results.
-
-- **Increase Customer Retention**: Get customers to come back for more with a sticky shopping experience.
-- **Increase Average Order Value**: Encourage users to spend more points for each chunk to get more.
-- **Flexible Points System**: Create your own earn and redemption logic without any hassle.
-- **Simple User Experience**: Users conveniently track and redeem their points without complicated flows.
-- **Performance First**: Optimized database structure doesn’t slow down your internet site at all.
-- **Developer Friendly**: Clean code with plenty of hooks and filters for custom requirements.
-- **Mobile Optimized**: A perfect experience for your customers on any device.
-- **GDPR Compliant**: Designed with privacy in mind to safeguard your data.
+* [View Free Demo](https://demo.devdiggers.com/woocommerce-loyaltyx-free/)
+* [View Pro Demo](https://demo.devdiggers.com/woocommerce-loyaltyx/)
+* [Full Documentation](https://devdiggers.com/knowledge-base/woocommerce-points-and-rewards/)
+* [Free vs Pro Comparison](https://devdiggers.com/knowledge-base/loyaltyx-free-vs-pro/)
+* [Upgrade to Pro](https://devdiggers.com/product/woocommerce-points-and-rewards/)
 
 ---
 
-### How does this WooCommerce Reward Plugin work?
+== Why customer retention is worth your attention ==
 
-1. Customers earn points automatically when they place orders.
-2. Points are calculated based on the store-defined conversion rate.
-3. The customers can keep track of their balance and transaction history.
-4. Earned points can be redeemed as store credit or discounts.
-5. Admins can monitor, adjust, and analyze loyalty activity from the dashboard.
+Every year, store owners spend more and more acquiring new customers while the ones they already have quietly stop buying. A customer who purchases once and never returns is expensive. You paid to acquire them and got one order for it.
 
-This workflow ensures a smooth experience for both store owners and customers.
+A well-run loyalty program changes the math. When a returning customer knows they have 450 points sitting in their account, they have a concrete reason to buy from you instead of checking a competitor first. Points work like a psychological anchor. They increase switching costs without lowering your prices.
+
+LoyaltyX handles this for WooCommerce stores without requiring a developer or a monthly SaaS subscription. Install it, configure your rates, and your store starts retaining customers from day one.
 
 ---
 
-### Features of Free Version of our WooCommerce Points and Rewards Plugin
+== WooCommerce Points and Rewards - Free Version Features ==
 
-Explore the extensive features of the **free points and rewards for WooCommerce plugin** that helps you build a loyal customer base without any cost.
+=== Purchase-Based Points Earning ===
 
-#### 1. Smart Points Earning System
-Start rewarding your customers immediately with flexible earning rules.
+The core of any loyalty program is earning points on purchases. LoyaltyX makes this automatic.
 
-- **Earn on Purchase**: Auto calculate loyalty pints based on order total (ex earn 1 point for Each 1$ spent).
-- **Custom Conversion Rates**: Specify a precise global conversion rate to use when calculating the number of points earned per currency unit.
-- **Points Label Customization**: Change the name of "Points" to whatever you like (such as Gold, Coins, Stars, Rewards).
+* Set a global conversion rate: for example, customers earn 10 points for every $1 spent
+* Choose which order statuses trigger point awards (processing, completed, or both)
+* Configure rounding rules for how fractional point totals are handled
+* Exclude specific products or categories from the earning calculation
+* Optionally exclude sale products from earning points
+* Choose whether shipping costs and taxes count toward the earning total
+* Control whether orders paid with coupons still qualify for points
 
-#### 2. Seamless Points Redemption
-Letting your customers be rewarded for becoming a customer is an easy way to win their loyalty, and is only possible using our WooCommerce rewards plugin.
+=== Flexible Points Redemption at Cart and Checkout ===
 
-- **Redeem as Discounts**: Enable your customers to redeem their reward points to obtain a discount coupon for their purchase.
-- **Cart & Checkout Redemption**: Allows customers to redeem points directly on cart and checkout pages for the easy access to redeem points.
-- **Partial Redemption**: Customers can decide how many points they want to redeem.
+Redemption happens where customers are already making decisions: the cart and checkout pages.
 
-#### 3. Interactive Customer Dashboard
-Allow your customers to track their progress.
+* Customers redeem points for discount coupons in one click on cart or checkout
+* Set minimum and maximum redemption limits to protect your margins
+* Define your conversion rate: for example, 100 points = $1 discount
+* Partial redemption is supported - customers choose how many points to spend
+* Exclude specific products or categories from redemption eligibility
+* Option to exclude sale products from counting toward redemption discounts
 
-- **My Rewards Page**: A dedicated area in "My Account" where customers can view their total **points balance**.
-- **Transaction History**: Detailed logs showing every point earned and redeemed, providing full transparency.
-- **Visual Points Stats**: Beautiful icons and summaries to keep customers engaged with your **loyalty program**.
-- **Full Branding Control**: Change colors, icons, texts, and layout to match your store's theme perfectly from the admin panel.
+=== Customer Rewards Dashboard in My Account ===
 
-#### 4. Admin Management & Control
-Manage your reward points from the WordPress backend using our WooCommerce loyalty plugin.
+Customers can track exactly what they've earned, spent, and what's still available.
 
-- **Manual Adjustments**: Admins can add or subtract points manually from a user balance (great for refunds, bonuses).
-- **User Points List**: See the entire customers and his/her current point balances.
-- **Detailed Logs**: Keep track of every point transaction on your store for security and analysis.
-- **Refund Sync**: Automatically revoke/subtract the points when an order is refunded, so your loyalty data always up to date without any manual work.
+* Dedicated "Points and Rewards" section added automatically to the My Account page
+* Dashboard shows total points earned, currently available points, and total points redeemed
+* Full transaction history with a log of every earning and redemption event, including the reason
+* Visual summaries with icons so customers can scan their balance at a glance
+* Colors, icons, card backgrounds, and border styles are all configurable from the admin panel
+* Rename "Points" to anything that fits your brand: Stars, Credits, Coins, or any custom label
+* Use `[ddwcpr_points_dashboard]` to embed the full dashboard anywhere on your site
+* Use `[ddwcpr_available_points_value]` to show a customer's current balance in any page or widget
 
-#### 5. Integrations & Compatibility
-Our Points and Rewards for WooCommerce plugin is built for performance and extensibility.
+=== Points Notifications Across Your Store ===
 
-- **HPOS Compatible**: Fully compatible with WooCommerce High-Performance Order Storage for fastest performance.
-- **Multilingual Ready**: Translation-ready with `.pot` files included (compatible with WPML, Polylang, and Loco Translate).
-- **Shortcodes**: Use `[ddwcpr_points_dashboard]` to display the points dashboard and `[ddwcpr_available_points_value]` to show a user's balance anywhere.
-- **Ajax Powered**: Real-time point updates without page reloads for a snappy user experience.
-- **Theme Compatible**: Works seamlessly with all WooCommerce compatible themes (Astra, OceanWP, Divi, etc.).
-- **Payment Gateways**: Compatible with all standard WooCommerce payment methods.
+Customers who see they can earn points while browsing are more likely to complete a purchase.
 
-#### 6. Performance & Security
-- **Lightweight Code**: Optimized to have minimal impact on your site's loading speed.
-- **Secure & Private**: Built with standard WordPress security practices and fully generic **GDPR compliant**.
+* Product pages show "Earn X Points with this purchase" messages before the add-to-cart button
+* Shop page / loop displays point values on individual product cards
+* Cart page shows how many points the current order will earn
+* Checkout page reminds customers of pending earnings and available points to redeem
+* Order confirmation page displays how many points were earned on the completed order
+* All message text, position, and styling (background color, font size, padding, border radius) is editable from your admin panel
+* Guest visitors can see earning messages before they register
 
-#### 7. Smart Messaging & Conversion
-Increase your sales by displaying points everywhere.
+=== Admin Management and Control ===
 
-- **Product Page Notices**: Show "Earn X Points" messages on product pages to increase conversion rate.
-- **Cart & Checkout Messages**: Remind users of their potential earnings during the checkout process to reduce cart abandonment.
-- **Shop Page/Loop Messages**: Display points directly on the shop page product cards.
+You can manage the loyalty program directly from the WordPress admin without writing SQL or touching a database.
 
-[**👉 Check The Live Demo of the Points and Rewards for WooCommerce Free Version &gt;**](https://demo.devdiggers.com/woocommerce-loyaltyx-free/)
+* View all customers and their current points balances from a single list
+* Make manual point adjustments: add or subtract points from any user account with a reason note
+* Full points log showing every transaction across your entire store for audit purposes
+* Refund sync: points earned on an order are automatically revoked when that order is refunded or cancelled
+* Choose which order statuses trigger point revocation
 
----
+=== Developer-Friendly and Performance Focused ===
 
-### Features of Pro Version of our WooCommerce Points and Rewards Plugin
+* HPOS compatible: fully declared for WooCommerce High-Performance Order Storage
+* Translation-ready with `.pot` file included, compatible with WPML, Polylang, and Loco Translate
+* Compatible with Astra, OceanWP, Divi, GeneratePress, Flatsome, and any WooCommerce-compatible theme
+* Compatible with all standard WooCommerce payment gateways
+* Ajax-powered redemption and dashboard updates with no full page reloads required
+* Clean code with hooks and filters throughout for custom development needs
+* All database queries are optimized and follow WordPress coding standards
 
-Upgrade to [**LoyaltyX Pro**](https://devdiggers.com/product/woocommerce-points-and-rewards/) to get advanced features and maximize customer loyalty:
-
-#### 1. Advanced Earning Rules
-Go beyond basic purchase points and incentivize more actions.
-
-- **Sign Up Points**: This is a new customer bonus for joining the website.
-- **Product Review Rewards**: Provide customers with points for submitting a review for an approved product review.
-- **Referral Program**: Encourage customers to refer new friends to your business and both the referring customer and referred customer earn points.
-- **Daily Login Bonus**: Keep your brand top-of-mind by rewarding customers for visiting your store daily.
-- **Specific Product/Category Points**: Provide additional points on specific products or categories in order to encourage purchasing of those items.
-- **User Role Based Points**: Provide different point earning levels for customers who are registered as VIPs, Wholesalers or any other defined custom user roles.
-- **Birthday Rewards**: Show your customers that you care by sending them automatic birthday points.
-- **Level-Up Rewards**: Reward customers with points when they reach a certain level in your loyalty program.
-
-#### 2. Flexible Redemption Options
-Our WooCommerce loyalty plugin provides your customers with a variety of options for how they want to redeem their loyalty points!
-
-- **Points Converstion**: Allow customers to convert any number of points into coupon value based on the set ratio.
-- **Fixed Amount Discounts**: Customers can redeem a certain number of points for a preset dollar discount using flat-rate coupons (for example: 500 points = $5 discount).
-- **Percentage Discounts**: Customers can redeem their loyalty points for a percentage off (for example: 1000 points = 10% discount).
-- **Free Shipping**: Reward your loyal customers with FREE SHIPPING!
-- **Free Products**: Allow your customers to "purchase" a select number of products using only their loyalty points to create buzz and excitement.
-- **Buy X Get Y**: Integrate BOGO type offers with your rewards program.
-- **Bundle Reward**: Redeem points to get product bundles at a fixed points cost.
-
-#### 3. Gamification & Tiers
-To encourage greater engagement with your customers, level up your WooCommerce loyalty program!
-
-- **Loyalty Tiers**: Create tiers such as Silver, Gold, and Platinum and use either lifetime points earned or spent to determine which tier a customer qualifies for.
-- **Tier Benefits**: Increase the rate of earning points for higher tiers to encourage customers to reach the next tier.
-- **Points Expiration**: Provide customers with an additional motivation to earn more points or spend them by creating urgency through a time limitation to redeem loyalty points by establishing a point expiration date after a customer's inactivity.
-
-#### 4. Advanced Management & Analytics
-
-- **Expiration Management**: Set rules for when points expire and automatically notify customers before they lose their rewards.
-- **Import/Export**: Advanced import/export functionality available through advanced CSV tools makes it easy to migrate data or store a backup of your Points system.
-- **Bulk Point Operations**: As a website owner it is easy to perform a bulk change for multiple users in one operation when updating their point adjustment.
-- **Email Marketing Integration**: Send personalized emails for point balances, expiration warnings, and level-ups.
-- **Advanced Reports**: Gain a full understanding of how well your Loyalty Program is working by accessing useful Reports detailing your program's total Return-On-Investment, Redemption Rates, and the Best Tiered Customers.
-
-#### 5. Exclusive Extras & Control
-
-- **User Segmentation**: Target specific customer groups with unique offers and earning rates.
-- **Priority Support**: Get direct access to our expert support team for faster resolution of any issues.
-
-[**👉 Check The Live Demo of the Points and Rewards for WooCommerce Pro Version &gt;**](https://demo.devdiggers.com/woocommerce-loyaltyx/)
-
-[**👉 Upgrade to Pro Now!**](https://devdiggers.com/product/woocommerce-points-and-rewards/)
+[View the Free Version Live Demo](https://demo.devdiggers.com/woocommerce-loyaltyx-free/)
 
 ---
 
-### Live Demos
+== LoyaltyX Pro - Advanced Features ==
 
-See our WooCommerce loyalty plugin in action before you decide:
+The Pro version expands what the free version does well into a complete loyalty and engagement system. [See everything included in Pro here](https://devdiggers.com/product/woocommerce-points-and-rewards/).
 
-*   **[Free Version Demo](https://demo.devdiggers.com/woocommerce-loyaltyx-free/)**
-*   **[Pro Version Demo](https://demo.devdiggers.com/woocommerce-loyaltyx/)**
+=== More Ways to Earn Points ===
 
-### Documentation & Support
+Purchase points are just the starting point. Pro adds earning triggers for the actions that keep customers engaged between orders.
 
-*   **[Official Documentation](https://devdiggers.com/knowledge-base/woocommerce-points-and-rewards/)**
-*   **[Get Support](https://devdiggers.com/contact/)**
+* **Sign-up bonus:** Award points automatically when a customer creates an account
+* **Product review rewards:** Customers earn points when their review is approved
+* **Daily login bonus:** Award points for each day a customer logs into your store
+* **Birthday rewards:** Automatically send points on a customer's birthday
+* **Referral program:** Both the referring customer and the new referral earn points
+* **Level-up bonus:** Award points when a customer reaches a new loyalty tier
+* **Specific product or category points:** Set different earning rates for individual products or whole categories
+* **User role based earning:** Configure different point rates for VIPs, wholesalers, or any custom WordPress role
 
-### Get Started Today
+=== Advanced Redemption Options ===
 
-1. **Install** LoyaltyX from the WordPress plugin directory.
-2. **Configure** your earning and redemption rates.
-3. **Customize** point labels and messages.
-4. **Launch** your loyalty program and start rewarding customers!
+Pro adds multiple redemption types so your program can match the way your store operates.
+
+* **Fixed amount coupons:** 500 points = $5 discount
+* **Percentage off coupons:** 1000 points = 10% off the order total
+* **Free shipping:** Let customers redeem points to remove shipping costs entirely
+* **Free products:** Customers can claim specific products by spending points, no payment needed
+* **Buy X Get Y:** Integrate BOGO offers with your rewards redemption rules
+* **Bundle rewards:** Customers redeem points to claim a fixed product bundle
+
+=== Loyalty Tiers and Gamification ===
+
+Tiers give customers a visible goal to work toward. Customers in higher tiers earn points faster, which makes reaching the next tier worth the effort.
+
+* Create unlimited tiers with custom names: Silver, Gold, Platinum, or any naming scheme you choose
+* Tier entry is based on lifetime points earned or lifetime points spent, your choice
+* Higher tiers earn points at a higher multiplier rate, rewarding your best customers proportionally
+* Tier progress bar visible in the customer dashboard so customers always know how close they are
+* Email notification when a customer reaches a new tier
+
+=== Points Expiration ===
+
+Points that never expire remove urgency. Points that expire create a reason to come back before the customer forgets.
+
+* Set a global expiration period based on days of inactivity
+* Customers receive an email reminder a configurable number of days before their points expire
+* A second email confirms when points have expired
+* Expiration is tracked per-customer based on their last earned or redeemed event
+
+=== Advanced Analytics and Data Management ===
+
+* Import and export customer point balances via CSV for migration or backup purposes
+* Bulk point operations: update multiple user balances at once from the admin
+* Advanced reports covering total redemptions, redemption rates, program ROI, and your top-spending loyalty customers
+* Email marketing integration for personalized communications tied to point events
+
+[View the Pro Version Live Demo](https://demo.devdiggers.com/woocommerce-loyaltyx/)
+[Upgrade to LoyaltyX Pro](https://devdiggers.com/product/woocommerce-points-and-rewards/)
+
+---
+
+== How It Works ==
+
+1. Install and activate LoyaltyX from the WordPress plugin directory.
+2. Go to DevDiggers Plugins > LoyaltyX > Configuration and set your global earning rate. For example: 10 points earned for every $1 spent.
+3. Set your redemption rate. For example: 100 points = $1 discount applied at cart or checkout.
+4. Optionally rename "Points" to Stars, Credits, Coins, or anything that fits your brand.
+5. Customers automatically earn points on every qualifying order. Their balance appears in My Account immediately after the order reaches the configured status.
+6. When customers visit the cart or checkout, they see their available balance and can redeem in one click.
+
+That covers the basic setup. Most stores are live with their loyalty program within 15 minutes of installation.
+
+---
+
+== Free vs Pro ==
+
+=== Free Version Includes ===
+
+* Purchase-based point earning with configurable conversion rate
+* Cart and checkout redemption for discount coupons
+* Partial redemption with min/max limits
+* Customer rewards dashboard in My Account
+* Full transaction log
+* Manual admin point adjustments
+* Refund sync (auto-revoke points on refund/cancellation)
+* Points notifications on product, shop, cart, checkout, and order pages
+* Shortcodes for embedding dashboard and balance anywhere
+* CSV import functionality
+* HPOS compatible, translation-ready, and theme-compatible
+
+=== Pro Version Adds ===
+
+* Sign-up, review, referral, birthday, daily login, and level-up earning rules
+* Product and category-specific earning rates
+* User role-based earning rates
+* Fixed, percentage, free shipping, free product, BOGY, and bundle redemption types
+* Loyalty tiers with multiplier rates and progress tracking
+* Points expiration with automated email reminders
+* Advanced analytics and reporting
+* CSV export and bulk operations
+* Priority support
+
+[See the full Free vs Pro comparison](https://devdiggers.com/knowledge-base/loyaltyx-free-vs-pro/)
+
+---
 
 == Installation ==
 
-### Automatic Installation
-1. Go to **Plugins > Add New** in WordPress admin.
-2. Search for **"LoyaltyX - Points and Rewards for WooCommerce"**.
-3. Click **Install Now** then **Activate**.
+=== Automatic Installation ===
 
-### Manual Installation
-1. Download the plugin zip file.
-2. Upload to `/wp-content/plugins/` directory.
-3. Activate through **Plugins** menu.
+1. Go to **Plugins > Add New** in your WordPress admin.
+2. Search for **LoyaltyX - Points and Rewards for WooCommerce**.
+3. Click **Install Now**, then click **Activate**.
 
-### After Installation
-1. Navigate to **DevDiggers Plugins > LoyaltyX** in admin menu.
-2. Set up **earning and redemption rules**.
-3. Customize **point labels and messages**.
-4. Configure **email notifications**.
-5. Launch your **loyalty program**!
+=== Manual Installation ===
+
+1. Download the plugin zip file from WordPress.org or your DevDiggers account.
+2. Go to **Plugins > Add New > Upload Plugin** in WordPress admin.
+3. Upload the zip file and click **Install Now**, then **Activate**.
+
+Alternatively, unzip the file and upload the folder to `/wp-content/plugins/` via FTP, then activate through the Plugins menu.
+
+=== After Activation ===
+
+1. Navigate to **DevDiggers Plugins > LoyaltyX** in the WordPress admin sidebar.
+2. Go to **Configuration > General** and enable the loyalty program.
+3. Set your earning rate under **Configuration > Points Earning**.
+4. Set your redemption rate under **Configuration > Points Redeeming**.
+5. Optionally configure email notifications under **Configuration > Emails**.
+6. Visit your storefront to confirm earning messages are displaying on product and shop pages.
+
+---
 
 == Frequently Asked Questions ==
 
-= How can customers earn loyalty points in my WooCommerce store? =
+= How do customers earn loyalty points in my WooCommerce store? =
 
-In the free version, customers automatically earn **loyalty points** for every purchase based on your global conversion rate (e.g., $1 = 10 points). In [**LoyaltyX Pro**](https://devdiggers.com/product/woocommerce-points-and-rewards/), you can expand this to include points for account signups, product reviews, daily logins, birthdays, and referrals.
+In the free version, customers earn points automatically on every qualifying purchase. You set the conversion rate from the admin panel: for example, 10 points per $1 spent. Points are awarded when an order reaches the status or statuses you configure, typically processing or completed. The customer's balance updates in their My Account dashboard immediately.
 
-= Can customers redeem points for discounts during checkout? =
+The Pro version adds additional earning triggers: account registration, product reviews, daily logins, birthdays, referrals, specific product and category rules, and user-role-based earning rates.
 
-Yes! Customers can convert their **reward points** into discounts or store credit directly on the cart and checkout pages. The free version supports a straightforward points-to-discount conversion, while the Pro version adds advanced options like fixed amount coupons, percentage discounts, **free shipping**, and even free products.
+= Can customers redeem points at checkout? =
 
-= Is this plugin compatible with WooCommerce High-Performance Order Storage (HPOS)? =
+Yes. The free version adds a redemption option to both the cart page and the checkout page. Customers see their available balance and can choose how many points to redeem. The plugin generates a discount coupon code automatically and applies it to the order. You control the minimum and maximum redemption limits, and partial redemption is fully supported.
 
-Absolutely. This WooCommerce rewards plugin is built for modern WooCommerce environments and fully supports **HPOS (High-Performance Order Storage)**. This ensures your site remains blazing fast even as your loyalty program scales to thousands of customers.
+= Is LoyaltyX compatible with WooCommerce HPOS? =
 
-= Can I import points from another loyalty plugin? =
+Yes. LoyaltyX has declared full compatibility with WooCommerce High-Performance Order Storage. The plugin has been tested with HPOS enabled on standard and block-based checkout configurations. There's no additional configuration needed on your end.
 
-Yes, this plugin includes a powerful **CSV Import/Export** tool. You can easily migrate your existing customer base and their point balances from other loyalty systems without losing any data.
+= Does this plugin work with the WooCommerce block checkout? =
 
-= Do points ever expire? =
+Yes. The plugin is compatible with the WooCommerce block-based checkout. Points earning messages and redemption options display correctly in the block checkout environment.
 
-Points expiration is a powerful feature available in **Pro Version**. You can set points to expire after a specific period of inactivity and automatically send reminder emails to encourage customers to spend their points before they lose them.
+= Can I rename "Points" to something else? =
 
-= How do I display the points balance to my customers? =
+Yes. From the Configuration panel you can set a singular and plural label for your points currency. Common choices are Stars, Credits, Coins, Tokens, or any custom name that fits your brand. The new label appears everywhere: on product pages, cart, checkout, the My Account dashboard, and email notifications.
 
-You can use the built-in `[ddwcpr_points_dashboard]` shortcode to create a full loyalty hub, or `[ddwcpr_available_points_value]` to show the user's current balance anywhere on your site. The plugin also adds a dedicated "My Rewards" section to the WooCommerce "My Account" page automatically.
+= What happens to points when an order is refunded? =
 
-= Can I customize the look of the loyalty widgets? =
+Points earned on a refunded or cancelled order are automatically revoked. You configure which order statuses trigger revocation from the admin panel. The point adjustment appears in the customer's transaction log with the reason noted.
 
-Yes! In the admin dashboard, you have full control over colors, icons, and text labels. You can even rename "Points" to something that matches your brand, like "Stars," "Credits," or "Coins."
+= Do points expire? =
 
-= Does this plugin work with variable products? =
+Points expiration is a Pro feature. In Pro you set an expiration period based on days of customer inactivity. Customers receive a reminder email before their points expire, and a second confirmation email when the expiration occurs.
 
-Yes, this plugin works seamlessly with all **WooCommerce product types**.
+= How do I display the customer's points balance outside of My Account? =
 
-= Is the plugin translation-ready and GDPR compliant? =
+Use the `[ddwcpr_available_points_value]` shortcode to show the current user's point balance anywhere on your site: sidebars, page builders, custom templates, or any widget area. Use `[ddwcpr_points_dashboard]` to display the full rewards dashboard, including transaction history and earning rules, anywhere on your site.
 
-Yes. this plugin is fully **GDPR compliant** and includes `.pot` files for easy translation. It is compatible with popular translation plugins like WPML and Loco Translate.
+= Is this plugin compatible with multilingual setups? =
 
-= How does this plugin affect site performance? =
+Yes. LoyaltyX ships with a `.pot` translation file. It's compatible with WPML, Polylang, and Loco Translate. All customer-facing strings, including earning messages, redemption notices, email content, dashboard labels, and point names, are fully translatable.
 
-This WooCommerce rewards plugin is designed with a "performance-first" mindset. It uses optimized database queries and lightweight code to ensure your store's loading speed is never compromised.
+= Does this plugin slow down my store? =
 
-= Can I restrict points to specific products or categories? =
+No. The plugin uses optimized database queries and runs on a well-structured schema with three dedicated tables for points logs, earning rules, and redemption rules. Ajax is used for real-time balance and redemption updates so the overall page load is not affected. HPOS compatibility also means order-related queries stay fast as your order volume grows.
 
-Yes, this is a feature of **Pro Version**. You can create advanced rules to award bonus points for specific categories or exclude certain products from the rewards program entirely.
+= Can I import existing points from another loyalty plugin? =
 
-= How do I get support if I face any issues? =
+Yes, it includes a CSV import tool that lets you upload customer user IDs and corresponding point balances. This allows you to migrate from another loyalty plugin without losing your customer's accumulated history.
 
-We offer world-class support. You can visit our [documentation](https://devdiggers.com/knowledge-base/woocommerce-points-and-rewards/) for step-by-step guides or [contact our support team](https://devdiggers.com/contact/) directly for expert assistance.
+= What's the difference between the free and Pro versions? =
+
+The free version covers purchase-based earning, cart and checkout redemption, the customer dashboard, admin management, and all compatibility features. That's enough to run a solid entry-level loyalty program at no cost.
+
+Pro adds advanced earning rules (referrals, reviews, signups, birthdays, daily logins), loyalty tiers with multiplier rates, points expiration with automated reminders, additional redemption types (free shipping, free products, BOGO, bundles), advanced analytics, bulk operations, and CSV import/export.
+
+See the full breakdown at [devdiggers.com/knowledge-base/loyaltyx-free-vs-pro/](https://devdiggers.com/knowledge-base/loyaltyx-free-vs-pro/)
+
+= Is there a demo I can try before installing? =
+
+Yes. A live demo of the free version is available at [demo.devdiggers.com/woocommerce-loyaltyx-free/](https://demo.devdiggers.com/woocommerce-loyaltyx-free/) and the Pro version demo is at [demo.devdiggers.com/woocommerce-loyaltyx/](https://demo.devdiggers.com/woocommerce-loyaltyx/).
+
+= Does the plugin require a developer to set up? =
+
+No. All configuration is handled through an admin panel with labeled fields. There's no code editing required for the standard setup. Developers who want to extend the plugin will find action hooks and filters throughout the codebase.
+
+= Where can I get support if something isn't working? =
+
+Use the support forum here on WordPress.org for free version questions. The documentation at [devdiggers.com/knowledge-base/woocommerce-points-and-rewards/](https://devdiggers.com/knowledge-base/woocommerce-points-and-rewards/) covers all configuration options with step-by-step guides. Pro license holders have access to direct support from the DevDiggers team.
 
 == Screenshots ==
 
-1. Dashboard Page
-2. Users Page
-3. Manual Adjustment Page
-4. Import via CSV
-5. Logs Page
-6. Points Earning Rules Page
-7. Add Points Earning Rule Page
-8. Points Earning Rule Form
-9. Points Redeeming Rules Page
-10. Add Points Redeeming Rule Page
-11. Points Redeeming Rule Form
-12. General Configuration Page
-13. Display Messages Configuration Page
-14. Points Earning Configuration Page
-15. Points Redeeming Configuration Page
-16. Layout Configuration Page
-17. Emails Configuration Page
-18. Shortcodes Configuration Page
-19. Customer Points and Rewards Dashboard Page
-20. Customer Earning Section
-21. Customer Redeeming Section
-22. Customer Rewards Section
-23. Shop Page with Points Info
-24. Product Page with Points Info
-25. Cart Page with Points Info
-26. Rewards Popup on Cart/Checkout Page
-27. Checkout Page with Points Info
-28. Order Page with Points Info
+1. Admin dashboard overview with program stats across all customers
+2. Customer rewards dashboard in the My Account area, showing points balance, total earned, and total redeemed
+3. Customer earning section listing all available ways to earn points and corresponding point values
+4. Customer redemption section where customers choose how many points to redeem for a discount coupon
+5. Customer rewards and history section showing full transaction log with dates and reasons
+6. Shop page product cards displaying earn points messages alongside each product
+7. Product page showing the points earning notice before the add-to-cart button
+8. Cart page with points earning message for the current order and redemption prompt for available balance
+9. Checkout page showing pending points to be earned and the active redemption option
+10. Rewards popup on cart and checkout pages for increased engagement
+11. Admin users list showing each customer's current points balance
+12. Manual point adjustment screen for adding or subtracting points from a specific user
+13. Full transaction log in admin showing every point event across the store
+14. Choose point earning rules page
+15. Choose point redeeming rules page
+16. General configuration page with award and revoke order statuses settings
+17. Points earning configuration panel with conversion rate, rounding rules, and exclusion settings
+18. Points redemption configuration panel with limits and conversion settings
+19. Display messages configuration showing all notice positions, text, and styling options
+20. Layout configuration panel with color pickers for dashboard card and icon styles
+21. Email notifications configuration showing all triggered email templates
+22. Shortcode reference page inside the admin panel
+23. Order confirmation page showing points earned from the completed purchase
 
 == Changelog ==
 
+= 1.0.2 =
+* Resolved the issue of plugin conflict with other DevDiggers plugins.
+
+= 1.0.1 =
+* Updated DevDiggers Framework code
+* Confirmed compatibility with WooCommerce 10.6.1 and WordPress 6.9.4
+* Resolved reward coupon generation issue
+
 = 1.0.0 =
-Initial release.
+* Initial release

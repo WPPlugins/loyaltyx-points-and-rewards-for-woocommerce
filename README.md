@@ -4,17 +4,17 @@
 **Plugin URI:** https://devdiggers.com/woocommerce-extensions/  
 **Author:** DevDiggers  
 **Author URI:** https://devdiggers.com/  
-**Version:** 1.0.0  
+**Version:** 1.0.1  
 **License:** GNU General Public License v3.0  
 **License URI:** http://www.gnu.org/licenses/gpl-3.0.html
 
 **WordPress Requirements:**
 - Requires at least: 6.5
-- Tested up to: 6.9
+- Tested up to: 6.9.4
 
 **WooCommerce Requirements:**
 - Requires at least: 9.0.0
-- Tested up to: 10.4.3
+- Tested up to: 10.6.1
 
 ---
 
@@ -157,6 +157,11 @@ Yes, points are automatically deducted when orders are cancelled, failed, or ref
 ---
 
 ## Changelog
+
+### Version 1.0.1
+- Updated DevDiggers Framework code
+- Checked for compatibility with WooCommerce 10.6.1 and WordPress 6.9.4
+- Resolved reward coupon issue.
 
 ### Version 1.0.0
 - Initial release with complete points system

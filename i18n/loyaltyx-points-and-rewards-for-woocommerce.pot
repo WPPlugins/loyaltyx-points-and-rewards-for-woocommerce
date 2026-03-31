@@ -2,11 +2,11 @@
 # This file is distributed under the GNU General Public License v3.0.
 msgid ""
 msgstr ""
-"Project-Id-Version: LoyaltyX - Points and Rewards for WooCommerce 1.0.0\n"
+"Project-Id-Version: LoyaltyX - Points and Rewards for WooCommerce 1.0.1\n"
 "Report-Msgid-Bugs-To: "
 "https://wordpress.org/support/plugin/loyaltyx-points-and-rewards-for-"
 "woocommerce\n"
-"POT-Creation-Date: 2026-01-09 21:28:15+00:00\n"
+"POT-Creation-Date: 2026-03-14 19:54:43+00:00\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=utf-8\n"
 "Content-Transfer-Encoding: 8bit\n"
@@ -46,49 +46,72 @@ msgstr ""
 msgid "PRO"
 msgstr ""
 
+#: devdiggers-framework/global-functions.php:285
+#. translators: %s: Plugin Prefix
+msgid "License Deactivated for %s"
+msgstr ""
+
+#: devdiggers-framework/global-functions.php:291
+msgid "License not found or deactivation failed"
+msgstr ""
+
+#: devdiggers-framework/global-functions.php:291
+msgid "Deactivation Failed"
+msgstr ""
+
 #: devdiggers-framework/includes/class-ddfw-admin.php:57
 msgid "DevDiggers Plugins"
 msgstr ""
 
-#: devdiggers-framework/includes/class-ddfw-admin.php:59 functions.php:115
+#: devdiggers-framework/includes/class-ddfw-admin.php:59 functions.php:116
 #: includes/admin-dashboard.php:81
 msgid "Dashboard"
 msgstr ""
 
-#: devdiggers-framework/includes/class-ddfw-ajax.php:83
-#: devdiggers-framework/includes/class-ddfw-ajax.php:113
-#: devdiggers-framework/includes/class-ddfw-ajax.php:143
+#: devdiggers-framework/includes/class-ddfw-admin.php:60
+msgid "Extensions"
+msgstr ""
+
+#: devdiggers-framework/includes/class-ddfw-ajax.php:92
+#: devdiggers-framework/includes/class-ddfw-ajax.php:136
+#: devdiggers-framework/includes/class-ddfw-ajax.php:166
+#: devdiggers-framework/includes/class-ddfw-ajax.php:198
+#: devdiggers-framework/includes/class-ddfw-ajax.php:223
 #: includes/front/front-ajax-functions.php:86
 #: includes/front/front-ajax-functions.php:128
 msgid "Security check failed!"
 msgstr ""
 
-#: devdiggers-framework/includes/class-ddfw-ajax.php:156
+#: devdiggers-framework/includes/class-ddfw-ajax.php:218
+msgid "Insufficient permissions"
+msgstr ""
+
+#: devdiggers-framework/includes/class-ddfw-ajax.php:235
 msgid "Security check failed."
 msgstr ""
 
-#: devdiggers-framework/includes/class-ddfw-ajax.php:162
+#: devdiggers-framework/includes/class-ddfw-ajax.php:241
 msgid "Please enter a valid email address."
 msgstr ""
 
-#: devdiggers-framework/includes/class-ddfw-ajax.php:167
+#: devdiggers-framework/includes/class-ddfw-ajax.php:246
 msgid "You must be logged in to subscribe."
 msgstr ""
 
-#: devdiggers-framework/includes/class-ddfw-ajax.php:173
+#: devdiggers-framework/includes/class-ddfw-ajax.php:252
 msgid "You are already subscribed to our newsletter."
 msgstr ""
 
-#: devdiggers-framework/includes/class-ddfw-ajax.php:194
+#: devdiggers-framework/includes/class-ddfw-ajax.php:273
 msgid "Failed to connect to newsletter service. Please try again."
 msgstr ""
 
-#: devdiggers-framework/includes/class-ddfw-ajax.php:205
+#: devdiggers-framework/includes/class-ddfw-ajax.php:284
 #: devdiggers-framework/includes/class-ddfw-assets.php:100
 msgid "Thank you for subscribing!"
 msgstr ""
 
-#: devdiggers-framework/includes/class-ddfw-ajax.php:207
+#: devdiggers-framework/includes/class-ddfw-ajax.php:286
 msgid "Subscription failed. Please try again."
 msgstr ""
 
@@ -129,68 +152,63 @@ msgstr ""
 msgid "Are you sure you want to delete?"
 msgstr ""
 
-#: devdiggers-framework/includes/class-ddfw-form-field.php:95
+#: devdiggers-framework/includes/class-ddfw-form-field.php:96
 #: includes/import-wizard.php:385
 msgid "required"
 msgstr ""
 
-#: devdiggers-framework/includes/class-ddfw-form-field.php:169
 #: devdiggers-framework/includes/class-ddfw-form-field.php:170
+#: devdiggers-framework/includes/class-ddfw-form-field.php:171
 msgid "Select a country / region&hellip;"
 msgstr ""
 
-#: devdiggers-framework/includes/class-ddfw-form-field.php:176
 #: devdiggers-framework/includes/class-ddfw-form-field.php:177
+#: devdiggers-framework/includes/class-ddfw-form-field.php:178
 msgid "Update country / region"
 msgstr ""
 
-#: devdiggers-framework/includes/class-ddfw-form-field.php:197
-#: devdiggers-framework/includes/class-ddfw-form-field.php:198
-msgid "Select an option&hellip;"
-msgstr ""
-
-#: devdiggers-framework/includes/class-ddfw-form-field.php:267
+#: devdiggers-framework/includes/class-ddfw-form-field.php:249
 #: templates/admin/points-rules/points-earning/manage-points-earning-rule-template.php:218
 #: templates/admin/points-rules/points-redeeming/manage-points-redeeming-rule-template.php:224
 msgid "Choose an option"
 msgstr ""
 
-#: devdiggers-framework/includes/class-ddfw-form-field.php:343
+#: devdiggers-framework/includes/class-ddfw-form-field.php:325
 msgid "Replace Image"
 msgstr ""
 
-#: devdiggers-framework/includes/class-ddfw-form-field.php:346
+#: devdiggers-framework/includes/class-ddfw-form-field.php:328
 msgid "Remove Image"
 msgstr ""
 
-#: devdiggers-framework/includes/class-ddfw-form-field.php:351
+#: devdiggers-framework/includes/class-ddfw-form-field.php:333
 msgid "Hover on the image to replace or remove"
 msgstr ""
 
-#: devdiggers-framework/includes/class-ddfw-form-field.php:357
+#: devdiggers-framework/includes/class-ddfw-form-field.php:339
 msgid "Upload Image"
 msgstr ""
 
-#: devdiggers-framework/includes/class-ddfw-form-field.php:358
+#: devdiggers-framework/includes/class-ddfw-form-field.php:340
 msgid ""
 "Click the upload button to select an image from your media library or "
 "upload a new one."
 msgstr ""
 
-#: devdiggers-framework/includes/class-ddfw-form-field.php:368
+#: devdiggers-framework/includes/class-ddfw-form-field.php:350
 msgid "Choose Image"
 msgstr ""
 
-#: devdiggers-framework/includes/class-ddfw-form-field.php:389
-#: devdiggers-framework/includes/class-ddfw-form-field.php:419
+#: devdiggers-framework/includes/class-ddfw-form-field.php:371
+#: devdiggers-framework/includes/class-ddfw-form-field.php:401
 msgid "Search by name"
 msgstr ""
 
-#: devdiggers-framework/includes/class-ddfw-form-field.php:448
+#: devdiggers-framework/includes/class-ddfw-form-field.php:430
 msgid "Search Users"
 msgstr ""
 
-#: devdiggers-framework/includes/class-ddfw-form-field.php:518
+#: devdiggers-framework/includes/class-ddfw-form-field.php:500
 msgid "Search by role"
 msgstr ""
 
@@ -202,18 +220,41 @@ msgstr ""
 msgid "Plugin"
 msgstr ""
 
-#: devdiggers-framework/includes/class-ddfw-plugin-dashboard.php:128
-msgid "Extensions"
+#: devdiggers-framework/includes/class-ddfw-review-notice.php:102
+#. translators: %s: Plugin Name
+msgid ""
+"Enjoying %s? We would love to hear your feedback! Could you take a moment "
+"to leave a review?"
 msgstr ""
 
-#: devdiggers-framework/templates/header/header.php:39
+#: devdiggers-framework/includes/class-ddfw-review-notice.php:106
+msgid "Leave a Review"
+msgstr ""
+
+#: devdiggers-framework/includes/class-ddfw-review-notice.php:107
+msgid "Maybe Later"
+msgstr ""
+
+#: devdiggers-framework/includes/class-ddfw-review-notice.php:108
+msgid "Already Did"
+msgstr ""
+
+#: devdiggers-framework/templates/header/header.php:29
+msgid "Open navigation menu"
+msgstr ""
+
+#: devdiggers-framework/templates/header/header.php:45
 msgid "More"
 msgstr ""
 
-#: devdiggers-framework/templates/header/header.php:71
+#: devdiggers-framework/templates/header/header.php:77
 #: devdiggers-framework/templates/layout/upgrade-to-pro.php:18
-#: functions.php:119
+#: functions.php:120
 msgid "Upgrade to Pro"
+msgstr ""
+
+#: devdiggers-framework/templates/header/header.php:95
+msgid "Close navigation menu"
 msgstr ""
 
 #: devdiggers-framework/templates/layout/dashboard.php:68
@@ -349,7 +390,9 @@ msgstr ""
 msgid "Get support and resources for your DevDiggers plugins"
 msgstr ""
 
-#: devdiggers-framework/templates/layout/dashboard.php:310 functions.php:137
+#: devdiggers-framework/templates/layout/dashboard.php:310
+#: devdiggers-framework/templates/layout/extensions.php:127
+#: devdiggers-framework/templates/layout/extensions.php:170 functions.php:138
 msgid "Documentation"
 msgstr ""
 
@@ -361,7 +404,7 @@ msgstr ""
 msgid "View Docs"
 msgstr ""
 
-#: devdiggers-framework/templates/layout/dashboard.php:324 functions.php:136
+#: devdiggers-framework/templates/layout/dashboard.php:324 functions.php:137
 msgid "Support"
 msgstr ""
 
@@ -391,6 +434,52 @@ msgid ""
 "item."
 msgstr ""
 
+#: devdiggers-framework/templates/layout/extensions.php:32
+msgid "Hello, %s!"
+msgstr ""
+
+#: devdiggers-framework/templates/layout/extensions.php:33
+msgid "Browse and explore our premium extensions for your WooCommerce store."
+msgstr ""
+
+#: devdiggers-framework/templates/layout/extensions.php:51
+msgid "Total Extensions"
+msgstr ""
+
+#: devdiggers-framework/templates/layout/extensions.php:64
+msgid "Years Experience"
+msgstr ""
+
+#: devdiggers-framework/templates/layout/extensions.php:75
+msgid "Excellent"
+msgstr ""
+
+#: devdiggers-framework/templates/layout/extensions.php:89
+msgid "Online"
+msgstr ""
+
+#: devdiggers-framework/templates/layout/extensions.php:90
+msgid "24/7 Support"
+msgstr ""
+
+#: devdiggers-framework/templates/layout/extensions.php:99
+msgid "Featured Extensions"
+msgstr ""
+
+#: devdiggers-framework/templates/layout/extensions.php:117
+#: devdiggers-framework/templates/layout/extensions.php:160
+msgid "Buy Now"
+msgstr ""
+
+#: devdiggers-framework/templates/layout/extensions.php:122
+#: devdiggers-framework/templates/layout/extensions.php:165
+msgid "Live Demo"
+msgstr ""
+
+#: devdiggers-framework/templates/layout/extensions.php:141
+msgid "All Extensions"
+msgstr ""
+
 #: devdiggers-framework/templates/layout/field-section-header.php:28
 #: includes/import-wizard.php:452
 msgid "Back"
@@ -407,26 +496,100 @@ msgstr ""
 msgid "Save Changes"
 msgstr ""
 
+#: devdiggers-framework/templates/layout/license.php:30
+msgid "License Activation"
+msgstr ""
+
+#: devdiggers-framework/templates/layout/license.php:31
+msgid ""
+"Enter your license key and email to activate your plugin. You'll not be "
+"able to use the plugin until you activate the license."
+msgstr ""
+
+#: devdiggers-framework/templates/layout/license.php:38
+msgid "License Key"
+msgstr ""
+
+#: devdiggers-framework/templates/layout/license.php:39
+#: devdiggers-framework/templates/layout/license.php:66
+#: templates/admin/manual-adjustment/manual-adjustment-template.php:228
+#: templates/admin/manual-adjustment/manual-adjustment-template.php:244
+#: templates/admin/manual-adjustment/manual-adjustment-template.php:263
+msgid "Required"
+msgstr ""
+
+#: devdiggers-framework/templates/layout/license.php:47
+msgid "Enter your license key"
+msgstr ""
+
+#: devdiggers-framework/templates/layout/license.php:57
+msgid "Enter the license key you received after purchase."
+msgstr ""
+
+#: devdiggers-framework/templates/layout/license.php:58
+msgid "How to find your license key?"
+msgstr ""
+
+#: devdiggers-framework/templates/layout/license.php:65
+msgid "Purchase Email"
+msgstr ""
+
+#: devdiggers-framework/templates/layout/license.php:74
+msgid "Enter your purchase email"
+msgstr ""
+
+#: devdiggers-framework/templates/layout/license.php:85
+msgid "Enter the email address used for the purchase."
+msgstr ""
+
+#: devdiggers-framework/templates/layout/license.php:92
+msgid "Activating..."
+msgstr ""
+
+#: devdiggers-framework/templates/layout/license.php:100
+msgid "Activate License"
+msgstr ""
+
+#: devdiggers-framework/templates/layout/license.php:116
+msgid "License Active"
+msgstr ""
+
+#: devdiggers-framework/templates/layout/license.php:117
+msgid "Your license is active and you can enjoy all premium features."
+msgstr ""
+
+#: devdiggers-framework/templates/layout/license.php:120
+msgid "Deactivating..."
+msgstr ""
+
+#: devdiggers-framework/templates/layout/license.php:128
+msgid "Deactivate License"
+msgstr ""
+
 #: devdiggers-framework/templates/layout/sidebar.php:23
-msgid "Toggle Sidebar"
+msgid "Toggle Settings"
 msgstr ""
 
 #: devdiggers-framework/templates/layout/sidebar.php:34
-msgid "Close Sidebar"
+msgid "Close Settings"
 msgstr ""
 
-#: functions.php:94
+#: functions.php:88
 #. translators: %1$s for a opening tag and %2$s for a closing tag
 msgid ""
 "LoyaltyX is activated but not effective. It requires %1$sWooCommerce "
 "Plugin%2$s in order to use its functionalities."
 msgstr ""
 
-#: functions.php:117 includes/admin-dashboard.php:131
+#. Plugin Name of the plugin/theme
+msgid "LoyaltyX - Points and Rewards for WooCommerce"
+msgstr ""
+
+#: functions.php:118 includes/admin-dashboard.php:131
 msgid "Configuration"
 msgstr ""
 
-#: functions.php:138 includes/admin/admin-functions.php:62
+#: functions.php:139 includes/admin-dashboard.php:622
 msgid "Review"
 msgstr ""
 
@@ -697,33 +860,26 @@ msgstr ""
 msgid "Error processing user: "
 msgstr ""
 
-#: includes/admin/admin-functions.php:62
-#. translators: %s for a tag
-msgid ""
-"If you really like our plugin, please leave us a %s rating, we'll really "
-"appreciate it."
-msgstr ""
-
-#: includes/admin/admin-functions.php:187
+#: includes/admin/admin-functions.php:155
 msgid "Birthday Information"
 msgstr ""
 
-#: includes/admin/admin-functions.php:190 includes/global-functions.php:36
+#: includes/admin/admin-functions.php:158 includes/global-functions.php:36
 #: includes/global-functions.php:137
 #: templates/admin/configuration/emails-configuration-template.php:89
 msgid "Birthday"
 msgstr ""
 
-#: includes/admin/admin-functions.php:193
+#: includes/admin/admin-functions.php:161
 msgid "Enter the user's birthday. This field can only be edited by the admin."
 msgstr ""
 
-#: includes/admin/admin-functions.php:296
+#: includes/admin/admin-functions.php:264
 #. translators: %1$d: revoked points and %2$s: points label
 msgid "Refunded items resulted in revocation of %1$d %2$s."
 msgstr ""
 
-#: includes/admin/admin-functions.php:337
+#: includes/admin/admin-functions.php:305
 #. translators: %1$s: opening strong tag, %2$s: closing strong tag, %3$s:
 #. opening anchor tag, %4$s: closing anchor tag
 msgid ""
@@ -1012,6 +1168,13 @@ msgstr ""
 
 #: includes/admin-dashboard.php:560
 msgid "No users found. Please try again."
+msgstr ""
+
+#: includes/admin-dashboard.php:622
+#. translators: %s for a tag
+msgid ""
+"If you really like our plugin, please leave us a %s rating, we'll really "
+"appreciate it."
 msgstr ""
 
 #: includes/common/common-functions.php:156
@@ -3254,12 +3417,6 @@ msgstr ""
 msgid "Select Users"
 msgstr ""
 
-#: templates/admin/manual-adjustment/manual-adjustment-template.php:228
-#: templates/admin/manual-adjustment/manual-adjustment-template.php:244
-#: templates/admin/manual-adjustment/manual-adjustment-template.php:263
-msgid "Required"
-msgstr ""
-
 #: templates/admin/manual-adjustment/manual-adjustment-template.php:230
 msgid "Search Users..."
 msgstr ""
@@ -4162,15 +4319,11 @@ msgstr ""
 msgid "No rewards yet."
 msgstr ""
 
-#. Plugin Name of the plugin/theme
-msgid "LoyaltyX - Points and Rewards for WooCommerce"
-msgstr ""
-
 #. Plugin URI of the plugin/theme
 msgid ""
-"https://devdiggers.com/woocommerce-points-and-rewards/?utm_source=LoyaltyX%2"
-"0-%20Points%20and%20Rewards%20for%20WooCommerce&utm_medium=Plugins%20List&"
-"utm_campaign=WooCommerce%20Extensions"
+"https://devdiggers.com/product/woocommerce-points-and-rewards/?utm_"
+"source=LoyaltyX%20-%20Points%20and%20Rewards%20for%20WooCommerce&utm_"
+"medium=Plugins%20List&utm_campaign=WooCommerce%20Extensions"
 msgstr ""
 
 #. Description of the plugin/theme

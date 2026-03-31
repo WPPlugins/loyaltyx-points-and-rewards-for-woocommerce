@@ -44,8 +44,8 @@ if ( ! class_exists( 'DDFW_Plugin_Dashboard' ) ) {
 			if ( ! empty( $args ) ) {
 				$default_args = [
 					'parent_slug' => ddfw_get_parent_menu_slug(),
-					'page_title'  => __( 'Plugin Dashboard', 'devdiggers-framework' ),
-					'menu_title'  => __( 'Plugin', 'devdiggers-framework' ),
+					'page_title'  => __( 'Plugin Dashboard', 'loyaltyx-points-and-rewards-for-woocommerce' ),
+					'menu_title'  => __( 'Plugin', 'loyaltyx-points-and-rewards-for-woocommerce' ),
 					'capability'  => ddfw_get_menu_capability(),
 					'icon_url'    => '',
 					'position'    => null,
@@ -110,22 +110,41 @@ if ( ! class_exists( 'DDFW_Plugin_Dashboard' ) ) {
 		 */
 		public static function sort_plugins() {
 			global $submenu;
-			$parent_slug = 'devdiggers-plugins';
+			$parent_slug = ddfw_get_parent_menu_slug();
 
 			if ( ! empty( $submenu[ $parent_slug ] ) ) {
-				$sorted_plugins = $submenu[ $parent_slug ];
+				$dashboard_item  = null;
+				$extensions_item = null;
+				$other_items     = [];
+
+				foreach ( $submenu[ $parent_slug ] as $item ) {
+					$slug = $item[2] ?? '';
+					if ( $parent_slug === $slug ) {
+						$dashboard_item = $item;
+					} elseif ( 'devdiggers-extensions' === $slug ) {
+						$extensions_item = $item;
+					} else {
+						$other_items[] = $item;
+					}
+				}
 
 				usort(
-					$sorted_plugins,
+					$other_items,
 					function ( $a, $b ) {
 						return strcmp( current( $a ), current( $b ) );
 					}
 				);
 
-				$submenu[ $parent_slug ] = $sorted_plugins; // phpcs:ignore WordPress.WP.GlobalVariablesOverride.Prohibited
-				$domain = wp_parse_url( home_url(), PHP_URL_HOST );
+				$sorted_submenu = [];
+				if ( $dashboard_item ) {
+					$sorted_submenu[] = $dashboard_item;
+				}
+				$sorted_submenu = array_merge( $sorted_submenu, $other_items );
+				if ( $extensions_item ) {
+					$sorted_submenu[] = $extensions_item;
+				}
 
-				$submenu[ 'devdiggers-plugins' ][] = [ esc_html__( 'Extensions', 'devdiggers-framework' ) . '<i class="dashicons dashicons-external ddfw-dashicon-external"></i>', 'level_1', "//devdiggers.com/woocommerce-extensions/?utm_source={$domain}&utm_medium=Plugin Admin Menu&utm_campaign=WooCommerce Extensions" ]; // phpcs:ignore WordPress.WP.GlobalVariablesOverride
+				$submenu[ $parent_slug ] = $sorted_submenu; // phpcs:ignore WordPress.WP.GlobalVariablesOverride.Prohibited
 			}
 		}
 

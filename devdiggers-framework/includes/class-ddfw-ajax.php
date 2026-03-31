@@ -53,15 +53,17 @@ if ( ! class_exists( 'DDFW_Ajax' ) ) {
 				$purchase_email = ! empty( $_POST[ 'purchase_email' ] ) ? sanitize_text_field( wp_unslash( $_POST[ 'purchase_email' ] ) ) : '';
 				$status         = ! empty( $_POST[ 'status' ] ) ? sanitize_text_field( wp_unslash( $_POST[ 'status' ] ) ) : '';
 				$prefix         = ! empty( $_POST[ 'prefix' ] ) ? sanitize_text_field( wp_unslash( $_POST[ 'prefix' ] ) ) : '';
+				$product_id     = ! empty( $_POST[ 'product_id' ] ) ? sanitize_text_field( wp_unslash( $_POST[ 'product_id' ] ) ) : '';
 
 				$args = [
-					'purchase_code'    => $purchase_code,
-					'purchase_email'   => $purchase_email,
-					'action'           => $status,
-					'plugin_prefix'    => $prefix,
-					'user_agent'       => site_url(),
-					'multisite'        => is_multisite(),
-					'network_site_url' => network_site_url(),
+					'purchase_code'     => $purchase_code,
+					'purchase_email'    => $purchase_email,
+					'action'            => $status,
+					'plugin_prefix'     => $prefix,
+					'plugin_product_id' => $product_id,
+					'user_agent'        => site_url(),
+					'multisite'         => is_multisite(),
+					'network_site_url'  => network_site_url(),
 				];
 
 				$response = wp_remote_post( 'https://devdiggers.com/wp-json/ddelv/v1/verify-purchase', [
@@ -87,7 +89,7 @@ if ( ! class_exists( 'DDFW_Ajax' ) ) {
 
 				wp_send_json( $response );
 			} else {
-				wp_send_json_error( esc_html__( 'Security check failed!', 'devdiggers-framework' ) );
+				wp_send_json_error( esc_html__( 'Security check failed!', 'loyaltyx-points-and-rewards-for-woocommerce' ) );
 			}
 		}
 
@@ -131,7 +133,7 @@ if ( ! class_exists( 'DDFW_Ajax' ) ) {
 			} else {
 				$response = [
 					'success' => false,
-					'message' => esc_html__( 'Security check failed!', 'devdiggers-framework' ),
+					'message' => esc_html__( 'Security check failed!', 'loyaltyx-points-and-rewards-for-woocommerce' ),
 				];
 			}
 			wp_send_json( $response );
@@ -161,7 +163,7 @@ if ( ! class_exists( 'DDFW_Ajax' ) ) {
 			} else {
 				$response = [
 					'success' => false,
-					'message' => esc_html__( 'Security check failed!', 'devdiggers-framework' ),
+					'message' => esc_html__( 'Security check failed!', 'loyaltyx-points-and-rewards-for-woocommerce' ),
 				];
 			}
 			wp_send_json( $response );
@@ -176,10 +178,12 @@ if ( ! class_exists( 'DDFW_Ajax' ) ) {
 			$response = [];
 			if ( check_ajax_referer( 'ddfw-nonce', 'nonce', false ) ) {
 				$query = isset( $_POST[ 'query' ] ) ? sanitize_text_field( wp_unslash( $_POST[ 'query' ] ) ) : ''; // wpcs: input var okay.
+				$role  = isset( $_POST[ 'role' ] ) ? sanitize_text_field( wp_unslash( $_POST[ 'role' ] ) ) : ''; // wpcs: input var okay.
 
 				$query = new \WP_User_Query( [
+					'role'           => $role,
 					'search'         => '*' . esc_attr( $query ) . '*',
-					'search_columns' => [ 'user_login', 'user_email' ],
+					'search_columns' => [ 'user_login', 'user_email', 'display_name' ],
 					'fields'         => [ 'user_email', 'user_login', 'ID' ],
 				] );
 
@@ -191,7 +195,7 @@ if ( ! class_exists( 'DDFW_Ajax' ) ) {
 			} else {
 				$response = [
 					'error'   => true,
-					'message' => esc_html__( 'Security check failed!', 'devdiggers-framework' ),
+					'message' => esc_html__( 'Security check failed!', 'loyaltyx-points-and-rewards-for-woocommerce' ),
 				];
 			}
 			wp_send_json( $response );
@@ -211,12 +215,12 @@ if ( ! class_exists( 'DDFW_Ajax' ) ) {
 					wp_send_json_success( $result );
 				} else {
 					wp_send_json_error( [
-						'message' => esc_html__( 'Insufficient permissions', 'devdiggers-framework' ),
+						'message' => esc_html__( 'Insufficient permissions', 'loyaltyx-points-and-rewards-for-woocommerce' ),
 					] );
 				}
 			} else {
 				wp_send_json_error( [
-					'message' => esc_html__( 'Security check failed!', 'devdiggers-framework' ),
+					'message' => esc_html__( 'Security check failed!', 'loyaltyx-points-and-rewards-for-woocommerce' ),
 				] );
 			}
 		}
@@ -228,24 +232,24 @@ if ( ! class_exists( 'DDFW_Ajax' ) ) {
 		 */
 		public function ddfw_newsletter_subscribe() {
 			if ( ! check_ajax_referer( 'ddfw-nonce', 'nonce', false ) ) {
-				wp_send_json_error( [ 'message' => esc_html__( 'Security check failed.', 'devdiggers-framework' ) ] );
+				wp_send_json_error( [ 'message' => esc_html__( 'Security check failed.', 'loyaltyx-points-and-rewards-for-woocommerce' ) ] );
 			}
 
 			$email = sanitize_email( wp_unslash( $_POST['email'] ?? '' ) );
 
 			if ( ! is_email( $email ) ) {
-				wp_send_json_error( [ 'message' => esc_html__( 'Please enter a valid email address.', 'devdiggers-framework' ) ] );
+				wp_send_json_error( [ 'message' => esc_html__( 'Please enter a valid email address.', 'loyaltyx-points-and-rewards-for-woocommerce' ) ] );
 			}
 
 			$user_id = get_current_user_id();
 			if ( ! $user_id ) {
-				wp_send_json_error( [ 'message' => esc_html__( 'You must be logged in to subscribe.', 'devdiggers-framework' ) ] );
+				wp_send_json_error( [ 'message' => esc_html__( 'You must be logged in to subscribe.', 'loyaltyx-points-and-rewards-for-woocommerce' ) ] );
 			}
 
 			// Check if already subscribed
 			$already_subscribed = get_option( 'ddfw_newsletter_subscribed' );
 			if ( $already_subscribed ) {
-				wp_send_json_error( [ 'message' => esc_html__( 'You are already subscribed to our newsletter.', 'devdiggers-framework' ) ] );
+				wp_send_json_error( [ 'message' => esc_html__( 'You are already subscribed to our newsletter.', 'loyaltyx-points-and-rewards-for-woocommerce' ) ] );
 			}
 
 			// Prepare data for FluentCRM webhook
@@ -266,7 +270,7 @@ if ( ! class_exists( 'DDFW_Ajax' ) ) {
 			] );
 
 			if ( is_wp_error( $response ) ) {
-				wp_send_json_error( [ 'message' => esc_html__( 'Failed to connect to newsletter service. Please try again.', 'devdiggers-framework' ) ] );
+				wp_send_json_error( [ 'message' => esc_html__( 'Failed to connect to newsletter service. Please try again.', 'loyaltyx-points-and-rewards-for-woocommerce' ) ] );
 			}
 
 			$body = wp_remote_retrieve_body( $response );
@@ -277,9 +281,9 @@ if ( ! class_exists( 'DDFW_Ajax' ) ) {
 				update_option( 'ddfw_newsletter_subscribed', true );
 				update_option( 'ddfw_newsletter_email', $email );
 
-				wp_send_json_success( [ 'message' => esc_html__( 'Thank you for subscribing!', 'devdiggers-framework' ) ] );
+				wp_send_json_success( [ 'message' => esc_html__( 'Thank you for subscribing!', 'loyaltyx-points-and-rewards-for-woocommerce' ) ] );
 			} else {
-				$error_message = $data['message'] ?? esc_html__( 'Subscription failed. Please try again.', 'devdiggers-framework' );
+				$error_message = $data['message'] ?? esc_html__( 'Subscription failed. Please try again.', 'loyaltyx-points-and-rewards-for-woocommerce' );
 				wp_send_json_error( [ 'message' => $error_message ] );
 			}
 		}

@@ -56,6 +56,7 @@ if ( ! class_exists( 'DDFW_Form_Field' ) ) {
 				'radio_single_line'    => false,
 				'default_image'        => '',
 				'show_condition'       => true,
+				'td_colspan'           => '',
 			];
 
 			$args  = wp_parse_args( $args, $defaults );
@@ -92,7 +93,7 @@ if ( ! class_exists( 'DDFW_Form_Field' ) ) {
 
 			if ( $args['required'] ) {
 				$args['class'][] = 'validate-required';
-				$required        = '&nbsp;<abbr class="required" title="' . esc_attr__( 'required', 'devdiggers-framework' ) . '">*</abbr>';
+				$required        = '&nbsp;<abbr class="required" title="' . esc_attr__( 'required', 'loyaltyx-points-and-rewards-for-woocommerce' ) . '">*</abbr>';
 			} else {
 				$required = '';
 			}
@@ -151,7 +152,7 @@ if ( ! class_exists( 'DDFW_Form_Field' ) ) {
 				$field_container = '<p class="woocommerce-form-row woocommerce-form-row--wide form-row form-row-wide ' . esc_attr( implode( ' ', $args['field_class'] ) ) . '">%1$s</p>';
 			}
 
-			$default_input_class = $is_admin ? 'regular-text' : 'form-control woocommerce-Input';
+			$default_input_class = $is_admin ? 'regular-text' : 'form-control woocommerce-Input woocommerce-Input--text input-text';
 
 			switch ( $args['type'] ) {
 				case 'country':
@@ -161,20 +162,20 @@ if ( ! class_exists( 'DDFW_Form_Field' ) ) {
 					if ( 1 === count( $countries ) ) {
 						?>
 						<strong><?php echo esc_html( current( array_values( $countries ) ) ); ?></strong>
-						<input type="hidden" name="<?php echo esc_attr( $name ); ?>" id="<?php echo esc_attr( $args['id'] ); ?>" value="<?php echo esc_attr( current( array_keys( $countries ) ) ); ?>" <?php echo esc_attr( implode( ' ', $custom_attributes ) ); ?> class="country_to_state" readonly="readonly" />
+						<input type="hidden" name="<?php echo esc_attr( $name ); ?>" id="<?php echo esc_attr( $args['id'] ); ?>" value="<?php echo esc_attr( current( array_keys( $countries ) ) ); ?>" <?php echo implode( ' ', $custom_attributes ); ?> class="country_to_state" readonly="readonly" />
 						<?php
 					} else {
 						$data_label = ! empty( $args['label'] ) ? 'data-label="' . esc_attr( $args['label'] ) . '"' : '';
 						?>
-						<select id="billing_country" name="<?php echo esc_attr( $name ); ?>" id="<?php echo esc_attr( $args['id'] ); ?>" class="country_to_state country_select <?php echo esc_attr( $default_input_class ); ?> <?php echo esc_attr( implode( ' ', $args['input_class'] ) ); ?>" <?php echo esc_attr( implode( ' ', $custom_attributes ) ); ?> data-placeholder="<?php echo esc_attr( $args['placeholder'] ? $args['placeholder'] : esc_attr__( 'Select a country / region&hellip;', 'devdiggers-framework' ) ); ?>" <?php echo wp_kses_post( $data_label ); ?>>
-							<option value=""><?php esc_html_e( 'Select a country / region&hellip;', 'devdiggers-framework' ); ?></option>
+						<select id="billing_country" name="<?php echo esc_attr( $name ); ?>" id="<?php echo esc_attr( $args['id'] ); ?>" class="country_to_state country_select <?php echo esc_attr( $default_input_class ); ?> <?php echo esc_attr( implode( ' ', $args['input_class'] ) ); ?>" <?php echo implode( ' ', $custom_attributes ); ?> data-placeholder="<?php echo esc_attr( $args['placeholder'] ? $args['placeholder'] : esc_attr__( 'Select a country / region&hellip;', 'loyaltyx-points-and-rewards-for-woocommerce' ) ); ?>" <?php echo wp_kses_post( $data_label ); ?>>
+							<option value=""><?php esc_html_e( 'Select a country / region&hellip;', 'loyaltyx-points-and-rewards-for-woocommerce' ); ?></option>
 							<?php foreach ( $countries as $ckey => $cvalue ) : ?>
 								<option value="<?php echo esc_attr( $ckey ); ?>" <?php selected( $value, $ckey ); ?>><?php echo esc_html( $cvalue ); ?></option>
 							<?php endforeach; ?>
 						</select>
 						<noscript>
-							<button type="submit" name="woocommerce_checkout_update_totals" value="<?php esc_attr_e( 'Update country / region', 'devdiggers-framework' ); ?>">
-								<?php esc_html_e( 'Update country / region', 'devdiggers-framework' ); ?>
+							<button type="submit" name="woocommerce_checkout_update_totals" value="<?php esc_attr_e( 'Update country / region', 'loyaltyx-points-and-rewards-for-woocommerce' ); ?>">
+								<?php esc_html_e( 'Update country / region', 'loyaltyx-points-and-rewards-for-woocommerce' ); ?>
 							</button>
 						</noscript>
 						<?php
@@ -184,35 +185,16 @@ if ( ! class_exists( 'DDFW_Form_Field' ) ) {
 
 				case 'state':
 					ob_start();
-					$for_country = isset( $args['country'] ) ? $args['country'] : WC()->checkout->get_value( 'billing_state' === $name ? 'billing_country' : 'shipping_country' );
-					$states      = WC()->countries->get_states( $for_country );
-
-					if ( is_array( $states ) && empty( $states ) ) {
-						?>
-						<input type="hidden" class="hidden" name="<?php echo esc_attr( $name ); ?>" id="<?php echo esc_attr( $args['id'] ); ?>" value="" <?php echo esc_attr( implode( ' ', $custom_attributes ) ); ?> placeholder="<?php echo esc_attr( $args['placeholder'] ); ?>" readonly="readonly" data-input-classes="<?php echo esc_attr( implode( ' ', $args['input_class'] ) ); ?>"/>
-						<?php
-					} elseif ( ! is_null( $for_country ) && is_array( $states ) ) {
-						$data_label = ! empty( $args['label'] ) ? 'data-label="' . esc_attr( $args['label'] ) . '"' : '';
-						?>
-						<select id="billing_state" name="<?php echo esc_attr( $name ); ?>" id="<?php echo esc_attr( $args['id'] ); ?>" class="state_select <?php echo esc_attr( $default_input_class ); ?> <?php echo esc_attr( implode( ' ', $args['input_class'] ) ); ?>" <?php echo esc_attr( implode( ' ', $custom_attributes ) ); ?> data-placeholder="<?php echo esc_attr( $args['placeholder'] ? $args['placeholder'] : esc_html__( 'Select an option&hellip;', 'devdiggers-framework' ) ); ?>"  data-input-classes="<?php echo esc_attr( implode( ' ', $args['input_class'] ) ); ?>" <?php echo wp_kses_post( $data_label ); ?>>
-							<option value=""><?php esc_html_e( 'Select an option&hellip;', 'devdiggers-framework' ); ?></option>
-							<?php foreach ( $states as $ckey => $cvalue ) : ?>
-								<option value="<?php echo esc_attr( $ckey ); ?>" <?php selected( $value, $ckey ); ?>><?php echo esc_html( $cvalue ); ?></option>
-							<?php endforeach; ?>
-						</select>
-						<?php
-					} else {
-						?>
-						<input type="text" class="<?php echo esc_attr( $default_input_class ); ?> <?php echo esc_attr( implode( ' ', $args['input_class'] ) ); ?>" value="<?php echo esc_attr( $value ); ?>"  placeholder="<?php echo esc_attr( $args['placeholder'] ); ?>" name="<?php echo esc_attr( $name ); ?>" id="<?php echo esc_attr( $args['id'] ); ?>" <?php echo esc_attr( implode( ' ', $custom_attributes ) ); ?> data-input-classes="<?php echo esc_attr( implode( ' ', $args['input_class'] ) ); ?>"/>
-						<?php
-					}
+					?>
+					<input type="text" class="<?php echo esc_attr( $default_input_class ); ?> <?php echo esc_attr( implode( ' ', $args['input_class'] ) ); ?>" value="<?php echo esc_attr( $value ); ?>"  placeholder="<?php echo esc_attr( $args['placeholder'] ); ?>" name="<?php echo esc_attr( $name ); ?>" id="<?php echo esc_attr( $args['id'] ); ?>" <?php echo implode( ' ', $custom_attributes ); ?> data-input-classes="<?php echo esc_attr( implode( ' ', $args['input_class'] ) ); ?>"/>
+					<?php
 					$field .= ob_get_clean();
 					break;
 
 				case 'textarea':
 					ob_start();
 					?>
-					<textarea name="<?php echo esc_attr( $name ); ?>" class="<?php echo esc_attr( $default_input_class ); ?> <?php echo esc_attr( implode( ' ', $args['input_class'] ) ); ?>" id="<?php echo esc_attr( $args['id'] ); ?>" placeholder="<?php echo esc_attr( $args['placeholder'] ); ?>" <?php echo ( empty( $args['custom_attributes']['rows'] ) ? ' rows="4"' : '' ); ?> <?php echo ( empty( $args['custom_attributes']['cols'] ) ? ' cols="5"' : '' ); ?> <?php echo esc_attr( implode( ' ', $custom_attributes ) ); ?>><?php echo esc_textarea( $value ); ?></textarea>
+					<textarea name="<?php echo esc_attr( $name ); ?>" class="<?php echo esc_attr( $default_input_class ); ?> <?php echo esc_attr( implode( ' ', $args['input_class'] ) ); ?>" id="<?php echo esc_attr( $args['id'] ); ?>" placeholder="<?php echo esc_attr( $args['placeholder'] ); ?>" <?php echo ( empty( $args['custom_attributes']['rows'] ) ? ' rows="4"' : '' ); ?> <?php echo ( empty( $args['custom_attributes']['cols'] ) ? ' cols="5"' : '' ); ?> <?php echo implode( ' ', $custom_attributes ); ?>><?php echo esc_textarea( $value ); ?></textarea>
 					<?php
 					$field .= ob_get_clean();
 					break;
@@ -221,7 +203,7 @@ if ( ! class_exists( 'DDFW_Form_Field' ) ) {
 					ob_start();
 					?>
 					<label class="checkbox <?php echo esc_attr( implode( ' ', $args['label_class'] ) ); ?>">
-						<input type="<?php echo esc_attr( $args['type'] ); ?>" class="input-checkbox <?php echo esc_attr( implode( ' ', $args['input_class'] ) ); ?>" name="<?php echo esc_attr( $name ); ?>" id="<?php echo esc_attr( $args['id'] ); ?>" value="<?php echo esc_attr( $args['checkbox_value'] ); ?>" <?php checked( $value, $args['checkbox_value'] ); ?> <?php echo esc_attr( implode( ' ', $custom_attributes ) ); ?> />
+						<input type="<?php echo esc_attr( $args['type'] ); ?>" class="input-checkbox <?php echo esc_attr( implode( ' ', $args['input_class'] ) ); ?>" name="<?php echo esc_attr( $name ); ?>" id="<?php echo esc_attr( $args['id'] ); ?>" value="<?php echo esc_attr( $args['checkbox_value'] ); ?>" <?php checked( $value, $args['checkbox_value'] ); ?> <?php echo implode( ' ', $custom_attributes ); ?> />
 						<?php echo wp_kses_post( $args['checkbox_label'] . $required ); ?>
 					</label>
 					<?php
@@ -242,7 +224,7 @@ if ( ! class_exists( 'DDFW_Form_Field' ) ) {
 				case 'tel':
 					ob_start();
 					?>
-					<input type="<?php echo esc_attr( $args['type'] ); ?>" class="<?php echo esc_attr( $default_input_class ); ?> <?php echo esc_attr( implode( ' ', $args['input_class'] ) ); ?>" name="<?php echo esc_attr( $name ); ?>" id="<?php echo esc_attr( $args['id'] ); ?>" placeholder="<?php echo esc_attr( $args['placeholder'] ); ?>" value="<?php echo esc_attr( $value ); ?>" <?php echo esc_attr( implode( ' ', $custom_attributes ) ); ?> />
+					<input type="<?php echo esc_attr( $args['type'] ); ?>" class="<?php echo esc_attr( $default_input_class ); ?> <?php echo esc_attr( implode( ' ', $args['input_class'] ) ); ?>" name="<?php echo esc_attr( $name ); ?>" id="<?php echo esc_attr( $args['id'] ); ?>" placeholder="<?php echo esc_attr( $args['placeholder'] ); ?>" value="<?php echo esc_attr( $value ); ?>" <?php echo implode( ' ', $custom_attributes ); ?> />
 					<?php
 					$field .= ob_get_clean();
 					break;
@@ -250,7 +232,7 @@ if ( ! class_exists( 'DDFW_Form_Field' ) ) {
 				case 'hidden':
 					ob_start();
 					?>
-					<input type="<?php echo esc_attr( $args['type'] ); ?>" class="input-hidden <?php echo esc_attr( implode( ' ', $args['input_class'] ) ); ?>" name="<?php echo esc_attr( $name ); ?>" id="<?php echo esc_attr( $args['id'] ); ?>" value="<?php echo esc_attr( $value ); ?>" <?php echo esc_attr( implode( ' ', $custom_attributes ) ); ?> />
+					<input type="<?php echo esc_attr( $args['type'] ); ?>" class="input-hidden <?php echo esc_attr( implode( ' ', $args['input_class'] ) ); ?>" name="<?php echo esc_attr( $name ); ?>" id="<?php echo esc_attr( $args['id'] ); ?>" value="<?php echo esc_attr( $value ); ?>" <?php echo implode( ' ', $custom_attributes ); ?> />
 					<?php
 					$field .= ob_get_clean();
 					break;
@@ -258,13 +240,13 @@ if ( ! class_exists( 'DDFW_Form_Field' ) ) {
 				case 'select':
 					ob_start();
 					?>
-					<select name="<?php echo esc_attr( $name ); ?>" id="<?php echo esc_attr( $args['id'] ); ?>" class="<?php echo esc_attr( $default_input_class ) . ' ' . esc_attr( implode( ' ', $args['input_class'] ) ); ?>" <?php echo esc_attr( implode( ' ', $custom_attributes ) ); ?> data-placeholder="<?php echo esc_attr( $args['placeholder'] ); ?>" data-show-fields='<?php echo esc_attr( ! empty( $args['show_fields'] ) ? json_encode( $args['show_fields'] ) : 'false' ); ?>' data-only-hide-fields='<?php echo esc_attr( ! empty( $args['only_hide_fields'] ) ? json_encode( $args['only_hide_fields'] ) : 'false' ); ?>'>
+					<select name="<?php echo esc_attr( $name ); ?>" id="<?php echo esc_attr( $args['id'] ); ?>" class="<?php echo esc_attr( $default_input_class ) . ' ' . esc_attr( implode( ' ', $args['input_class'] ) ); ?>" <?php echo implode( ' ', $custom_attributes ); ?> data-placeholder="<?php echo esc_attr( $args['placeholder'] ); ?>" data-show-fields='<?php echo esc_attr( ! empty( $args['show_fields'] ) ? json_encode( $args['show_fields'] ) : 'false' ); ?>' data-only-hide-fields='<?php echo esc_attr( ! empty( $args['only_hide_fields'] ) ? json_encode( $args['only_hide_fields'] ) : 'false' ); ?>'>
 						<?php
 						if ( ! empty( $args['options'] ) ) {
 							foreach ( $args['options'] as $option_key => $option_text ) {
 								if ( '' === $option_key ) {
 									if ( empty( $args['placeholder'] ) ) {
-										$args['placeholder'] = $option_text ? $option_text : esc_html__( 'Choose an option', 'devdiggers-framework' );
+										$args['placeholder'] = $option_text ? $option_text : esc_html__( 'Choose an option', 'loyaltyx-points-and-rewards-for-woocommerce' );
 									}
 									$custom_attributes[] = 'data-allow_clear="true"';
 								}
@@ -294,7 +276,7 @@ if ( ! class_exists( 'DDFW_Form_Field' ) ) {
 								?><p><?php
 							}
 							?>
-							<input type="radio" class="<?php echo esc_attr( implode( ' ', $args['input_class'] ) ); ?>" value="<?php echo esc_attr( $option_key ); ?>" name="<?php echo esc_attr( $name ); ?>" <?php echo esc_attr( implode( ' ', $custom_attributes ) ); ?> id="<?php echo esc_attr( $args['id'] ) . '_' . esc_attr( $option_key ); ?>" <?php checked( $value, $option_key ); ?> data-show-fields='<?php echo esc_attr( ! empty( $args['show_fields'] ) ? json_encode( $args['show_fields'] ) : 'false' ); ?>' data-only-hide-fields='<?php echo esc_attr( ! empty( $args['only_hide_fields'] ) ? json_encode( $args['only_hide_fields'] ) : 'false' ); ?>' />
+							<input type="radio" class="<?php echo esc_attr( implode( ' ', $args['input_class'] ) ); ?>" value="<?php echo esc_attr( $option_key ); ?>" name="<?php echo esc_attr( $name ); ?>" <?php echo implode( ' ', $custom_attributes ); ?> id="<?php echo esc_attr( $args['id'] ) . '_' . esc_attr( $option_key ); ?>" <?php checked( $value, $option_key ); ?> data-show-fields='<?php echo esc_attr( ! empty( $args['show_fields'] ) ? json_encode( $args['show_fields'] ) : 'false' ); ?>' data-only-hide-fields='<?php echo esc_attr( ! empty( $args['only_hide_fields'] ) ? json_encode( $args['only_hide_fields'] ) : 'false' ); ?>' />
 							<label for="<?php echo esc_attr( $args['id'] ) . '_' . esc_attr( $option_key ); ?>" class="radio <?php echo esc_attr( implode( ' ', $args['label_class'] ) ); ?>"><?php echo esc_html( $option_text ); ?></label>
 							<?php
 							if ( ! $args['radio_single_line'] ) {
@@ -313,7 +295,7 @@ if ( ! class_exists( 'DDFW_Form_Field' ) ) {
 							'wpautop'       => true,    // Choose if you want to use wpautop.
 							'media_buttons' => true,    // Choose if showing media button(s).
 							'textarea_name' => $name,   // Set the textarea name to something different, square brackets [] can be used here.
-							'textarea_rows' => 20,      // Set the number of rows.
+							'textarea_rows' => 10,      // Set the number of rows.
 							'tabindex'      => '',
 							'editor_css'    => '',      // Extra CSS styles to include in the editor iframe.
 							'editor_class'  => '',      // Add extra class(es) to the editor textarea.
@@ -340,32 +322,32 @@ if ( ! class_exists( 'DDFW_Form_Field' ) ) {
 								<div class="ddfw-image-preview-wrapper">
 									<img src="<?php echo esc_url( $image_url ); ?>" id="<?php echo esc_attr( $args['id'] ); ?>-preview" />
 									<div class="ddfw-image-actions">
-										<span class="ddfw-upload-image-button" data-id="<?php echo esc_attr( $args['id'] ); ?>" title="<?php esc_attr_e( 'Replace Image', 'devdiggers-framework' ); ?>">
+										<span class="ddfw-upload-image-button" data-id="<?php echo esc_attr( $args['id'] ); ?>" title="<?php esc_attr_e( 'Replace Image', 'loyaltyx-points-and-rewards-for-woocommerce' ); ?>">
 											<span class="dashicons dashicons-edit"></span>
 										</span>
-										<span class="ddfw-remove-image-button <?php echo esc_attr( $args['default_image'] && ! $value ? 'ddfw-hide' : '' ); ?>" data-id="<?php echo esc_attr( $args['id'] ); ?>" title="<?php esc_attr_e( 'Remove Image', 'devdiggers-framework' ); ?>">
+										<span class="ddfw-remove-image-button <?php echo esc_attr( $args['default_image'] && ! $value ? 'ddfw-hide' : '' ); ?>" data-id="<?php echo esc_attr( $args['id'] ); ?>" title="<?php esc_attr_e( 'Remove Image', 'loyaltyx-points-and-rewards-for-woocommerce' ); ?>">
 											<span class="dashicons dashicons-trash"></span>
 										</span>
 									</div>
 								</div>
-								<p><?php esc_html_e( 'Hover on the image to replace or remove', 'devdiggers-framework' ); ?></p>
+								<p><?php esc_html_e( 'Hover on the image to replace or remove', 'loyaltyx-points-and-rewards-for-woocommerce' ); ?></p>
 							</div>
 							<div class="ddfw-image-upload-wrapper <?php echo esc_attr( $value || $args['default_image'] ? 'ddfw-hide' : '' ); ?>">
 								<div class="ddfw-upload-icon-wrapper">
 									<?php DDFW_SVG::get_svg_icon( 'upload', false ); ?>
 								</div>
-								<h3><?php esc_html_e( 'Upload Image', 'devdiggers-framework' ); ?></h3>
-								<p><?php esc_html_e( 'Click the upload button to select an image from your media library or upload a new one.', 'devdiggers-framework' ); ?></p>
+								<h3><?php esc_html_e( 'Upload Image', 'loyaltyx-points-and-rewards-for-woocommerce' ); ?></h3>
+								<p><?php esc_html_e( 'Click the upload button to select an image from your media library or upload a new one.', 'loyaltyx-points-and-rewards-for-woocommerce' ); ?></p>
 								<input type="hidden" name="<?php echo esc_attr( $name ); ?>" id="<?php echo esc_attr( $args['id'] ); ?>" value="<?php echo esc_attr( $value ); ?>" />
 								<input type="hidden" id="<?php echo esc_attr( $args['id'] ); ?>-default-image" value="<?php echo esc_attr( $args['default_image'] ? $args['default_image'] : '' ); ?>" />
-								<button type="button" class="button ddfw-upload-image-button" data-id="<?php echo esc_attr( $args['id'] ); ?>">
+								<button type="button" class="button ddfw-upload-image-button" data-id="<?php echo esc_attr( $args['id'] ); ?>" <?php echo implode( ' ', $custom_attributes ); ?>>
 									<?php
 									DDFW_SVG::get_svg_icon(
 										'file',
 										false,
 										[ 'size' => 15 ]
 									);
-									esc_html_e( 'Choose Image', 'devdiggers-framework' );
+									esc_html_e( 'Choose Image', 'loyaltyx-points-and-rewards-for-woocommerce' );
 									?>
 								</button>
 							</div>
@@ -378,7 +360,7 @@ if ( ! class_exists( 'DDFW_Form_Field' ) ) {
 				case 'colorpicker':
 					ob_start();
 					?>
-					<input type="<?php echo esc_attr( $args['type'] ); ?>" class="ddfw-color-picker <?php echo esc_attr( $default_input_class ); ?> <?php echo esc_attr( implode( ' ', $args['input_class'] ) ); ?>" name="<?php echo esc_attr( $name ); ?>" id="<?php echo esc_attr( $args['id'] ); ?>" placeholder="<?php echo esc_attr( $args['placeholder'] ); ?>" value="<?php echo esc_attr( $value ); ?>" <?php echo esc_attr( implode( ' ', $custom_attributes ) ); ?> data-default-value="<?php echo esc_attr( $value ); ?>" />
+					<input type="<?php echo esc_attr( $args['type'] ); ?>" class="ddfw-color-picker <?php echo esc_attr( $default_input_class ); ?> <?php echo esc_attr( implode( ' ', $args['input_class'] ) ); ?>" name="<?php echo esc_attr( $name ); ?>" id="<?php echo esc_attr( $args['id'] ); ?>" placeholder="<?php echo esc_attr( $args['placeholder'] ); ?>" value="<?php echo esc_attr( $value ); ?>" <?php echo implode( ' ', $custom_attributes ); ?> data-default-value="<?php echo esc_attr( $value ); ?>" />
 					<?php
 					$field .= ob_get_clean();
 					break;
@@ -386,7 +368,7 @@ if ( ! class_exists( 'DDFW_Form_Field' ) ) {
 				case 'products':
 					ob_start();
 					?>
-					<select name="<?php echo esc_attr( $name ); ?>" id="<?php echo esc_attr( $args['id'] ); ?>" class="<?php echo esc_attr( $default_input_class ); ?> ddfw-products" <?php echo esc_attr( implode( ' ', $custom_attributes ) ); ?> data-placeholder="<?php esc_attr_e( 'Search by name', 'devdiggers-framework' ); ?>">
+					<select name="<?php echo esc_attr( $name ); ?>" id="<?php echo esc_attr( $args['id'] ); ?>" class="<?php echo esc_attr( $default_input_class ); ?> ddfw-products" <?php echo implode( ' ', $custom_attributes ); ?> data-placeholder="<?php esc_attr_e( 'Search by name', 'loyaltyx-points-and-rewards-for-woocommerce' ); ?>">
 						<?php
 						if ( ! empty( $value ) ) {
 							if ( is_array( $value ) ) {
@@ -416,7 +398,7 @@ if ( ! class_exists( 'DDFW_Form_Field' ) ) {
 				case 'categories':
 					ob_start();
 					?>
-					<select name="<?php echo esc_attr( $name ); ?>" id="<?php echo esc_attr( $args['id'] ); ?>" class="<?php echo esc_attr( $default_input_class ); ?> ddfw-categories" <?php echo esc_attr( implode( ' ', $custom_attributes ) ); ?> data-placeholder="<?php esc_attr_e( 'Search by name', 'devdiggers-framework' ); ?>">
+					<select name="<?php echo esc_attr( $name ); ?>" id="<?php echo esc_attr( $args['id'] ); ?>" class="<?php echo esc_attr( $default_input_class ); ?> ddfw-categories" <?php echo implode( ' ', $custom_attributes ); ?> data-placeholder="<?php esc_attr_e( 'Search by name', 'loyaltyx-points-and-rewards-for-woocommerce' ); ?>">
 						<?php
 						if ( ! empty( $value ) ) {
 							if ( is_array( $value ) ) {
@@ -445,7 +427,7 @@ if ( ! class_exists( 'DDFW_Form_Field' ) ) {
 				case 'users':
 					ob_start();
 					?>
-					<select name="<?php echo esc_attr( $name ); ?>" id="<?php echo esc_attr( $args['id'] ); ?>" class="<?php echo esc_attr( $default_input_class ); ?> ddfw-users" <?php echo esc_attr( implode( ' ', $custom_attributes ) ); ?> data-placeholder="<?php esc_attr_e( 'Search Users', 'devdiggers-framework' ); ?>"></select>
+					<select name="<?php echo esc_attr( $name ); ?>" id="<?php echo esc_attr( $args['id'] ); ?>" class="<?php echo esc_attr( $default_input_class ); ?> ddfw-users" <?php echo implode( ' ', $custom_attributes ); ?> data-placeholder="<?php esc_attr_e( 'Search Users', 'loyaltyx-points-and-rewards-for-woocommerce' ); ?>">
 						<?php
 						if ( ! empty( $value ) ) {
 							if ( is_array( $value ) ) {
@@ -453,7 +435,7 @@ if ( ! class_exists( 'DDFW_Form_Field' ) ) {
 									$user = get_user_by( 'ID', $user_id );
 									if ( $user ) {
 										?>
-										<option value="<?php echo esc_attr( $user_id ); ?>" selected="selected"><?php echo esc_html( $user->display_name ); ?></option>
+										<option value="<?php echo esc_attr( $user_id ); ?>" selected="selected"><?php echo esc_html( '(#' . $user->ID . ') ' . $user->user_login . ' <' . $user->user_email . '>' ); ?></option>
 										<?php
 									}
 								}
@@ -461,7 +443,7 @@ if ( ! class_exists( 'DDFW_Form_Field' ) ) {
 								$user = get_user_by( 'ID', $value );
 								if ( $user ) {
 									?>
-									<option value="<?php echo esc_attr( $user->ID ); ?>" selected="selected"><?php echo esc_html( $user->display_name ); ?></option>
+									<option value="<?php echo esc_attr( $user->ID ); ?>" selected="selected"><?php echo esc_html( '(#' . $user->ID . ') ' . $user->user_login . ' <' . $user->user_email . '>' ); ?></option>
 									<?php
 								}
 							}
@@ -515,7 +497,7 @@ if ( ! class_exists( 'DDFW_Form_Field' ) ) {
 						class="regular-text"
 						name="<?php echo esc_attr( $args['name'] ); ?>"
 						multiple
-						data-placeholder="<?php esc_attr_e( 'Search by role', 'devdiggers-framework' ); ?>"
+						data-placeholder="<?php esc_attr_e( 'Search by role', 'loyaltyx-points-and-rewards-for-woocommerce' ); ?>"
 					>
 						<?php
 						if ( ! empty( $all_roles ) ) {
@@ -563,7 +545,7 @@ if ( ! class_exists( 'DDFW_Form_Field' ) ) {
 				}
 
 				if ( $is_admin ) {
-					$field_html .= '<td ' . ( ! empty( $args['td_class'] ) ? 'class="' . esc_attr( implode( ' ', $args['td_class'] ) ) . '"' : '' ) . '>';
+					$field_html .= '<td ' . ( ! empty( $args['td_class'] ) ? 'class="' . esc_attr( implode( ' ', $args['td_class'] ) ) . '"' : '' ) . ( ! empty( $args['td_colspan'] ) ? ' colspan="' . esc_attr( $args['td_colspan'] ) . '"' : '' ) . '>'; // phpcs:ignore
 				}
 
 				$field_html .= $field . $args[ 'after_field_text' ];
