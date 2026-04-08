@@ -172,23 +172,6 @@ if ( ! class_exists( 'DDWCPR_Front_Functions' ) ) {
 				]
 			);
 
-			global $wp_query;
-
-			if ( is_account_page() && isset( $wp_query->query_vars[ $this->ddwcpr_configuration['my_account_endpoint'] ] ) ) {
-				wp_enqueue_style( 'ddwcpr-front-style' );
-				wp_enqueue_script( 'ddwcpr-front-script' );
-			}
-		}
-
-		/**
-		 * Enqueue front scripts function
-		 *
-		 * @return void
-		 */
-		public function ddwcpr_enqueue_front_scripts() {
-			wp_enqueue_style( 'ddwcpr-front-style' );
-			wp_enqueue_script( 'ddwcpr-front-script' );
-
 			$custom_css = "
 				:root {
 					--ddwcpr-details-icon-color                   : " . esc_html( $this->ddwcpr_configuration['details_icon_color'] ) . ";
@@ -206,8 +189,25 @@ if ( ! class_exists( 'DDWCPR_Front_Functions' ) ) {
 				}
 			";
 
-			wp_enqueue_style( 'ddwcpr-front-inline-style', true );
-			wp_add_inline_style( 'ddwcpr-front-inline-style', $custom_css );
+			// wp_enqueue_style( 'ddwcpr-front-inline-style', true );
+			wp_add_inline_style( 'ddwcpr-front-style', $custom_css );
+
+			global $wp_query;
+
+			if ( is_account_page() && isset( $wp_query->query_vars[ $this->ddwcpr_configuration['my_account_endpoint'] ] ) ) {
+				wp_enqueue_style( 'ddwcpr-front-style' );
+				wp_enqueue_script( 'ddwcpr-front-script' );
+			}
+		}
+
+		/**
+		 * Enqueue front scripts function
+		 *
+		 * @return void
+		 */
+		public function ddwcpr_enqueue_front_scripts() {
+			wp_enqueue_style( 'ddwcpr-front-style' );
+			wp_enqueue_script( 'ddwcpr-front-script' );
 		}
 
 		/**

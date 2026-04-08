@@ -35,22 +35,12 @@ if ( ! class_exists( 'DDWCPR_Admin_Functions' ) ) {
 		}
 
 		/**
-		 * Sanitize boolean value
-		 *
-		 * @param mixed $value
-		 * @return int
-		 */
-		private function sanitize_boolean( $value ) {
-			return wp_validate_boolean( $value ) ? 1 : 0;
-		}
-
-		/**
 		 * Sanitize array of strings
 		 *
 		 * @param mixed $value
 		 * @return array
 		 */
-		private function sanitize_array_strings( $value ) {
+		public function sanitize_array_strings( $value ) {
 			if ( ! is_array( $value ) ) {
 				return [];
 			}
@@ -63,7 +53,7 @@ if ( ! class_exists( 'DDWCPR_Admin_Functions' ) ) {
 		 * @param mixed $value
 		 * @return mixed
 		 */
-		private function sanitize_array_recursive( $value ) {
+		public function sanitize_array_recursive( $value ) {
 			if ( is_array( $value ) ) {
 				return array_map( [ $this, 'sanitize_array_recursive' ], $value );
 			} elseif ( is_string( $value ) ) {
@@ -79,7 +69,7 @@ if ( ! class_exists( 'DDWCPR_Admin_Functions' ) ) {
 		 * @param string $value
 		 * @return string
 		 */
-		private function sanitize_hex_color( $value ) {
+		public function sanitize_hex_color( $value ) {
 			if ( empty( $value ) ) {
 				return '';
 			}
@@ -94,12 +84,12 @@ if ( ! class_exists( 'DDWCPR_Admin_Functions' ) ) {
 		 */
 		public function ddwcpr_register_settings() {
 			// General configuration fields
-			register_setting( 'ddwcpr-general-configuration-fields', '_ddwcpr_enabled', [ 'sanitize_callback' => [ $this, 'sanitize_boolean' ] ] );
+			register_setting( 'ddwcpr-general-configuration-fields', '_ddwcpr_enabled', [ 'sanitize_callback' => 'sanitize_text_field' ] );
 			register_setting( 'ddwcpr-general-configuration-fields', '_ddwcpr_award_order_status', [ 'sanitize_callback' => [ $this, 'sanitize_array_strings' ] ] );
 			register_setting( 'ddwcpr-general-configuration-fields', '_ddwcpr_revoke_order_status', [ 'sanitize_callback' => [ $this, 'sanitize_array_strings' ] ] );
 
 			// Display messages configuration fields
-			register_setting( 'ddwcpr-display-messages-configuration-fields', '_ddwcpr_show_messages_to_guest_users', [ 'sanitize_callback' => [ $this, 'sanitize_boolean' ] ] );
+			register_setting( 'ddwcpr-display-messages-configuration-fields', '_ddwcpr_show_messages_to_guest_users', [ 'sanitize_callback' => 'sanitize_text_field' ] );
 			register_setting( 'ddwcpr-display-messages-configuration-fields', '_ddwcpr_points_singlular_label', [ 'sanitize_callback' => 'sanitize_text_field' ] );
 			register_setting( 'ddwcpr-display-messages-configuration-fields', '_ddwcpr_points_plural_label', [ 'sanitize_callback' => 'sanitize_text_field' ] );
 			register_setting( 'ddwcpr-display-messages-configuration-fields', '_ddwcpr_points_message_styling', [ 'sanitize_callback' => 'sanitize_text_field' ] );
@@ -114,9 +104,9 @@ if ( ! class_exists( 'DDWCPR_Admin_Functions' ) ) {
 			register_setting( 'ddwcpr-points-redeeming-configuration-fields', '_ddwcpr_points_redeeming_value', [ 'sanitize_callback' => 'intval' ] );
 
 			// Layout configuration fields
-			register_setting( 'ddwcpr-layout-configuration-fields', '_ddwcpr_details_icons_enabled', [ 'sanitize_callback' => [ $this, 'sanitize_boolean' ] ] );
-			register_setting( 'ddwcpr-layout-configuration-fields', '_ddwcpr_details_icons_wrapper_enabled', [ 'sanitize_callback' => [ $this, 'sanitize_boolean' ] ] );
-			register_setting( 'ddwcpr-layout-configuration-fields', '_ddwcpr_rule_icons_wrapper_enabled', [ 'sanitize_callback' => [ $this, 'sanitize_boolean' ] ] );
+			register_setting( 'ddwcpr-layout-configuration-fields', '_ddwcpr_details_icons_enabled', [ 'sanitize_callback' => 'sanitize_text_field' ] );
+			register_setting( 'ddwcpr-layout-configuration-fields', '_ddwcpr_details_icons_wrapper_enabled', [ 'sanitize_callback' => 'sanitize_text_field' ] );
+			register_setting( 'ddwcpr-layout-configuration-fields', '_ddwcpr_rule_icons_wrapper_enabled', [ 'sanitize_callback' => 'sanitize_text_field' ] );
 			register_setting( 'ddwcpr-layout-configuration-fields', '_ddwcpr_details_icon_size', [ 'sanitize_callback' => 'intval' ] );
 			register_setting( 'ddwcpr-layout-configuration-fields', '_ddwcpr_details_icon_total_earned_points', [ 'sanitize_callback' => 'sanitize_text_field' ] );
 			register_setting( 'ddwcpr-layout-configuration-fields', '_ddwcpr_details_icon_available_points', [ 'sanitize_callback' => 'sanitize_text_field' ] );
