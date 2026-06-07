@@ -132,6 +132,25 @@ if ( ! class_exists( 'DDWCPR_Admin_Functions' ) ) {
 			// Shortcodes configuration fields
 			register_setting( 'ddwcpr-shortcodes-configuration-fields', '_ddwcpr_points_dashboard_shortcode', [ 'sanitize_callback' => 'sanitize_text_field' ] );
 			register_setting( 'ddwcpr-shortcodes-configuration-fields', '_ddwcpr_available_points_value_shortcode', [ 'sanitize_callback' => 'sanitize_text_field' ] );
+
+			// Widget configuration fields
+			register_setting( 'ddwcpr-widget-configuration-fields', '_ddwcpr_widget_enabled', [ 'sanitize_callback' => 'sanitize_text_field' ] );
+			register_setting( 'ddwcpr-widget-configuration-fields', '_ddwcpr_widget_side_spacing', [ 'sanitize_callback' => 'intval' ] );
+			register_setting( 'ddwcpr-widget-configuration-fields', '_ddwcpr_widget_bottom_spacing', [ 'sanitize_callback' => 'intval' ] );
+			register_setting( 'ddwcpr-widget-configuration-fields', '_ddwcpr_widget_launcher_label', [ 'sanitize_callback' => 'sanitize_text_field' ] );
+			register_setting( 'ddwcpr-widget-configuration-fields', '_ddwcpr_widget_guest_heading', [ 'sanitize_callback' => 'sanitize_text_field' ] );
+			register_setting( 'ddwcpr-widget-configuration-fields', '_ddwcpr_widget_guest_description', [ 'sanitize_callback' => 'sanitize_text_field' ] );
+			register_setting( 'ddwcpr-widget-configuration-fields', '_ddwcpr_widget_logged_in_heading', [ 'sanitize_callback' => 'sanitize_text_field' ] );
+			register_setting( 'ddwcpr-widget-configuration-fields', '_ddwcpr_widget_earn_label', [ 'sanitize_callback' => 'sanitize_text_field' ] );
+			register_setting( 'ddwcpr-widget-configuration-fields', '_ddwcpr_widget_redeem_label', [ 'sanitize_callback' => 'sanitize_text_field' ] );
+			register_setting( 'ddwcpr-widget-configuration-fields', '_ddwcpr_widget_rewards_label', [ 'sanitize_callback' => 'sanitize_text_field' ] );
+			register_setting( 'ddwcpr-widget-configuration-fields', '_ddwcpr_widget_primary_color', [ 'sanitize_callback' => [ $this, 'sanitize_hex_color' ] ] );
+			register_setting( 'ddwcpr-widget-configuration-fields', '_ddwcpr_widget_primary_text_color', [ 'sanitize_callback' => [ $this, 'sanitize_hex_color' ] ] );
+			register_setting( 'ddwcpr-widget-configuration-fields', '_ddwcpr_widget_background_color', [ 'sanitize_callback' => [ $this, 'sanitize_hex_color' ] ] );
+			register_setting( 'ddwcpr-widget-configuration-fields', '_ddwcpr_widget_text_color', [ 'sanitize_callback' => [ $this, 'sanitize_hex_color' ] ] );
+			register_setting( 'ddwcpr-widget-configuration-fields', '_ddwcpr_widget_muted_text_color', [ 'sanitize_callback' => [ $this, 'sanitize_hex_color' ] ] );
+			register_setting( 'ddwcpr-widget-configuration-fields', '_ddwcpr_widget_card_background_color', [ 'sanitize_callback' => [ $this, 'sanitize_hex_color' ] ] );
+			register_setting( 'ddwcpr-widget-configuration-fields', '_ddwcpr_widget_border_color', [ 'sanitize_callback' => [ $this, 'sanitize_hex_color' ] ] );
 		}
 
 		/**

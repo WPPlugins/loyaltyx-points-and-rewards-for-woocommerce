@@ -272,6 +272,15 @@ if ( ! class_exists( 'DDWCPR_Rule_Helper' ) ) {
 
 			if ( ! empty( $name ) && ! empty( $priority ) && ! empty( $type ) && ! empty( $coupon_label ) && ! empty( $sharing ) && ! empty( $show ) && ! empty( $status ) ) {
 				$additional_data = compact( 'discount_value', 'points_value', 'coupon_label', 'coupon_expiry' );
+
+				/**
+				 * Filter the additional_data before it is saved for a redeeming rule.
+				 *
+				 * @since 1.0.3
+				 * @param array $additional_data The additional_data array.
+				 */
+				$additional_data = apply_filters( 'ddwcpr_modify_redeeming_rule_additional_data', $additional_data );
+
 				$data            = compact( 'name', 'description', 'priority', 'type', 'applicable_to', 'additional_data', 'start_date', 'end_date', 'icon', 'sharing', 'show', 'status' );
 
 				$action = ! empty( $_GET['action'] ) ? sanitize_text_field( wp_unslash( $_GET['action'] ) ) : '';

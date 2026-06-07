@@ -531,6 +531,15 @@ if ( ! class_exists( 'DDWCPR_Manage_Points_Redeeming_Rule_Template' ) ) {
 				],
 			];
 
+			/**
+			 * Filter the redeeming rule form args.
+			 *
+			 * @since 1.0.3
+			 * @param array $args            The form section args.
+			 * @param array $additional_data  The rule additional_data (unserialized).
+			 */
+			$args = apply_filters( 'ddwcpr_modify_redeeming_rule_form_args', $args, $redeeming_rule['additional_data'] );
+
 			$layout = new DDFW_Layout();
 			$layout->get_form_section_layout(
 				$args,

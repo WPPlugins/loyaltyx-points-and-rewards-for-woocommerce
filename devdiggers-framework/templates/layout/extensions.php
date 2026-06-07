@@ -108,7 +108,6 @@ $current_user = wp_get_current_user();
                         <div class="ddfw-plugin-title-section">
                             <h3><?php echo esc_html( $plugin['name'] ); ?></h3>
                             <p class="ddfw-plugin-description"><?php echo esc_html( ! empty( $plugin['one_liner'] ) ? $plugin['one_liner'] : $plugin['description'] ); ?></p>
-                            <span class="ddfw-plugin-price"><?php echo wp_kses_post( $plugin['price'] ); ?></span>
                         </div>
                     </div>
                     <div class="ddfw-plugin-footer">
@@ -151,7 +150,6 @@ $current_user = wp_get_current_user();
                         <div class="ddfw-plugin-title-section">
                             <h3><?php echo esc_html( $plugin['name'] ); ?></h3>
                             <p class="ddfw-plugin-description"><?php echo esc_html( ! empty( $plugin['one_liner'] ) ? $plugin['one_liner'] : $plugin['description'] ); ?></p>
-                            <span class="ddfw-plugin-price"><?php echo wp_kses_post( $plugin['price'] ); ?></span>
                         </div>
                     </div>
                     <div class="ddfw-plugin-footer">

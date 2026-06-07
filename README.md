@@ -4,17 +4,17 @@
 **Plugin URI:** https://devdiggers.com/woocommerce-extensions/
 **Author:** DevDiggers
 **Author URI:** https://devdiggers.com/
-**Version:** 1.0.3
+**Version:** 1.1.0
 **License:** GNU General Public License v3.0
 **License URI:** http://www.gnu.org/licenses/gpl-3.0.html
 
 **WordPress Requirements:**
 - Requires at least: 6.5
-- Tested up to: 6.9.4
+- Tested up to: 7.0
 
 **WooCommerce Requirements:**
 - Requires at least: 9.0.0
-- Tested up to: 10.6.2
+- Tested up to: 10.8.1
 
 ---
 
@@ -52,6 +52,7 @@
 - Manual points adjustment
 
 ### 📊 Customer Dashboard
+- **NEW:** Floating Rewards Widget for on-page engagement
 - Points balance display
 - Transaction history
 - Available rewards catalog
@@ -59,6 +60,7 @@
 - Expiring points alerts
 
 ### ⚙️ Admin Features
+- **NEW:** Onboarding Setup Wizard for instant launch
 - User points management
 - Import/export via CSV
 - Email notification templates
@@ -87,7 +89,8 @@
 3. Activate through **Plugins** menu
 
 ### After Installation
-1. Navigate to **DevDiggers Plugins > LoyaltyX** in admin menu.
+1. **Follow the Onboarding Setup Wizard** that appears automatically upon activation.
+2. Navigate to **DevDiggers Plugins > LoyaltyX** in admin menu.
 2. Configure earning and redemption rules.
 3. Set up email notifications.
 4. Customize point labels and messages.
@@ -146,17 +149,26 @@ Yes, use the Import feature to bulk import customer points via CSV.
 **Are points refunded on order cancellation?**
 Yes, points are automatically deducted when orders are cancelled, failed, or refunded.
 
+**What is the Floating Rewards Widget?**
+A beautiful, slide-out panel that allows customers to check their balance and rewards from any page on your store. Customize it via **Configuration > Rewards Widget**.
+
 ---
 
 ## Support
 
-- **Documentation:** [Knowledge Base](https://devdiggers.com/knowledge-base/woocommerce-points-and-rewards/)
+- **Documentation:** [Knowledge Base](https://devdiggers.com/knowledge-base/woocommerce-points-and-rewards-kb/)
 - **Support:** [Contact Form](https://devdiggers.com/contact/)
 - **Email:** support@devdiggers.com
 
 ---
 
 ## Changelog
+
+### Version 1.1.0
+- Added the plugin setup wizard for a smoother onboarding experience.
+- Added floating rewards widget with all customization options.
+- Updated the framework to make the plugin faster and more stable.
+- General performance improvements and code cleanup.
 
 ### Version 1.0.3
 - Resolved the error showing on the activation of the plugin functionality.
@@ -180,4 +192,4 @@ Yes, points are automatically deducted when orders are cancelled, failed, or ref
 
 ## About DevDiggers
 
-DevDiggers creates high-quality WordPress and WooCommerce solutions. Visit [DevDiggers.com](https://devdiggers.com/) for more plugins and extensions.
+DevDiggers creates high-quality WordPress and WooCommerce solutions. Visit [devdiggers.com](https://devdiggers.com/) for more plugins and extensions.

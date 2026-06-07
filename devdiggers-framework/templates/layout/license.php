@@ -14,9 +14,12 @@ defined( 'ABSPATH' ) || exit(); // Exit if accessed directly.
 extract( $args, EXTR_SKIP );
 
 settings_errors();
+$show_form = isset( $args['show_form'] ) ? $args['show_form'] : true;
 ?>
-<hr class="wp-header-end" />
-<form action="options.php" method="POST">
+<?php if ( $show_form ) : ?>
+	<hr class="wp-header-end" />
+	<form action="options.php" method="POST">
+<?php endif; ?>
 	<div class="ddfw-fields-section">
 		<div class="ddfw-license-input-header">
 			<div class="ddfw-license-input-icon">
@@ -130,4 +133,6 @@ settings_errors();
 			</div>
 		</div>
 	</div>
-</form>
+<?php if ( $show_form ) : ?>
+	</form>
+<?php endif; ?>

@@ -72,6 +72,10 @@ if ( ! class_exists( 'DDWCPR_Front_Hooks' ) ) {
 				add_filter( 'sidebars_widgets', [ $this, 'ddwcpr_remove_sidebar_from_custom_menu_page' ] );
 			}
 
+			if ( ! empty( $ddwcpr_configuration['widget_enabled'] ) ) {
+				add_action( 'wp_footer', [ $this, 'ddwcpr_render_rewards_widget' ] );
+			}
+
 			add_action( 'wp_loaded', [ $this, 'ddwcpr_handle_wp_loaded' ] );
 
 			add_shortcode( $this->ddwcpr_validate_shortcode( $ddwcpr_configuration['points_dashboard_shortcode'] ), [ $this, 'ddwcpr_get_points_dashboard_shortcode_content' ] );

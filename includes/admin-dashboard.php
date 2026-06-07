@@ -185,6 +185,15 @@ if ( ! class_exists( 'DDWCPR_Admin_Dashboard' ) ) {
 								),
 								'callback' => [ $this, 'ddwcpr_get_layout_configuration_template' ],
 							],
+							'rewards-widget'   => [
+								'label'    => esc_html__( 'Rewards Widget', 'loyaltyx-points-and-rewards-for-woocommerce' ),
+								'icon'     => DDFW_SVG::get_svg_icon(
+									'crown',
+									true,
+									[ 'size' => 18 ]
+								),
+								'callback' => [ $this, 'ddwcpr_get_widget_configuration_template' ],
+							],
 							'emails'            => [
 								'label'    => esc_html__( 'Emails', 'loyaltyx-points-and-rewards-for-woocommerce' ),
 								'icon'     => DDFW_SVG::get_svg_icon(
@@ -488,6 +497,15 @@ if ( ! class_exists( 'DDWCPR_Admin_Dashboard' ) ) {
 		}
 
 		/**
+		 * Get Rewards Widget Configuration Template
+		 *
+		 * @return void
+		 */
+		public function ddwcpr_get_widget_configuration_template() {
+			new Admin\Configuration\DDWCPR_Widget_Configuration_Template( $this->ddwcpr_configuration );
+		}
+
+		/**
 		 * Get Emails Configuration Template
 		 *
 		 * @return void
@@ -566,6 +584,10 @@ if ( ! class_exists( 'DDWCPR_Admin_Dashboard' ) ) {
 					wp_enqueue_style( 'ddwcpr-admin-style', DDWCPR_PLUGIN_URL . 'assets/css/admin.css', [ DDFW_Assets::$framework_css_handle ], filemtime( DDWCPR_PLUGIN_FILE . 'assets/css/admin.css' ) );
 					wp_enqueue_script( 'ddwcpr-admin-script', DDWCPR_PLUGIN_URL . 'assets/js/admin.js', [ DDFW_Assets::$framework_js_handle, 'wp-util', 'wp-mediaelement' ], filemtime( DDWCPR_PLUGIN_FILE . 'assets/js/admin.js' ) );
 
+					if ( ! empty( $_GET['menu'] ) && 'configuration' === $_GET['menu'] && ! empty( $_GET['tab'] ) && 'rewards-widget' === $_GET['tab'] ) {
+						wp_enqueue_style( 'ddwcpr-rewards-widget-style', DDWCPR_PLUGIN_URL . 'assets/css/widget.css', [], filemtime( DDWCPR_PLUGIN_FILE . 'assets/css/widget.css' ) );
+					}
+
 					wp_localize_script(
 						'ddwcpr-admin-script',
 						'ddwcprAdminObject',
@@ -577,6 +599,23 @@ if ( ! class_exists( 'DDWCPR_Admin_Dashboard' ) ) {
 							'rules_icon'           => ddwcpr_get_rules_icon( '', true ),
 							'earning_rule_types'   => ddwcpr_get_earning_rule_types(),
 							'redeeming_rule_types' => ddwcpr_get_redeeming_rule_types(),
+							'widget_config'        => [
+								'widget_logged_in_heading'     => $this->ddwcpr_configuration['widget_logged_in_heading'],
+								'widget_earn_label'            => $this->ddwcpr_configuration['widget_earn_label'],
+								'widget_redeem_label'          => $this->ddwcpr_configuration['widget_redeem_label'],
+								'widget_rewards_label'         => $this->ddwcpr_configuration['widget_rewards_label'],
+								'widget_launcher_label'        => $this->ddwcpr_configuration['widget_launcher_label'],
+								'widget_primary_color'         => $this->ddwcpr_configuration['widget_primary_color'],
+								'widget_primary_text_color'    => $this->ddwcpr_configuration['widget_primary_text_color'],
+								'widget_background_color'      => $this->ddwcpr_configuration['widget_background_color'],
+								'widget_text_color'            => $this->ddwcpr_configuration['widget_text_color'],
+								'widget_muted_text_color'      => $this->ddwcpr_configuration['widget_muted_text_color'],
+								'widget_card_background_color' => $this->ddwcpr_configuration['widget_card_background_color'],
+								'widget_border_color'          => $this->ddwcpr_configuration['widget_border_color'],
+								'widget_side_spacing'          => $this->ddwcpr_configuration['widget_side_spacing'],
+								'widget_bottom_spacing'        => $this->ddwcpr_configuration['widget_bottom_spacing'],
+							],
+							'widget_icons'         => Front\DDWCPR_Front_Functions::ddwcpr_get_widget_icons(),
 						]
 					);
 				}

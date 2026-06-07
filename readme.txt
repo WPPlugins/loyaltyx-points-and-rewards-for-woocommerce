@@ -4,15 +4,15 @@ Contributors: DevDiggers
 Plugin URI: https://devdiggers.com/product/woocommerce-points-and-rewards/
 Author: DevDiggers
 Author URI: https://devdiggers.com/
-Version: 1.0.3
+Version: 1.1.0
 License: GNU General Public License v3.0
 License URI: http://www.gnu.org/licenses/gpl-3.0.html
 Requires at least: 6.5
-Tested up to: 6.9.4
+Tested up to: 7.0
 Requires PHP: 7.4
 WC requires at least: 9.0.0
-WC tested up to: 10.6.2
-Stable tag: 1.0.3
+WC tested up to: 10.8.1
+Stable tag: 1.1.0
 Tags: loyalty, points and rewards, loyalty program, woocommerce rewards, reward points
 
 A lightweight WooCommerce points and rewards plugin to run a loyalty program where customers earn points on purchases and redeem them for discounts.
@@ -21,15 +21,15 @@ A lightweight WooCommerce points and rewards plugin to run a loyalty program whe
 
 LoyaltyX is a simple, lightweight and performance-optimized **[WooCommerce points and rewards plugin](https://devdiggers.com/product/woocommerce-points-and-rewards/)** built for store owners who want to turn one-time buyers into regulars.
 
-Customers earn points automatically on purchases and redeem those points for discounts directly on the cart or checkout page.
+Now featuring a **Beautiful Floating Rewards Widget** to boost engagement and a **Smart Setup Wizard** that helps you launch your complete loyalty program in **under 1 minute** without coding or monthly SaaS fees.
 
-Launch a complete loyalty program in **under 5 minutes** without coding or monthly SaaS fees.
+Customers earn points automatically on purchases and redeem those points for discounts directly on the cart or checkout page.
 
 = Quick Links =
 
 * [View Free Demo](https://demo.devdiggers.com/woocommerce-loyaltyx-free/)
 * [View Pro Demo](https://demo.devdiggers.com/woocommerce-loyaltyx/)
-* [Full Documentation](https://devdiggers.com/knowledge-base/woocommerce-points-and-rewards/)
+* [Full Documentation](https://devdiggers.com/knowledge-base/woocommerce-points-and-rewards-kb/)
 * [Free vs Pro Comparison](https://devdiggers.com/knowledge-base/loyaltyx-free-vs-pro/)
 * [Upgrade to Pro](https://devdiggers.com/product/woocommerce-points-and-rewards/)
 
@@ -38,6 +38,8 @@ Launch a complete loyalty program in **under 5 minutes** without coding or month
 = Key Features =
 * Earn points automatically for purchases
 * Redeem points for discounts at cart or checkout
+* **NEW:** Onboarding Setup Wizard for instant loyalty program launch
+* **NEW:** Beautiful Floating Rewards Widget for customer engagement
 * Customer rewards dashboard inside My Account
 * Points notifications across product, cart, and checkout pages
 * Manual admin adjustments and full transaction log
@@ -47,8 +49,8 @@ Launch a complete loyalty program in **under 5 minutes** without coding or month
 Setting up a loyalty program with LoyaltyX takes just a few minutes.
 
 1. Install and activate the plugin
-2. Set how many points customers earn per dollar spent
-3. Set how many points equal a discount
+2. **Follow the Onboarding Setup Wizard** to configure your basic rules in seconds
+3. Customize your Floating Rewards Widget colors to match your brand
 4. Customers start earning points automatically
 
 Customers see their points balance in their account and can redeem points during checkout with a single click.
@@ -105,6 +107,17 @@ Customers can see their entire rewards history and available balance.
 Shortcodes included:
 `[ddwcpr_points_dashboard]` – Display the rewards dashboard anywhere
 `[ddwcpr_available_points_value]` – Display the customer's points balance
+
+=== Floating Rewards Widget ===
+
+The all-new Floating Rewards Widget provides a premium, "SaaS-like" experience for your customers, keeping your loyalty program visible on every page without being intrusive.
+
+* **One-Click Access:** Customers can check their balance and see "Ways to Earn" and "Redeem Rewards" from anywhere on your site.
+* **Modern Design:** A clean, slide-out panel that matches modern e-commerce standards.
+* **Fully Responsive:** Works perfectly on mobile and desktop devices.
+* **Style Customization:** Match your brand by choosing primary colors, text colors, and spacing.
+* **Guest Onboarding:** Encourages guest users to join your loyalty program with clear call-to-action buttons.
+* **Powered by Ajax:** Fast, smooth interaction that doesn't slow down your site.
 
 === Points Notifications Across Your Store ===
 
@@ -248,6 +261,10 @@ Points expiration is a Pro feature. In Pro you set an expiration period based on
 
 Use the `[ddwcpr_available_points_value]` shortcode to show the current user's point balance anywhere on your site: sidebars, page builders, custom templates, or any widget area. Use `[ddwcpr_points_dashboard]` to display the full rewards dashboard, including transaction history and earning rules, anywhere on your site.
 
+= What is the Floating Rewards Widget? =
+
+The Floating Rewards Widget is a beautiful, slide-out panel that sits on the side of your storefront. It allows customers to quickly check their points balance, view earning rules, and see redemption options without leaving the page they are on. It's a great way to increase engagement and keep your loyalty program top-of-mind for your shoppers. You can enable it and customize its colors from **Configuration → Rewards Widget**.
+
 = Is this plugin compatible with multilingual setups? =
 
 Yes. LoyaltyX ships with a `.pot` translation file. It's compatible with WPML, Polylang, and Loco Translate. All customer-facing strings, including earning messages, redemption notices, email content, dashboard labels, and point names, are fully translatable.
@@ -278,7 +295,7 @@ No. All configuration is handled through an admin panel with labeled fields. The
 
 = Where can I get support if something isn't working? =
 
-Use the support forum here on WordPress.org for free version questions. The documentation at [devdiggers.com/knowledge-base/woocommerce-points-and-rewards/](https://devdiggers.com/knowledge-base/woocommerce-points-and-rewards/) covers all configuration options with step-by-step guides. Pro license holders have access to direct support from the DevDiggers team.
+Use the support forum here on WordPress.org for free version questions. The documentation at [devdiggers.com/knowledge-base/woocommerce-points-and-rewards-kb/](https://devdiggers.com/knowledge-base/woocommerce-points-and-rewards-kb/) covers all configuration options with step-by-step guides. Pro license holders have access to direct support from the DevDiggers team.
 
 == Screenshots ==
 
@@ -287,16 +304,24 @@ Use the support forum here on WordPress.org for free version questions. The docu
 3. Customer earning section listing all available ways to earn points and corresponding point values
 4. Customer redemption section where customers choose how many points to redeem for a discount coupon
 5. Customer rewards and history section showing full transaction log with dates and reasons
-6. Shop page product cards displaying earn points messages alongside each product
-7. Product page showing the points earning notice before the add-to-cart button
-8. Cart page with points earning message for the current order and redemption prompt for available balance
-9. Checkout page showing pending points to be earned and the active redemption option
-10. Rewards popup on cart and checkout pages for increased engagement
-11. Admin users list showing each customer's current points balance
-12. Full transaction log in admin showing every point event across the store
-13. Order confirmation page showing points earned from the completed purchase
+6. Beautiful Floating Rewards Widget
+7. Shop page product cards displaying earn points messages alongside each product
+8. Product page showing the points earning notice before the add-to-cart button
+9. Cart page with points earning message for the current order and redemption prompt for available balance
+10. Checkout page showing pending points to be earned and the active redemption option
+11. Rewards popup on cart and checkout pages for increased engagement
+12. New Onboarding Setup Wizard for quick configuration and instant loyalty program launch
+13. Admin users list showing each customer's current points balance
+14. Full transaction log in admin showing every point event across the store
+15. Order confirmation page showing points earned from the completed purchase
 
 == Changelog ==
+
+= 1.1.0 =
+* Added the plugin setup wizard for a smoother onboarding experience.
+* Added floating rewards widget with all customization options.
+* Updated the framework to make the plugin faster and more stable.
+* General performance improvements and code cleanup.
 
 = 1.0.3 =
 * Resolved the error showing on the activation of the plugin functionality.

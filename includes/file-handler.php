@@ -41,6 +41,7 @@ if ( ! class_exists( 'DDWCPR_File_Handler' ) ) {
 				new DDWCPR_Admin_Dashboard( $this->ddwcpr_configuration );
 				new Admin\DDWCPR_Admin_Hooks( $this->ddwcpr_configuration );
 				new Admin\DDWCPR_Admin_Ajax_Hooks( $this->ddwcpr_configuration );
+				new Admin\DDWCPR_Setup_Wizard();
 			} elseif ( ! empty( $this->ddwcpr_configuration['enabled'] ) ) {
 				new Front\DDWCPR_Front_Hooks( $this->ddwcpr_configuration );
 			}
@@ -263,6 +264,23 @@ if ( ! class_exists( 'DDWCPR_File_Handler' ) ) {
 				'layout_table_header_text_color'                 => get_option( '_ddwcpr_layout_table_header_text_color', '#000000' ),
 				'layout_table_header_background_color'           => get_option( '_ddwcpr_layout_table_header_background_color', '#f5f7f9' ),
 				'layout_rule_icons_wrapper_background_color'     => get_option( '_ddwcpr_layout_rule_icons_wrapper_background_color', '#f5f7f9' ),
+				'widget_enabled'                                 => get_option( '_ddwcpr_widget_enabled', 'yes' ),
+				'widget_side_spacing'                            => get_option( '_ddwcpr_widget_side_spacing', 24 ),
+				'widget_bottom_spacing'                          => get_option( '_ddwcpr_widget_bottom_spacing', 24 ),
+				'widget_launcher_label'                          => get_option( '_ddwcpr_widget_launcher_label', esc_html__( 'My Rewards', 'loyaltyx-points-and-rewards-for-woocommerce' ) ),
+				'widget_guest_heading'                           => get_option( '_ddwcpr_widget_guest_heading', esc_html__( 'Join and Earn Rewards', 'loyaltyx-points-and-rewards-for-woocommerce' ) ),
+				'widget_guest_description'                       => get_option( '_ddwcpr_widget_guest_description', esc_html__( 'Create an account to earn points, unlock rewards, and enjoy member-only perks.', 'loyaltyx-points-and-rewards-for-woocommerce' ) ),
+				'widget_logged_in_heading'                       => get_option( '_ddwcpr_widget_logged_in_heading', esc_html__( 'Hello {user_name}', 'loyaltyx-points-and-rewards-for-woocommerce' ) ),
+				'widget_earn_label'                              => get_option( '_ddwcpr_widget_earn_label', esc_html__( 'Earn', 'loyaltyx-points-and-rewards-for-woocommerce' ) ),
+				'widget_redeem_label'                            => get_option( '_ddwcpr_widget_redeem_label', esc_html__( 'Redeem', 'loyaltyx-points-and-rewards-for-woocommerce' ) ),
+				'widget_rewards_label'                           => get_option( '_ddwcpr_widget_rewards_label', esc_html__( 'Rewards', 'loyaltyx-points-and-rewards-for-woocommerce' ) ),
+				'widget_primary_color'                           => get_option( '_ddwcpr_widget_primary_color', get_option( '_ddwcpr_details_card_value_color', '#0256ff' ) ),
+				'widget_primary_text_color'                      => get_option( '_ddwcpr_widget_primary_text_color', '#ffffff' ),
+				'widget_background_color'                        => get_option( '_ddwcpr_widget_background_color', '#ffffff' ),
+				'widget_text_color'                              => get_option( '_ddwcpr_widget_text_color', '#162033' ),
+				'widget_muted_text_color'                        => get_option( '_ddwcpr_widget_muted_text_color', '#697386' ),
+				'widget_card_background_color'                   => get_option( '_ddwcpr_widget_card_background_color', '#f7f9ff' ),
+				'widget_border_color'                            => get_option( '_ddwcpr_widget_border_color', '#dce6ff' ),
 				'points_reason'                                  => get_option( '_ddwcpr_points_reason', $points_reason_defaults ),
 				'email_settings'                                 => get_option( '_ddwcpr_email_settings', $email_settings ),
 				'points_dashboard_shortcode'                     => ! empty( $points_dashboard_shortcode ) ? $points_dashboard_shortcode : '[ddwcpr_points_dashboard]',

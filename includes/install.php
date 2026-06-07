@@ -19,6 +19,11 @@ if ( ! class_exists( 'DDWCPR_Install' ) ) {
 		 * @return void
 		 */
 		public static function ddwcpr_on_plugin_activation() {
+			// Trigger setup wizard for new installations.
+			if ( ! get_option( 'ddwcpr_free_version' ) ) {
+				set_transient( 'ddfw_activation_redirect_loyaltyx-points-and-rewards-for-woocommerce', true, 30 );
+			}
+
 			if ( ! get_option( '_ddwcpr_installed_at' ) ) {
 				update_option( '_ddwcpr_installed_at', time() );
 			}
@@ -78,6 +83,8 @@ if ( ! class_exists( 'DDWCPR_Install' ) ) {
 				`status` varchar(50) NOT NULL,
 				PRIMARY KEY (id)
 			) $charset_collate;" );
+
+			update_option( 'ddwcpr_free_version', '1.0.3' );
 		}
 	}
 }

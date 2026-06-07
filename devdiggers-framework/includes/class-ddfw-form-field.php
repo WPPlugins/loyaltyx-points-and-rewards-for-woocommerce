@@ -81,6 +81,11 @@ if ( ! class_exists( 'DDFW_Form_Field' ) ) {
 				$args[ 'checkbox_label' ] = $args[ 'label' ];
 			}
 
+			if ( empty( $args[ 'id' ] ) ) {
+				$args[ 'id' ] = str_replace( [ '[', ']', '_' ], [ '-', '', '-' ], $name );
+				$args[ 'id' ] = trim( $args[ 'id' ], '-' );
+			}
+
 			$args = apply_filters( 'ddfw_form_field_args', $args, $name, $value );
 
 			if ( is_string( $args['class'] ) ) {
@@ -147,7 +152,7 @@ if ( ! class_exists( 'DDFW_Form_Field' ) ) {
 			}
 
 			if ( $is_admin ) {
-				$field_container = '<tr valign="top" class="' . esc_attr( implode( ' ', $args['field_class'] ) ) . '">%1$s</tr>';
+				$field_container = '<tr valign="top" ' . ( ! empty( $args['field_class'] ) ? 'class="' . esc_attr( implode( ' ', $args['field_class'] ) ) . '"' : '' ) . '>%1$s</tr>';
 			} else {
 				$field_container = '<p class="woocommerce-form-row woocommerce-form-row--wide form-row form-row-wide ' . esc_attr( implode( ' ', $args['field_class'] ) ) . '">%1$s</p>';
 			}
@@ -461,7 +466,7 @@ if ( ! class_exists( 'DDFW_Form_Field' ) ) {
 						if ( ! empty( $args['columns'] ) ) {
 							foreach ( $args['columns'] as $column ) {
 								if ( empty( $column[ 'name' ] ) ) {
-									$column[ 'name' ] = '_' . str_replace( '-', '_', $column[ 'id' ] );
+									$column[ 'name' ] = '_' . str_replace( '-', '_', $column[ 'id' ] ?? uniqid() );
 								}
 								$wrapper = ! empty( $column['wrapper'] ) ? $column['wrapper'] : 'span'; ?>
 								<<?php echo esc_attr( $wrapper ); ?>>
@@ -469,8 +474,8 @@ if ( ! class_exists( 'DDFW_Form_Field' ) ) {
 									<input
 										type="<?php echo esc_attr( $column['type'] ); ?>"
 										name="<?php echo esc_attr( $column['name'] ); ?>"
-										id="<?php echo esc_attr( $column['id'] ); ?>"
-										value="<?php echo esc_attr( $column['value'] ); ?>"
+										id="<?php echo esc_attr( $column['id'] ?? uniqid() ); ?>"
+										value="<?php echo esc_attr( $column['value'] ?? '' ); ?>"
 										<?php echo ! empty( $column['class'] ) ? 'class="' . esc_attr( implode( ' ', (array) $column['class'] ) ) . '"' : ''; ?>
 										<?php echo ! empty( $column['placeholder'] ) ? 'placeholder="' . esc_attr( $column['placeholder'] ) . '"' : ''; ?>
 										<?php echo isset( $column['min'] ) ? 'min="' . esc_attr( $column['min'] ) . '"' : ''; ?>
@@ -527,7 +532,7 @@ if ( ! class_exists( 'DDFW_Form_Field' ) ) {
 						ob_start();
 						?>
 						<th>
-							<label for="<?php echo esc_attr( $label_id ); ?>" class="<?php echo esc_attr( implode( ' ', $args['label_class'] ) ); ?>">
+							<label <?php echo ! empty( $label_id ) ? 'for="' . esc_attr( $label_id ) . '"' : ''; ?> <?php echo ! empty( $args['label_class'] ) ? 'class="' . esc_attr( implode( ' ', $args['label_class'] ) ) . '"' : ''; ?>>
 								<?php echo wp_kses_post( $args['label'] . $required ); ?>
 							</label>
 						</th>
@@ -536,7 +541,7 @@ if ( ! class_exists( 'DDFW_Form_Field' ) ) {
 					} else {
 						ob_start();
 						?>
-						<label for="<?php echo esc_attr( $label_id ); ?>" class="<?php echo esc_attr( implode( ' ', $args['label_class'] ) ); ?>">
+						<label <?php echo ! empty( $label_id ) ? 'for="' . esc_attr( $label_id ) . '"' : ''; ?> <?php echo ! empty( $args['label_class'] ) ? 'class="' . esc_attr( implode( ' ', $args['label_class'] ) ) . '"' : ''; ?>>
 							<?php echo wp_kses_post( $args['label'] . $required ); ?>
 						</label>
 						<?php

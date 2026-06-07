@@ -399,6 +399,17 @@ if ( ! class_exists( 'DDWCPR_Reward_Helper' ) ) {
 					if ( ! empty( $rule['sharing'] ) && 'no' === $rule['sharing'] ) {
 						update_post_meta( $new_coupon_id, 'customer_email', $user->user_email );
 					}
+
+					/**
+					 * Action hook fired after a rule-based reward coupon is created.
+					 *
+					 * @since 1.0.3
+					 * @param int   $new_coupon_id   The coupon post ID.
+					 * @param array $rule            The redeeming rule data.
+					 * @param array $additional_data The rule additional_data (unserialized).
+					 * @param int   $user_id         The user ID.
+					 */
+					do_action( 'ddwcpr_after_coupon_created', $new_coupon_id, $rule, $additional_data, $user_id );
 					// Deduct points from the user
 					$data = [
 						'points'      => -$points_to_redeem,
@@ -452,6 +463,18 @@ if ( ! class_exists( 'DDWCPR_Reward_Helper' ) ) {
 				if ( ! empty( $this->ddwcpr_configuration['points_redeeming_max_cart_amount'] ) ) {
 					update_post_meta( $new_coupon_id, 'maximum_amount', floatval( $this->ddwcpr_configuration['points_redeeming_max_cart_amount'] ) );
 				}
+
+				/**
+				 * Action hook fired after a global points conversion coupon is created.
+				 *
+				 * @since 1.0.3
+				 * @param int   $new_coupon_id   The coupon post ID.
+				 * @param array $rule            Empty array (no rule for global conversion).
+				 * @param array $additional_data Empty array.
+				 * @param int   $user_id         The user ID.
+				 */
+				do_action( 'ddwcpr_after_coupon_created', $new_coupon_id, [], [], $user_id );
+
 				$data = [
 					'points'      => -$points_to_redeem,
 					'user_id'     => $user_id,
