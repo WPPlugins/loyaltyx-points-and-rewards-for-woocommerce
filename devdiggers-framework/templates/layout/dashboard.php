@@ -11,6 +11,7 @@ use DevDiggers\Framework\Includes\DDFW_SVG;
 
 defined( 'ABSPATH' ) || exit(); // Exit if accessed directly.
 
+// phpcs:disable WordPress.NamingConventions.PrefixAllGlobals.NonPrefixedVariableFound -- Template scope variables are local include variables.
 // Get installed DevDiggers plugins
 $installed_plugins = get_plugins();
 $active_plugins    = get_option( 'active_plugins', [] );
@@ -309,7 +310,7 @@ $current_user = wp_get_current_user();
 					</div>
 					<h3><?php esc_html_e( 'Documentation', 'loyaltyx-points-and-rewards-for-woocommerce' ); ?></h3>
 					<p><?php esc_html_e( 'Comprehensive guides and tutorials', 'loyaltyx-points-and-rewards-for-woocommerce' ); ?></p>
-					<a href="<?php echo esc_url( '//devdiggers.com/knowledge-base/' ); ?>" target="_blank" class="ddfw-button ddfw-button-secondary">
+					<a href="<?php echo esc_url( '//docs.devdiggers.com/' ); ?>" target="_blank" class="ddfw-button ddfw-button-secondary">
 						<?php esc_html_e( 'View Docs', 'loyaltyx-points-and-rewards-for-woocommerce' ); ?>
 					</a>
 				</div>

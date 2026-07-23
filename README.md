@@ -156,7 +156,7 @@ A beautiful, slide-out panel that allows customers to check their balance and re
 
 ## Support
 
-- **Documentation:** [Knowledge Base](https://devdiggers.com/knowledge-base/woocommerce-points-and-rewards-kb/)
+- **Documentation:** [Knowledge Base](https://docs.devdiggers.com/woocommerce-points-and-rewards/)
 - **Support:** [Contact Form](https://devdiggers.com/contact/)
 - **Email:** support@devdiggers.com
 

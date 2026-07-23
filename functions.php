@@ -5,13 +5,13 @@
  * Plugin URI: https://devdiggers.com/product/woocommerce-points-and-rewards/?utm_source=LoyaltyX%20-%20Points%20and%20Rewards%20for%20WooCommerce&utm_medium=Plugins%20List&utm_campaign=WooCommerce%20Extensions
  * Author: DevDiggers
  * Author URI: https://devdiggers.com/
- * Version: 1.1.0
+ * Version: 1.1.1
  * Text Domain: loyaltyx-points-and-rewards-for-woocommerce
  * Domain Path: /i18n
  * WC requires at least: 9.0.0
- * WC tested up to: 10.8.1
+ * WC tested up to: 10.9.4
  * WP requires at least: 6.5.0
- * WP tested up to: 7.0
+ * WP tested up to: 7.0.2
  * DevDiggersPrefix: ddwcpr
  * Requires Plugins: woocommerce
  * License: GNU General Public License v3.0
@@ -24,9 +24,6 @@
 use DDWCPointsAndRewards\Includes\DDWCPR_File_Handler;
 
 defined( 'ABSPATH' ) || exit();
-
-// Define Constants.
-defined( 'DEVDIGGERS_FREE_PLUGIN' ) || define( 'DEVDIGGERS_FREE_PLUGIN', true );
 
 if ( ! class_exists( 'DDWCPR_Free_Init' ) ) {
 	/**
@@ -135,8 +132,8 @@ if ( ! class_exists( 'DDWCPR_Free_Init' ) ) {
 			if ( plugin_basename( __FILE__ ) === $file ) {
 				$row_meta = [
 					'support'       => '<a href="//devdiggers.com/contact/" aria-label="' . esc_attr__( 'Support', 'loyaltyx-points-and-rewards-for-woocommerce' ) . '">' . esc_html__( 'Support', 'loyaltyx-points-and-rewards-for-woocommerce' ) . '</a>',
-					'documentation' => '<a href="//devdiggers.com/knowledge-base/woocommerce-points-and-rewards-kb/" aria-label="' . esc_attr__( 'Documentation', 'loyaltyx-points-and-rewards-for-woocommerce' ) . '">' . esc_html__( 'Documentation', 'loyaltyx-points-and-rewards-for-woocommerce' ) . '</a>',
-					'review'        => '<a href="//devdiggers.com/product/woocommerce-points-and-rewards/" target="_blank" title="' . esc_attr__( 'Review', 'loyaltyx-points-and-rewards-for-woocommerce' ) . '" aria-label="' . esc_attr__( 'Review', 'loyaltyx-points-and-rewards-for-woocommerce' ) . '"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 192 32" height="10"><path d="M16 26.534L6.111 32 8 20.422l-8-8.2 11.056-1.688L16 0l4.944 10.534L32 12.223l-8 8.2L25.889 32zm40 0L46.111 32 48 20.422l-8-8.2 11.056-1.688L56 0l4.944 10.534L72 12.223l-8 8.2L65.889 32zm40 0L86.111 32 88 20.422l-8-8.2 11.056-1.688L96 0l4.944 10.534L112 12.223l-8 8.2L105.889 32zm40 0L126.111 32 128 20.422l-8-8.2 11.056-1.688L136 0l4.944 10.534L152 12.223l-8 8.2L145.889 32zm40 0L166.111 32 168 20.422l-8-8.2 11.056-1.688L176 0l4.944 10.534L192 12.223l-8 8.2L185.889 32z" fill="#F5A623" fill-rule="evenodd"/></svg></a>',
+					'documentation' => '<a href="//docs.devdiggers.com/woocommerce-points-and-rewards/" aria-label="' . esc_attr__( 'Documentation', 'loyaltyx-points-and-rewards-for-woocommerce' ) . '">' . esc_html__( 'Documentation', 'loyaltyx-points-and-rewards-for-woocommerce' ) . '</a>',
+					'review'        => '<a href="//devdiggers.com/product/woocommerce-points-and-rewards/#reviews" target="_blank" title="' . esc_attr__( 'Review', 'loyaltyx-points-and-rewards-for-woocommerce' ) . '" aria-label="' . esc_attr__( 'Review', 'loyaltyx-points-and-rewards-for-woocommerce' ) . '"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 192 32" height="10"><path d="M16 26.534L6.111 32 8 20.422l-8-8.2 11.056-1.688L16 0l4.944 10.534L32 12.223l-8 8.2L25.889 32zm40 0L46.111 32 48 20.422l-8-8.2 11.056-1.688L56 0l4.944 10.534L72 12.223l-8 8.2L65.889 32zm40 0L86.111 32 88 20.422l-8-8.2 11.056-1.688L96 0l4.944 10.534L112 12.223l-8 8.2L105.889 32zm40 0L126.111 32 128 20.422l-8-8.2 11.056-1.688L136 0l4.944 10.534L152 12.223l-8 8.2L145.889 32zm40 0L166.111 32 168 20.422l-8-8.2 11.056-1.688L176 0l4.944 10.534L192 12.223l-8 8.2L185.889 32z" fill="#F5A623" fill-rule="evenodd"/></svg></a>',
 				];
 				$links = array_merge( $links, $row_meta );
 			}

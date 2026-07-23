@@ -4,15 +4,15 @@ Contributors: DevDiggers
 Plugin URI: https://devdiggers.com/product/woocommerce-points-and-rewards/
 Author: DevDiggers
 Author URI: https://devdiggers.com/
-Version: 1.1.0
+Version: 1.1.1
 License: GNU General Public License v3.0
 License URI: http://www.gnu.org/licenses/gpl-3.0.html
 Requires at least: 6.5
-Tested up to: 7.0
+Tested up to: 7.0.2
 Requires PHP: 7.4
 WC requires at least: 9.0.0
-WC tested up to: 10.8.1
-Stable tag: 1.1.0
+WC tested up to: 10.9.4
+Stable tag: 1.1.1
 Tags: loyalty, points and rewards, loyalty program, woocommerce rewards, reward points
 
 A lightweight WooCommerce points and rewards plugin to run a loyalty program where customers earn points on purchases and redeem them for discounts.
@@ -29,8 +29,8 @@ Customers earn points automatically on purchases and redeem those points for dis
 
 * [View Free Demo](https://demo.devdiggers.com/woocommerce-loyaltyx-free/)
 * [View Pro Demo](https://demo.devdiggers.com/woocommerce-loyaltyx/)
-* [Full Documentation](https://devdiggers.com/knowledge-base/woocommerce-points-and-rewards-kb/)
-* [Free vs Pro Comparison](https://devdiggers.com/knowledge-base/loyaltyx-free-vs-pro/)
+* [Full Documentation](https://docs.devdiggers.com/woocommerce-points-and-rewards/)
+* [Free vs Pro Comparison](https://devdiggers.com/product/woocommerce-points-and-rewards/#free-vs-pro)
 * [Upgrade to Pro](https://devdiggers.com/product/woocommerce-points-and-rewards/)
 
 ---
@@ -283,7 +283,7 @@ The free version covers purchase-based earning, cart and checkout redemption, th
 
 Pro adds advanced earning rules (referrals, reviews, signups, birthdays, daily logins), loyalty tiers with multiplier rates, points expiration with automated reminders, additional redemption types (free shipping, free products, BOGO, bundles), advanced analytics, bulk operations, and CSV import/export.
 
-See the full breakdown at [devdiggers.com/knowledge-base/loyaltyx-free-vs-pro/](https://devdiggers.com/knowledge-base/loyaltyx-free-vs-pro/)
+See the full breakdown at [devdiggers.com/product/woocommerce-points-and-rewards/#free-vs-pro](https://devdiggers.com/product/woocommerce-points-and-rewards/#free-vs-pro)
 
 = Is there a demo I can try before installing? =
 
@@ -295,7 +295,7 @@ No. All configuration is handled through an admin panel with labeled fields. The
 
 = Where can I get support if something isn't working? =
 
-Use the support forum here on WordPress.org for free version questions. The documentation at [devdiggers.com/knowledge-base/woocommerce-points-and-rewards-kb/](https://devdiggers.com/knowledge-base/woocommerce-points-and-rewards-kb/) covers all configuration options with step-by-step guides. Pro license holders have access to direct support from the DevDiggers team.
+Use the support forum here on WordPress.org for free version questions. The documentation at [docs.devdiggers.com/woocommerce-points-and-rewards/](https://docs.devdiggers.com/woocommerce-points-and-rewards/) covers all configuration options with step-by-step guides. Pro license holders have access to direct support from the DevDiggers team.
 
 == Screenshots ==
 

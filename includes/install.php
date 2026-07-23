@@ -84,7 +84,7 @@ if ( ! class_exists( 'DDWCPR_Install' ) ) {
 				PRIMARY KEY (id)
 			) $charset_collate;" );
 
-			update_option( 'ddwcpr_free_version', '1.0.3' );
+			update_option( 'ddwcpr_free_version', '1.1.0' );
 		}
 	}
 }

@@ -26,6 +26,20 @@ if ( ! class_exists( 'DDWCPR_Email_Notification_Handler' ) ) {
 		protected $footer;
 
 		/**
+		 * Display name placeholder.
+		 *
+		 * @var string
+		 */
+		protected $display_name = '';
+
+		/**
+		 * Prepared email message.
+		 *
+		 * @var string
+		 */
+		protected $email_message = '';
+
+		/**
 		 * Constructor.
 		 */
 		public function __construct() {

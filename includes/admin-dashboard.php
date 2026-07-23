@@ -57,13 +57,13 @@ if ( ! class_exists( 'DDWCPR_Admin_Dashboard' ) ) {
 
 			<!-- Icon option: Gift box with star (corner) -->
 			<svg width="32" height="32" viewBox="0 0 30 30" fill="none" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg">
-				<circle cx="15" cy="15" r="14" fill="#EEF3FF"/>
-				<rect x="7" y="12" width="16" height="11" rx="2" fill="#EEF3FF" stroke="#0256ff" stroke-width="1.5"/>
-				<rect x="7" y="9" width="16" height="4" rx="1" fill="#EEF3FF" stroke="#0256ff" stroke-width="1"/>
-				<rect x="14" y="9" width="2" height="14" fill="#0256ff"/>
-				<path d="M12 9C10 7 10 6 11 5C12 4 13.5 5 15 7C16.5 5 18 4 19 5C20 6 20 7 18 9H12Z" fill="#0256ff"/>
+				<circle cx="15" cy="15" r="14" fill="var(--ddfw-tab-background-color)"/>
+				<rect x="7" y="12" width="16" height="11" rx="2" fill="var(--ddfw-tab-background-color)" stroke="var(--ddfw-primary-color)" stroke-width="1.5"/>
+				<rect x="7" y="9" width="16" height="4" rx="1" fill="var(--ddfw-tab-background-color)" stroke="var(--ddfw-primary-color)" stroke-width="1"/>
+				<rect x="14" y="9" width="2" height="14" fill="var(--ddfw-primary-color)"/>
+				<path d="M12 9C10 7 10 6 11 5C12 4 13.5 5 15 7C16.5 5 18 4 19 5C20 6 20 7 18 9H12Z" fill="var(--ddfw-primary-color)"/>
 				<!-- small star on top-right corner of the gift -->
-				<path d="M22 8.8L22.8 10.5L24.5 10.7L23.1 11.9L23.5 13.6L22 12.8L20.5 13.6L20.9 11.9L19.5 10.7L21.2 10.5L22 8.8Z" fill="#ffffff" stroke="#0256ff" stroke-width="2"/>
+				<path d="M22 8.8L22.8 10.5L24.5 10.7L23.1 11.9L23.5 13.6L22 12.8L20.5 13.6L20.9 11.9L19.5 10.7L21.2 10.5L22 8.8Z" fill="#ffffff" stroke="var(--ddfw-primary-color)" stroke-width="2"/>
 			</svg>
 			<?php esc_html_e( 'LoyaltyX', 'loyaltyx-points-and-rewards-for-woocommerce' ); ?>
 			<?php
@@ -582,7 +582,7 @@ if ( ! class_exists( 'DDWCPR_Admin_Dashboard' ) ) {
 
 				if ( ! empty( $_GET['menu'] ) && 'dashboard' !== $_GET['menu'] && ( 'users' !== $_GET['menu'] || ( 'users' === $_GET['menu'] && ( empty( $_GET['action'] ) || 'view' !== $_GET['action'] ) ) ) ) {
 					wp_enqueue_style( 'ddwcpr-admin-style', DDWCPR_PLUGIN_URL . 'assets/css/admin.css', [ DDFW_Assets::$framework_css_handle ], filemtime( DDWCPR_PLUGIN_FILE . 'assets/css/admin.css' ) );
-					wp_enqueue_script( 'ddwcpr-admin-script', DDWCPR_PLUGIN_URL . 'assets/js/admin.js', [ DDFW_Assets::$framework_js_handle, 'wp-util', 'wp-mediaelement' ], filemtime( DDWCPR_PLUGIN_FILE . 'assets/js/admin.js' ) );
+					wp_enqueue_script( 'ddwcpr-admin-script', DDWCPR_PLUGIN_URL . 'assets/js/admin.js', [ DDFW_Assets::$framework_js_handle, 'wp-util' ], filemtime( DDWCPR_PLUGIN_FILE . 'assets/js/admin.js' ) );
 
 					if ( ! empty( $_GET['menu'] ) && 'configuration' === $_GET['menu'] && ! empty( $_GET['tab'] ) && 'rewards-widget' === $_GET['tab'] ) {
 						wp_enqueue_style( 'ddwcpr-rewards-widget-style', DDWCPR_PLUGIN_URL . 'assets/css/widget.css', [], filemtime( DDWCPR_PLUGIN_FILE . 'assets/css/widget.css' ) );
@@ -618,18 +618,14 @@ if ( ! class_exists( 'DDWCPR_Admin_Dashboard' ) ) {
 							'widget_icons'         => Front\DDWCPR_Front_Functions::ddwcpr_get_widget_icons(),
 						]
 					);
+				} elseif ( ! empty( $_GET['menu'] ) && 'users' === $_GET['menu'] && ! empty( $_GET['action'] ) && 'view' === $_GET['action'] ) {
+					// View-user page is a Pro upsell; it still needs the shared framework styles
+					// ( .ddfw-upgrade-to-pro-wrapper lives in framework.css, otherwise registered-only ).
+					wp_enqueue_style( DDFW_Assets::$framework_css_handle );
 				}
 
-				// Enqueue Chart.js for dashboard charts
-				wp_register_script( 'chart-js', DDWCPR_PLUGIN_URL . 'assets/js/chart.js', [], filemtime( DDWCPR_PLUGIN_FILE . 'assets/js/chart.js' ) );
-
-				// Register dashboard specific assets
-				wp_register_style( 'ddwcpr-dashboard-style', DDWCPR_PLUGIN_URL . 'assets/css/dashboard.css', [ DDFW_Assets::$framework_css_handle ], filemtime( DDWCPR_PLUGIN_FILE . 'assets/css/dashboard.css' ) );
-				wp_register_script( 'ddwcpr-dashboard-script', DDWCPR_PLUGIN_URL . 'assets/js/dashboard.js', [ 'jquery', 'chart-js', DDFW_Assets::$framework_js_handle ], filemtime( DDWCPR_PLUGIN_FILE . 'assets/js/dashboard.js' ) );
-
-				if ( ! empty( $_GET['page'] ) && 'ddwcpr-dashboard' === $_GET['page'] && ( empty( $_GET['menu'] ) || 'dashboard' === $_GET['menu'] ) ) {
-					wp_enqueue_style( 'ddwcpr-dashboard-style' );
-				}
+				// The dashboard view (charts, stat cards, date filter, styles) is provided by the
+				// shared devdiggers-framework DDFW_Dashboard builder, which enqueues its own assets.
 			}
 		}
 

@@ -271,86 +271,7 @@ if ( ! class_exists( 'DDWCPR_Dashboard_Helper' ) ) {
 		 * @return array
 		 */
 		public function get_date_range() {
-			$range = ! empty( $_GET['date_range'] ) ? sanitize_text_field( wp_unslash( $_GET['date_range'] ) ) : '30_days';
-
-			switch ( $range ) {
-				case 'today':
-					return [
-						'from'  => current_time( 'Y-m-d' ),
-						'to'    => current_time( 'Y-m-d' ),
-						'label' => esc_html__( 'Today', 'loyaltyx-points-and-rewards-for-woocommerce' ),
-					];
-				case '7_days':
-					return [
-						'from'  => date( 'Y-m-d', strtotime( 'monday this week' ) ),
-						'to'    => current_time( 'Y-m-d' ),
-						'label' => esc_html__( 'This Week', 'loyaltyx-points-and-rewards-for-woocommerce' ),
-					];
-				case '30_days':
-					return [
-						'from'  => current_time( 'Y-m-01' ),
-						'to'    => current_time( 'Y-m-d' ),
-						'label' => esc_html__( 'This Month', 'loyaltyx-points-and-rewards-for-woocommerce' ),
-					];
-				case 'last_week':
-					$last_monday = date( 'Y-m-d', strtotime( 'monday last week' ) );
-					$last_sunday = date( 'Y-m-d', strtotime( 'sunday last week' ) );
-					return [
-						'from'  => $last_monday,
-						'to'    => $last_sunday,
-						'label' => esc_html__( 'Last Week', 'loyaltyx-points-and-rewards-for-woocommerce' ),
-					];
-				case 'last_month':
-					return [
-						'from'  => date( 'Y-m-01', strtotime( 'first day of last month' ) ),
-						'to'    => date( 'Y-m-t', strtotime( 'last day of last month' ) ),
-						'label' => esc_html__( 'Last Month', 'loyaltyx-points-and-rewards-for-woocommerce' ),
-					];
-				case '90_days':
-					return [
-						'from'  => date( 'Y-m-d', strtotime( '-90 days' ) ),
-						'to'    => current_time( 'Y-m-d' ),
-						'label' => esc_html__( 'Last 3 Months', 'loyaltyx-points-and-rewards-for-woocommerce' ),
-					];
-				case '180_days':
-					return [
-						'from'  => date( 'Y-m-d', strtotime( '-180 days' ) ),
-						'to'    => current_time( 'Y-m-d' ),
-						'label' => esc_html__( 'Last 6 Months', 'loyaltyx-points-and-rewards-for-woocommerce' ),
-					];
-				case 'year_to_date':
-					return [
-						'from'  => current_time( 'Y-01-01' ),
-						'to'    => current_time( 'Y-m-d' ),
-						'label' => esc_html__( 'Year to Date', 'loyaltyx-points-and-rewards-for-woocommerce' ),
-					];
-				case 'last_year':
-					return [
-						'from'  => date( 'Y-01-01', strtotime( '-1 year' ) ),
-						'to'    => date( 'Y-12-31', strtotime( '-1 year' ) ),
-						'label' => esc_html__( 'Last Year', 'loyaltyx-points-and-rewards-for-woocommerce' ),
-					];
-				case 'all_time':
-					return [
-						'from'  => '2020-01-01', // Plugin start date
-						'to'    => current_time( 'Y-m-d' ),
-						'label' => esc_html__( 'All Time', 'loyaltyx-points-and-rewards-for-woocommerce' ),
-					];
-				case 'custom':
-					$from = ! empty( $_GET['from_date'] ) ? sanitize_text_field( wp_unslash( $_GET['from_date'] ) ) : current_time( 'Y-m-d', false, strtotime( '-30 days' ) );
-					$to   = ! empty( $_GET['to_date'] ) ? sanitize_text_field( wp_unslash( $_GET['to_date'] ) ) : current_time( 'Y-m-d' );
-					return [
-						'from'  => $from,
-						'to'    => $to,
-						'label' => sprintf( esc_html__( '%s to %s', 'loyaltyx-points-and-rewards-for-woocommerce' ), $from, $to ),
-					];
-				default:
-					return [
-						'from'  => current_time( 'Y-m-d', false, strtotime( '-30 days' ) ),
-						'to'    => current_time( 'Y-m-d' ),
-						'label' => esc_html__( 'This Month', 'loyaltyx-points-and-rewards-for-woocommerce' ),
-					];
-			}
+			return \DevDiggers\Framework\Includes\DDFW_Dashboard_Data::get_date_range();
 		}
 
 		/**
@@ -362,125 +283,38 @@ if ( ! class_exists( 'DDWCPR_Dashboard_Helper' ) ) {
 		 * @return array
 		 */
 		public function get_chart_data_with_grouping( $from_date, $to_date, $user_where_clause = '' ) {
-			// Determine appropriate grouping and date format based on range
-			$days_diff = ( strtotime( $to_date ) - strtotime( $from_date ) ) / ( 60 * 60 * 24 );
-
-			if ( $days_diff <= 7 ) {
-				// 1 week or less: group by day
-				$date_format         = 'Y-m-d';
-				$group_by            = 'DATE(date)';
-				$date_display_format = 'M j';
-			} elseif ( $days_diff <= 90 ) {
-				// 3 months or less: group by day for better granularity
-				$date_format         = 'Y-m-d';
-				$group_by            = 'DATE(date)';
-				$date_display_format = 'M j';
-			} elseif ( $days_diff <= 365 ) {
-				// 1 year or less: group by month
-				$date_format         = 'Y-m';
-				$group_by            = 'DATE_FORMAT(date, "%Y-%m")';
-				$date_display_format = 'M Y';
-			} else {
-				// More than 1 year: group by quarter
-				$date_format         = 'Y-m';
-				$group_by            = 'CONCAT(YEAR(date), "-Q", QUARTER(date))';
-				$date_display_format = 'Q Y';
-			}
-
 			$where_clause = "WHERE DATE(date) BETWEEN %s AND %s";
 			if ( $user_where_clause ) {
 				$where_clause .= " AND " . $user_where_clause;
 			}
 
-			$data = $this->wpdb->get_results( $this->wpdb->prepare(
-				"SELECT 
-					{$group_by} as period,
+			// Pull raw per-day totals; the framework buckets/zero-fills to the right interval.
+			$rows = $this->wpdb->get_results( $this->wpdb->prepare(
+				"SELECT
+					DATE(date) as period,
 					SUM(CASE WHEN points > 0 THEN points ELSE 0 END) as earned,
 					SUM(CASE WHEN points < 0 THEN ABS(points) ELSE 0 END) as redeemed
-				FROM {$this->wpdb->ddwcpr_points_log} 
+				FROM {$this->wpdb->ddwcpr_points_log}
 					{$where_clause}
-					GROUP BY {$group_by} 
-					ORDER BY period ASC",
+					GROUP BY DATE(date)",
 				$from_date, $to_date
 			), ARRAY_A );
 
-			// Process the data to ensure consistent date format
-			$data_by_date = [];
-
-			// First, organize data by date
-			foreach ( $data as $row ) {
-				$date_value = $row['period'];
-
-				// Convert different period formats to a consistent date for display
-				if ( $days_diff > 365 ) {
-					// For quarterly data, convert to first month of quarter
-					$year = substr( $date_value, 0, 4 );
-					$quarter = substr( $date_value, -1 );
-					$month = ( $quarter - 1 ) * 3 + 1;
-					$date = $year . '-' . str_pad( $month, 2, '0', STR_PAD_LEFT ) . '-01';
-				} else {
-					// For daily/monthly data, use as is
-					$date = $date_value;
-				}
-
-				$data_by_date[$date] = [
-					'date'     => $date,
-					'earned'   => intval( $row['earned'] ),
-					'redeemed' => intval( $row['redeemed'] )
-				];
+			$earned_map   = [];
+			$redeemed_map = [];
+			foreach ( $rows as $row ) {
+				$earned_map[ $row['period'] ]   = (int) $row['earned'];
+				$redeemed_map[ $row['period'] ] = (int) $row['redeemed'];
 			}
 
-			// Fill in missing dates with zero values for daily data
-			if ( $days_diff <= 90 ) {
-				$current_date = $from_date;
-				while ( $current_date <= $to_date ) {
-					if ( ! isset( $data_by_date[$current_date] ) ) {
-						$data_by_date[$current_date] = [
-							'date'     => $current_date,
-							'earned'   => 0,
-							'redeemed' => 0
-						];
-					}
-					$current_date = date( 'Y-m-d', strtotime( $current_date . ' +1 day' ) );
-				}
-			}
-
-			// Sort by date and return
-			ksort( $data_by_date );
-			return array_values( $data_by_date );
-		}
-
-		/**
-		 * Generate chart colors using brand color shades only
-		 *
-		 * @param int $count
-		 * @return array
-		 */
-		public function generate_chart_colors( $count ) {
-			$colors = [];
-			// Brand color shades - different shades of blue
-			$brand_shades = [
-				'#0256ff', // Primary blue
-				'#3b82f6', // Lighter blue
-				'#60a5fa', // Even lighter blue
-				'#93c5fd', // Light blue
-				'#dbeafe', // Very light blue
-				'#1e40af', // Darker blue
-				'#1d4ed8', // Dark blue
-				'#2563eb', // Medium blue
-				'#1e3a8a', // Very dark blue
-				'#312e81'  // Darkest blue
-			];
-
-			for ( $i = 0; $i < $count; $i++ ) {
-				$base_color = $brand_shades[$i % count( $brand_shades )];
-				$colors[] = [
-					'background' => $base_color,
-					'border'     => '#f2f2f2' // Consistent light border
-				];
-			}
-
-			return $colors;
+			return \DevDiggers\Framework\Includes\DDFW_Dashboard_Data::build_time_series(
+				$from_date,
+				$to_date,
+				[
+					'earned'   => $earned_map,
+					'redeemed' => $redeemed_map,
+				]
+			);
 		}
 
 		/**
@@ -586,17 +420,6 @@ if ( ! class_exists( 'DDWCPR_Dashboard_Helper' ) ) {
 		 * @return array
 		 */
 		public function get_revenue_impact_chart_data( $from_date, $to_date ) {
-			$days_diff = ( strtotime( $to_date ) - strtotime( $from_date ) ) / ( 60 * 60 * 24 );
-
-			// Determine grouping based on date range (match points chart logic)
-			if ( $days_diff <= 90 ) {
-				$interval_str = 'day';
-			} elseif ( $days_diff <= 365 ) {
-				$interval_str = 'month';
-			} else {
-				$interval_str = 'quarter';
-			}
-
 			// Get all orders in the period (HPOS-safe)
 			$order_ids = wc_get_orders( [
 				'limit'       => -1,
@@ -606,102 +429,34 @@ if ( ! class_exists( 'DDWCPR_Dashboard_Helper' ) ) {
 				'date_before' => new \WC_DateTime( $to_date . ' 23:59:59', new \DateTimeZone( wc_timezone_string() ) ),
 			] );
 
-			// Identify orders with rewards by order meta flag set at checkout
-			$reward_order_ids = [];
-			foreach ( (array) $order_ids as $oid ) {
-				$order = wc_get_order( $oid );
-				if ( ! $order ) { continue; }
-				if ( $order->get_meta( '_ddwcpr_coupon_applied' ) ) {
-					$reward_order_ids[] = (int) $oid;
-				}
-			}
-
-			// Build labels + index map once
-			$labels               = [];
-			$with_rewards_data    = [];
-			$without_rewards_data = [];
-			$label_index          = [];
-
-			if ( 'day' === $interval_str ) {
-				$current = $from_date; $idx = 0;
-				while ( $current <= $to_date ) {
-					$labels[] = $current;
-					$with_rewards_data[] = 0;
-					$without_rewards_data[] = 0;
-					$label_index[ $current ] = $idx++;
-					$current = date( 'Y-m-d', strtotime( $current . ' +1 day' ) );
-				}
-			} elseif ( 'month' === $interval_str ) {
-				$start = new \DateTime( date( 'Y-m-01', strtotime( $from_date ) ) );
-				$end   = new \DateTime( date( 'Y-m-01', strtotime( $to_date ) ) );
-				$idx = 0;
-				while ( $start <= $end ) {
-					$key = $start->format( 'Y-m-01' );
-					$labels[] = $key;
-					$with_rewards_data[] = 0;
-					$without_rewards_data[] = 0;
-					$label_index[ $key ] = $idx++;
-					$start->modify( '+1 month' );
-				}
-			} else { // quarter
-				$sy = intval( date( 'Y', strtotime( $from_date ) ) );
-				$sm = intval( date( 'n', strtotime( $from_date ) ) );
-				$sq = intval( ceil( $sm / 3 ) );
-				$ey = intval( date( 'Y', strtotime( $to_date ) ) );
-				$em = intval( date( 'n', strtotime( $to_date ) ) );
-				$eq = intval( ceil( $em / 3 ) );
-
-				$y = $sy; $q = $sq; $idx = 0;
-				while ( $y < $ey || ( $y === $ey && $q <= $eq ) ) {
-					$month = ( $q - 1 ) * 3 + 1;
-					$key = sprintf( '%04d-%02d-01', $y, $month );
-					$labels[] = $key;
-					$with_rewards_data[] = 0;
-					$without_rewards_data[] = 0;
-					$label_index[ $key ] = $idx++;
-					$q++;
-					if ( $q > 4 ) { $q = 1; $y++; }
-				}
-			}
-
-			// Single pass accumulation
+			// Split each order's total into a with-/without-rewards map keyed by its site-tz day.
+			$with_rewards_map    = [];
+			$without_rewards_map = [];
 			foreach ( (array) $order_ids as $oid ) {
 				$order = wc_get_order( $oid );
 				if ( ! $order ) { continue; }
 				$created = $order->get_date_created();
 				if ( ! $created ) { continue; }
-				$y = (int) $created->date_i18n( 'Y' );
-				$m = (int) $created->date_i18n( 'n' );
-				$label = '';
-				if ( 'day' === $interval_str ) {
-					$label = $created->date_i18n( 'Y-m-d' );
-				} elseif ( 'month' === $interval_str ) {
-					$label = sprintf( '%04d-%02d-01', $y, $m );
-				} else {
-					$q = (int) ceil( $m / 3 );
-					$label = sprintf( '%04d-%02d-01', $y, ( ( $q - 1 ) * 3 + 1 ) );
-				}
-				if ( ! isset( $label_index[ $label ] ) ) { continue; }
-				$i = $label_index[ $label ];
+
+				$day   = $created->date_i18n( 'Y-m-d' );
 				$total = (float) $order->get_total();
-				if ( in_array( $oid, $reward_order_ids, true ) ) {
-					$with_rewards_data[ $i ] += $total;
+
+				if ( $order->get_meta( '_ddwcpr_coupon_applied' ) ) {
+					$with_rewards_map[ $day ] = ( $with_rewards_map[ $day ] ?? 0 ) + $total;
 				} else {
-					$without_rewards_data[ $i ] += $total;
+					$without_rewards_map[ $day ] = ( $without_rewards_map[ $day ] ?? 0 ) + $total;
 				}
 			}
 
 			// Return raw data - datasets will be configured in JavaScript
-			$data = [];
-			foreach ( $labels as $index => $date ) {
-				$data[] = [
-					'date'            => $date,
-					'with_rewards'    => $with_rewards_data[ $index ],
-					'without_rewards' => $without_rewards_data[ $index ],
-				];
-			}
-
-			return $data;
+			return \DevDiggers\Framework\Includes\DDFW_Dashboard_Data::build_time_series(
+				$from_date,
+				$to_date,
+				[
+					'with_rewards'    => $with_rewards_map,
+					'without_rewards' => $without_rewards_map,
+				]
+			);
 		}
 
 		/**

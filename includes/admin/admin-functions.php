@@ -318,9 +318,7 @@ if ( ! class_exists( 'DDWCPR_Admin_Functions' ) ) {
 				'</a>'
 			);
 
-			if ( function_exists( 'ddfw_print_notification' ) ) {
-				ddfw_print_notification( $message, 'info', true );
-			}
+			ddfw_print_notification( $message, 'info', true );
 		}
 	}
 }

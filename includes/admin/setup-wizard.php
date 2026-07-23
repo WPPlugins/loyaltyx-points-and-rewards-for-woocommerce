@@ -44,12 +44,12 @@ class DDWCPR_Setup_Wizard {
                 'name' => esc_html__( 'LoyaltyX', 'loyaltyx-points-and-rewards-for-woocommerce' ),
                 'description' => esc_html__( "Welcome to LoyaltyX - Points and Rewards for WooCommerce! We're excited to have you on board. Please follow the steps below to configure the plugin and start rewarding your customers.", 'loyaltyx-points-and-rewards-for-woocommerce' ),
                 'logo' => '<svg width="32" height="32" viewBox="0 0 30 30" fill="none" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg">
-                    <circle cx="15" cy="15" r="14" fill="#EEF3FF"/>
-                    <rect x="7" y="12" width="16" height="11" rx="2" fill="#EEF3FF" stroke="#0256ff" stroke-width="1.5"/>
-                    <rect x="7" y="9" width="16" height="4" rx="1" fill="#EEF3FF" stroke="#0256ff" stroke-width="1"/>
-                    <rect x="14" y="9" width="2" height="14" fill="#0256ff"/>
-                    <path d="M12 9C10 7 10 6 11 5C12 4 13.5 5 15 7C16.5 5 18 4 19 5C20 6 20 7 18 9H12Z" fill="#0256ff"/>
-                    <path d="M22 8.8L22.8 10.5L24.5 10.7L23.1 11.9L23.5 13.6L22 12.8L20.5 13.6L20.9 11.9L19.5 10.7L21.2 10.5L22 8.8Z" fill="#ffffff" stroke="#0256ff" stroke-width="2"/>
+                    <circle cx="15" cy="15" r="14" fill="var(--ddfw-tab-background-color)"/>
+                    <rect x="7" y="12" width="16" height="11" rx="2" fill="var(--ddfw-tab-background-color)" stroke="var(--ddfw-primary-color)" stroke-width="1.5"/>
+                    <rect x="7" y="9" width="16" height="4" rx="1" fill="var(--ddfw-tab-background-color)" stroke="var(--ddfw-primary-color)" stroke-width="1"/>
+                    <rect x="14" y="9" width="2" height="14" fill="var(--ddfw-primary-color)"/>
+                    <path d="M12 9C10 7 10 6 11 5C12 4 13.5 5 15 7C16.5 5 18 4 19 5C20 6 20 7 18 9H12Z" fill="var(--ddfw-primary-color)"/>
+                    <path d="M22 8.8L22.8 10.5L24.5 10.7L23.1 11.9L23.5 13.6L22 12.8L20.5 13.6L20.9 11.9L19.5 10.7L21.2 10.5L22 8.8Z" fill="#ffffff" stroke="var(--ddfw-primary-color)" stroke-width="2"/>
                 </svg>',
             ],
             'steps'        => [
@@ -85,19 +85,19 @@ class DDWCPR_Setup_Wizard {
      */
     public function welcome_view() {
         ?>
-        <div class="ddfw-setup-wizard-ready ddwcpr-onboarding-welcome">
+        <div class="ddfw-setup-wizard-ready ddfw-setup-wizard-onboarding">
             <div class="ddfw-success-icon-wrap">
-                <svg width="100" height="100" viewBox="0 0 30 30" fill="none" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg">
-                    <circle cx="15" cy="15" r="14" fill="#EEF3FF"/>
-                    <rect x="7" y="12" width="16" height="11" rx="2" fill="#EEF3FF" stroke="#0256ff" stroke-width="1.5"/>
-                    <rect x="7" y="9" width="16" height="4" rx="1" fill="#EEF3FF" stroke="#0256ff" stroke-width="1"/>
-                    <rect x="14" y="9" width="2" height="14" fill="#0256ff"/>
-                    <path d="M12 9C10 7 10 6 11 5C12 4 13.5 5 15 7C16.5 5 18 4 19 5C20 6 20 7 18 9H12Z" fill="#0256ff"/>
-                    <path d="M22 8.8L22.8 10.5L24.5 10.7L23.1 11.9L23.5 13.6L22 12.8L20.5 13.6L20.9 11.9L19.5 10.7L21.2 10.5L22 8.8Z" fill="#ffffff" stroke="#0256ff" stroke-width="2"/>
+                <svg class="ddfw-success-svg" width="100" height="100" viewBox="0 0 30 30" fill="none" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg">
+                    <circle cx="15" cy="15" r="14" fill="var(--ddfw-tab-background-color)"/>
+                    <rect x="7" y="12" width="16" height="11" rx="2" fill="var(--ddfw-tab-background-color)" stroke="var(--ddfw-primary-color)" stroke-width="1.5"/>
+                    <rect x="7" y="9" width="16" height="4" rx="1" fill="var(--ddfw-tab-background-color)" stroke="var(--ddfw-primary-color)" stroke-width="1"/>
+                    <rect x="14" y="9" width="2" height="14" fill="var(--ddfw-primary-color)"/>
+                    <path d="M12 9C10 7 10 6 11 5C12 4 13.5 5 15 7C16.5 5 18 4 19 5C20 6 20 7 18 9H12Z" fill="var(--ddfw-primary-color)"/>
+                    <path d="M22 8.8L22.8 10.5L24.5 10.7L23.1 11.9L23.5 13.6L22 12.8L20.5 13.6L20.9 11.9L19.5 10.7L21.2 10.5L22 8.8Z" fill="#ffffff" stroke="var(--ddfw-primary-color)" stroke-width="2"/>
                 </svg>
             </div>
-            <h2 class="ddwcpr-onboarding-welcome-title"><?php esc_html_e( 'Welcome to LoyaltyX!', 'loyaltyx-points-and-rewards-for-woocommerce' ); ?></h2>
-            <p class="ddwcpr-onboarding-welcome-desc">
+            <h2 class="ddfw-setup-wizard-ready-title"><?php esc_html_e( 'Welcome to LoyaltyX!', 'loyaltyx-points-and-rewards-for-woocommerce' ); ?></h2>
+            <p class="ddfw-setup-wizard-ready-desc">
                 <?php esc_html_e( 'We\'re excited to have you on board. Let\'s quickly set up your loyalty program so you can start rewarding your customers and growing your sales.', 'loyaltyx-points-and-rewards-for-woocommerce' ); ?>
             </p>
         </div>
@@ -277,37 +277,11 @@ class DDWCPR_Setup_Wizard {
      * @return bool True if save successful, false otherwise.
      */
     private function save_fields( $form_data ) {
-        // Define which checkboxes belong to which fields for more precise clearing
-        $checkbox_map = [
-            '_ddwcpr_enabled'                                 => 'general',
-        ];
-
-        $submitted_names = array_column( $form_data, 'name' );
-        
-        // Identify which step we are likely in based on submitted fields
-        $current_step = '';
-        foreach ( $submitted_names as $name ) {
-            if ( isset( $checkbox_map[ $name ] ) ) {
-                $current_step = $checkbox_map[ $name ];
-                break;
-            }
-            // Fallback for non-checkbox steps
-            if ( strpos( $name, '_ddwcpr_points_earning' ) !== false ) $current_step = 'rules';
-            if ( strpos( $name, '_ddwcpr_points_redeeming' ) !== false ) $current_step = 'rules';
-            if ( strpos( $name, '_ddwcpr_points_singlular' ) !== false ) $current_step = 'general';
-        }
-
-        // Handle submitted fields
+        // The JS now explicitly sends unchecked checkboxes with empty values,
+        // so we can simply save all submitted fields directly.
         foreach ( $form_data as $field ) {
             if ( strpos( $field['name'], '_ddwcpr_' ) === 0 ) {
                 update_option( $field['name'], sanitize_text_field( $field['value'] ) );
-            }
-        }
-
-        // Handle unchecked checkboxes ONLY for the current step
-        foreach ( $checkbox_map as $cb => $step ) {
-            if ( $step === $current_step && ! in_array( $cb, $submitted_names ) ) {
-                update_option( $cb, '' );
             }
         }
 

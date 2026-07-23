@@ -2,7 +2,7 @@
 /**
  * Framework Name - DevDiggers Framework
  * Framework Description - <code><strong>DevDiggers Framework Plugin</strong></code> is a powerful and flexible framework designed to help developers create WordPress plugins for DevDiggers with ease. It provides a set of tools and features that streamline the development process, allowing for rapid plugin creation and customization.
- * Framework URI - https://devdiggers.com/woocommerce-extensions/?utm_source=DevDiggers Plugin Framework&utm_medium=Plugins List&utm_campaign=WooCommerce Extensions
+ * Framework URI - https://devdiggers.com/woocommerce-extensions/
  * Author: DevDiggers
  * Author URI: https://devdiggers.com/
  * Version: 1.0.0
@@ -37,15 +37,12 @@ require_once DDFW_FILE . 'autoload/autoload.php';
 // Load the framework files.
 require_once DDFW_FILE . 'global-functions.php';
 require_once DDFW_FILE . 'includes/class-ddfw-plugins-api.php';
-require_once DDFW_FILE . 'includes/class-ddfw-plugin-updater.php';
 
 if ( is_admin() ) {
 	require_once DDFW_FILE . 'includes/class-ddfw-assets.php';
 	require_once DDFW_FILE . 'includes/class-ddfw-admin.php';
 	require_once DDFW_FILE . 'includes/class-ddfw-ajax.php';
 	require_once DDFW_FILE . 'includes/class-ddfw-review-notice.php';
-	require_once DDFW_FILE . 'includes/class-devdiggers-notifications.php';
-	require_once DDFW_FILE . 'includes/class-ddfw-setup-wizard.php';
 }
 
-load_textdomain( 'loyaltyx-points-and-rewards-for-woocommerce', dirname( __FILE__ ) . '/i18n/loyaltyx-points-and-rewards-for-woocommerce-' . apply_filters( 'plugin_locale', determine_locale(), 'loyaltyx-points-and-rewards-for-woocommerce' ) . '.mo' );
+load_textdomain( 'loyaltyx-points-and-rewards-for-woocommerce', dirname( __FILE__ ) . '/i18n/loyaltyx-points-and-rewards-for-woocommerce-' . apply_filters( 'plugin_locale', determine_locale(), 'loyaltyx-points-and-rewards-for-woocommerce' ) . '.mo' ); // phpcs:ignore WordPress.NamingConventions.PrefixAllGlobals.NonPrefixedHooknameFound -- Core WordPress hook.

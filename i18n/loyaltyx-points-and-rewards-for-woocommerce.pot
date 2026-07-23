@@ -2,11 +2,11 @@
 # This file is distributed under the GNU General Public License v3.0.
 msgid ""
 msgstr ""
-"Project-Id-Version: LoyaltyX - Points and Rewards for WooCommerce 1.1.0\n"
+"Project-Id-Version: LoyaltyX - Points and Rewards for WooCommerce 1.1.1\n"
 "Report-Msgid-Bugs-To: "
 "https://wordpress.org/support/plugin/loyaltyx-points-and-rewards-for-"
 "woocommerce\n"
-"POT-Creation-Date: 2026-05-14 10:46:10+00:00\n"
+"POT-Creation-Date: 2026-07-22 18:50:14+00:00\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=utf-8\n"
 "Content-Transfer-Encoding: 8bit\n"
@@ -32,38 +32,25 @@ msgid "The file attempting to be loaded at %s does not exist."
 msgstr ""
 
 #: devdiggers-framework/autoload/autoload.php:57
-#. translators: %1$s: class name, %2$s: file path
+#. translators: %1$s: class name, %2$s: file path.
 msgid ""
 "Autoloader error: The file for class %1$s was expected at path %2$s but was "
 "not found."
 msgstr ""
 
-#: devdiggers-framework/autoload/autoload.php:58
+#: devdiggers-framework/autoload/autoload.php:64
 msgid "Autoloader Error"
 msgstr ""
 
-#: devdiggers-framework/global-functions.php:181
+#: devdiggers-framework/global-functions.php:258
 msgid "PRO"
-msgstr ""
-
-#: devdiggers-framework/global-functions.php:285
-#. translators: %s: Plugin Prefix
-msgid "License Deactivated for %s"
-msgstr ""
-
-#: devdiggers-framework/global-functions.php:291
-msgid "License not found or deactivation failed"
-msgstr ""
-
-#: devdiggers-framework/global-functions.php:291
-msgid "Deactivation Failed"
 msgstr ""
 
 #: devdiggers-framework/includes/class-ddfw-admin.php:57
 msgid "DevDiggers Plugins"
 msgstr ""
 
-#: devdiggers-framework/includes/class-ddfw-admin.php:59 functions.php:114
+#: devdiggers-framework/includes/class-ddfw-admin.php:59 functions.php:111
 #: includes/admin-dashboard.php:81
 msgid "Dashboard"
 msgstr ""
@@ -72,80 +59,178 @@ msgstr ""
 msgid "Extensions"
 msgstr ""
 
-#: devdiggers-framework/includes/class-ddfw-ajax.php:94
-#: devdiggers-framework/includes/class-ddfw-ajax.php:108
-#: devdiggers-framework/includes/class-ddfw-ajax.php:189
-#: devdiggers-framework/includes/class-ddfw-ajax.php:219
-#: devdiggers-framework/includes/class-ddfw-ajax.php:251
+#: devdiggers-framework/includes/class-ddfw-ajax.php:83
+#: devdiggers-framework/includes/class-ddfw-ajax.php:113
+#: devdiggers-framework/includes/class-ddfw-ajax.php:145
 #: includes/front/front-ajax-functions.php:86
 #: includes/front/front-ajax-functions.php:128
 msgid "Security check failed!"
 msgstr ""
 
-#: devdiggers-framework/includes/class-ddfw-ajax.php:264
+#: devdiggers-framework/includes/class-ddfw-ajax.php:158
+#: devdiggers-framework/includes/class-ddfw-setup-wizard.php:62
+#: devdiggers-framework/includes/class-ddfw-setup-wizard.php:67
 msgid "Security check failed."
 msgstr ""
 
-#: devdiggers-framework/includes/class-ddfw-ajax.php:270
+#: devdiggers-framework/includes/class-ddfw-ajax.php:162
+#: devdiggers-framework/includes/class-ddfw-setup-wizard.php:131
+msgid "Insufficient permissions."
+msgstr ""
+
+#: devdiggers-framework/includes/class-ddfw-ajax.php:168
 msgid "Please enter a valid email address."
 msgstr ""
 
-#: devdiggers-framework/includes/class-ddfw-ajax.php:275
+#: devdiggers-framework/includes/class-ddfw-ajax.php:173
 msgid "You must be logged in to subscribe."
 msgstr ""
 
-#: devdiggers-framework/includes/class-ddfw-ajax.php:281
+#: devdiggers-framework/includes/class-ddfw-ajax.php:179
 msgid "You are already subscribed to our newsletter."
 msgstr ""
 
-#: devdiggers-framework/includes/class-ddfw-ajax.php:302
+#: devdiggers-framework/includes/class-ddfw-ajax.php:200
 msgid "Failed to connect to newsletter service. Please try again."
 msgstr ""
 
-#: devdiggers-framework/includes/class-ddfw-ajax.php:313
-#: devdiggers-framework/includes/class-ddfw-assets.php:83
+#: devdiggers-framework/includes/class-ddfw-ajax.php:211
+#: devdiggers-framework/includes/class-ddfw-assets.php:89
 msgid "Thank you for subscribing!"
 msgstr ""
 
-#: devdiggers-framework/includes/class-ddfw-ajax.php:315
+#: devdiggers-framework/includes/class-ddfw-ajax.php:213
 msgid "Subscription failed. Please try again."
 msgstr ""
 
-#: devdiggers-framework/includes/class-ddfw-assets.php:81
+#: devdiggers-framework/includes/class-ddfw-assets.php:87
 msgid "Subscribing..."
 msgstr ""
 
-#: devdiggers-framework/includes/class-ddfw-assets.php:82
-#: devdiggers-framework/templates/layout/dashboard.php:90
+#: devdiggers-framework/includes/class-ddfw-assets.php:88
+#: devdiggers-framework/templates/layout/dashboard.php:91
 msgid "Subscribe"
 msgstr ""
 
-#: devdiggers-framework/includes/class-ddfw-assets.php:84
+#: devdiggers-framework/includes/class-ddfw-assets.php:90
 msgid "An error occurred. Please try again."
 msgstr ""
 
-#: devdiggers-framework/includes/class-ddfw-assets.php:102
+#: devdiggers-framework/includes/class-ddfw-assets.php:108
 msgid "Select Image"
 msgstr ""
 
-#: devdiggers-framework/includes/class-ddfw-assets.php:103
+#: devdiggers-framework/includes/class-ddfw-assets.php:109
 msgid "Use Image"
 msgstr ""
 
-#: devdiggers-framework/includes/class-ddfw-assets.php:104
+#: devdiggers-framework/includes/class-ddfw-assets.php:110
 msgid "Please enter"
 msgstr ""
 
-#: devdiggers-framework/includes/class-ddfw-assets.php:105
+#: devdiggers-framework/includes/class-ddfw-assets.php:111
 msgid "or more character"
 msgstr ""
 
-#: devdiggers-framework/includes/class-ddfw-assets.php:106
+#: devdiggers-framework/includes/class-ddfw-assets.php:112
 msgid "No result Found"
 msgstr ""
 
-#: devdiggers-framework/includes/class-ddfw-assets.php:107
+#: devdiggers-framework/includes/class-ddfw-assets.php:113
 msgid "Are you sure you want to delete?"
+msgstr ""
+
+#: devdiggers-framework/includes/class-ddfw-dashboard-data.php:46
+#: devdiggers-framework/includes/class-ddfw-dashboard-data.php:275
+msgid "Today"
+msgstr ""
+
+#: devdiggers-framework/includes/class-ddfw-dashboard-data.php:53
+#: devdiggers-framework/includes/class-ddfw-dashboard-data.php:276
+msgid "This Week"
+msgstr ""
+
+#: devdiggers-framework/includes/class-ddfw-dashboard-data.php:60
+#: devdiggers-framework/includes/class-ddfw-dashboard-data.php:277
+msgid "Last Week"
+msgstr ""
+
+#: devdiggers-framework/includes/class-ddfw-dashboard-data.php:67
+#: devdiggers-framework/includes/class-ddfw-dashboard-data.php:129
+#: devdiggers-framework/includes/class-ddfw-dashboard-data.php:278
+msgid "This Month"
+msgstr ""
+
+#: devdiggers-framework/includes/class-ddfw-dashboard-data.php:74
+#: devdiggers-framework/includes/class-ddfw-dashboard-data.php:279
+msgid "Last Month"
+msgstr ""
+
+#: devdiggers-framework/includes/class-ddfw-dashboard-data.php:81
+#: devdiggers-framework/includes/class-ddfw-dashboard-data.php:280
+msgid "Last 3 Months"
+msgstr ""
+
+#: devdiggers-framework/includes/class-ddfw-dashboard-data.php:88
+#: devdiggers-framework/includes/class-ddfw-dashboard-data.php:281
+msgid "Last 6 Months"
+msgstr ""
+
+#: devdiggers-framework/includes/class-ddfw-dashboard-data.php:95
+#: devdiggers-framework/includes/class-ddfw-dashboard-data.php:282
+msgid "Year to Date"
+msgstr ""
+
+#: devdiggers-framework/includes/class-ddfw-dashboard-data.php:102
+#: devdiggers-framework/includes/class-ddfw-dashboard-data.php:283
+msgid "Last Year"
+msgstr ""
+
+#: devdiggers-framework/includes/class-ddfw-dashboard-data.php:109
+#: devdiggers-framework/includes/class-ddfw-dashboard-data.php:284
+msgid "All Time"
+msgstr ""
+
+#: devdiggers-framework/includes/class-ddfw-dashboard-data.php:121
+#. translators: 1: from date, 2: to date.
+msgid "%1$s to %2$s"
+msgstr ""
+
+#: devdiggers-framework/includes/class-ddfw-dashboard.php:121
+msgid "Welcome back!"
+msgstr ""
+
+#: devdiggers-framework/includes/class-ddfw-dashboard.php:186
+msgid "Quick Select"
+msgstr ""
+
+#: devdiggers-framework/includes/class-ddfw-dashboard.php:195
+msgid "Custom Range"
+msgstr ""
+
+#: devdiggers-framework/includes/class-ddfw-dashboard.php:196
+msgid "Select specific start and end dates for your analysis"
+msgstr ""
+
+#: devdiggers-framework/includes/class-ddfw-dashboard.php:200
+msgid "From Date"
+msgstr ""
+
+#: devdiggers-framework/includes/class-ddfw-dashboard.php:204
+msgid "To Date"
+msgstr ""
+
+#: devdiggers-framework/includes/class-ddfw-dashboard.php:208
+msgid "Apply Custom Range"
+msgstr ""
+
+#: devdiggers-framework/includes/class-ddfw-dashboard.php:375
+#: devdiggers-framework/includes/class-ddfw-dashboard.php:448
+msgid "No data available"
+msgstr ""
+
+#: devdiggers-framework/includes/class-ddfw-dashboard.php:376
+msgid "Data will appear here once activity is recorded."
 msgstr ""
 
 #: devdiggers-framework/includes/class-ddfw-form-field.php:101
@@ -169,42 +254,42 @@ msgstr ""
 msgid "Choose an option"
 msgstr ""
 
-#: devdiggers-framework/includes/class-ddfw-form-field.php:330
+#: devdiggers-framework/includes/class-ddfw-form-field.php:332
 msgid "Replace Image"
 msgstr ""
 
-#: devdiggers-framework/includes/class-ddfw-form-field.php:333
+#: devdiggers-framework/includes/class-ddfw-form-field.php:335
 msgid "Remove Image"
 msgstr ""
 
-#: devdiggers-framework/includes/class-ddfw-form-field.php:338
+#: devdiggers-framework/includes/class-ddfw-form-field.php:340
 msgid "Hover on the image to replace or remove"
 msgstr ""
 
-#: devdiggers-framework/includes/class-ddfw-form-field.php:344
+#: devdiggers-framework/includes/class-ddfw-form-field.php:346
 msgid "Upload Image"
 msgstr ""
 
-#: devdiggers-framework/includes/class-ddfw-form-field.php:345
+#: devdiggers-framework/includes/class-ddfw-form-field.php:347
 msgid ""
 "Click the upload button to select an image from your media library or "
 "upload a new one."
 msgstr ""
 
-#: devdiggers-framework/includes/class-ddfw-form-field.php:355
+#: devdiggers-framework/includes/class-ddfw-form-field.php:357
 msgid "Choose Image"
 msgstr ""
 
-#: devdiggers-framework/includes/class-ddfw-form-field.php:376
-#: devdiggers-framework/includes/class-ddfw-form-field.php:406
+#: devdiggers-framework/includes/class-ddfw-form-field.php:378
+#: devdiggers-framework/includes/class-ddfw-form-field.php:408
 msgid "Search by name"
 msgstr ""
 
-#: devdiggers-framework/includes/class-ddfw-form-field.php:435
+#: devdiggers-framework/includes/class-ddfw-form-field.php:437
 msgid "Search Users"
 msgstr ""
 
-#: devdiggers-framework/includes/class-ddfw-form-field.php:505
+#: devdiggers-framework/includes/class-ddfw-form-field.php:507
 msgid "Search by role"
 msgstr ""
 
@@ -216,251 +301,233 @@ msgstr ""
 msgid "Plugin"
 msgstr ""
 
-#: devdiggers-framework/includes/class-ddfw-plugin-dashboard.php:223
+#: devdiggers-framework/includes/class-ddfw-plugin-dashboard.php:227
 msgid "Setup wizard not found for this plugin."
 msgstr ""
 
-#: devdiggers-framework/includes/class-ddfw-plugin-updater.php:246
-msgid "License Required"
-msgstr ""
-
-#: devdiggers-framework/includes/class-ddfw-plugin-updater.php:247
-msgid ""
-"A valid license key is required to install this update. Please activate or "
-"renew your license at "
-msgstr ""
-
-#: devdiggers-framework/includes/class-ddfw-plugin-updater.php:295
-msgid "A valid license is required to install this update."
-msgstr ""
-
-#: devdiggers-framework/includes/class-ddfw-plugin-updater.php:297
-msgid "Renew your license"
-msgstr ""
-
-#: devdiggers-framework/includes/class-ddfw-review-notice.php:102
+#: devdiggers-framework/includes/class-ddfw-review-notice.php:118
 #. translators: %s: Plugin Name
 msgid ""
 "Enjoying %s? We would love to hear your feedback! Could you take a moment "
 "to leave a review?"
 msgstr ""
 
-#: devdiggers-framework/includes/class-ddfw-review-notice.php:106
+#: devdiggers-framework/includes/class-ddfw-review-notice.php:122
 msgid "Leave a Review"
 msgstr ""
 
-#: devdiggers-framework/includes/class-ddfw-review-notice.php:107
+#: devdiggers-framework/includes/class-ddfw-review-notice.php:124
 msgid "Maybe Later"
 msgstr ""
 
-#: devdiggers-framework/includes/class-ddfw-review-notice.php:108
-msgid "Already Did"
+#: devdiggers-framework/includes/class-ddfw-review-notice.php:126
+msgid "I Already Did"
 msgstr ""
 
-#: devdiggers-framework/includes/class-ddfw-setup-wizard.php:124
+#: devdiggers-framework/includes/class-ddfw-setup-wizard.php:145
 msgid "Invalid request."
 msgstr ""
 
-#: devdiggers-framework/includes/class-ddfw-setup-wizard.php:128
+#: devdiggers-framework/includes/class-ddfw-setup-wizard.php:149
 msgid "Step not found."
 msgstr ""
 
-#: devdiggers-framework/includes/class-ddfw-setup-wizard.php:175
+#: devdiggers-framework/includes/class-ddfw-setup-wizard.php:196
 msgid "Congratulations! You are all set."
 msgstr ""
 
-#: devdiggers-framework/includes/class-ddfw-setup-wizard.php:176
+#: devdiggers-framework/includes/class-ddfw-setup-wizard.php:197
 msgid ""
 "You can now start using the plugin and configure more advanced settings "
 "from the dashboard."
 msgstr ""
 
-#: devdiggers-framework/templates/header/header.php:29
+#: devdiggers-framework/templates/header/header.php:31
 msgid "Open navigation menu"
 msgstr ""
 
-#: devdiggers-framework/templates/header/header.php:45
+#: devdiggers-framework/templates/header/header.php:47
 msgid "More"
 msgstr ""
 
-#: devdiggers-framework/templates/header/header.php:77
-#: devdiggers-framework/templates/layout/upgrade-to-pro.php:18
-#: functions.php:120
+#: devdiggers-framework/templates/header/header.php:79
+#: devdiggers-framework/templates/layout/upgrade-to-pro.php:19
+#: functions.php:117
 msgid "Upgrade to Pro"
 msgstr ""
 
-#: devdiggers-framework/templates/header/header.php:95
+#: devdiggers-framework/templates/header/header.php:97
 msgid "Close navigation menu"
 msgstr ""
 
-#: devdiggers-framework/templates/layout/dashboard.php:68
+#: devdiggers-framework/templates/layout/dashboard.php:69
 #. translators: %s: current user display name
 msgid "Welcome to DevDiggers, %s! 👋🏻"
 msgstr ""
 
-#: devdiggers-framework/templates/layout/dashboard.php:71
+#: devdiggers-framework/templates/layout/dashboard.php:72
 msgid "Manage all your DevDiggers plugins from one central dashboard"
 msgstr ""
 
-#: devdiggers-framework/templates/layout/dashboard.php:83
+#: devdiggers-framework/templates/layout/dashboard.php:84
 msgid "Stay Updated with DevDiggers"
 msgstr ""
 
-#: devdiggers-framework/templates/layout/dashboard.php:84
+#: devdiggers-framework/templates/layout/dashboard.php:85
 msgid ""
 "Subscribe to our newsletter for the latest updates, tips and exclusive "
 "offers on WooCommerce plugins."
 msgstr ""
 
-#: devdiggers-framework/templates/layout/dashboard.php:88
+#: devdiggers-framework/templates/layout/dashboard.php:89
 msgid "Enter your email address"
 msgstr ""
 
-#: devdiggers-framework/templates/layout/dashboard.php:104
+#: devdiggers-framework/templates/layout/dashboard.php:105
 msgid "Latest Updates"
 msgstr ""
 
-#: devdiggers-framework/templates/layout/dashboard.php:105
+#: devdiggers-framework/templates/layout/dashboard.php:106
 msgid "Get notified about new features and improvements"
 msgstr ""
 
-#: devdiggers-framework/templates/layout/dashboard.php:115
+#: devdiggers-framework/templates/layout/dashboard.php:116
 msgid "Expert Tips"
 msgstr ""
 
-#: devdiggers-framework/templates/layout/dashboard.php:116
+#: devdiggers-framework/templates/layout/dashboard.php:117
 msgid "Learn best practices and optimization techniques"
 msgstr ""
 
-#: devdiggers-framework/templates/layout/dashboard.php:126
+#: devdiggers-framework/templates/layout/dashboard.php:127
 msgid "Special Offers"
 msgstr ""
 
-#: devdiggers-framework/templates/layout/dashboard.php:127
+#: devdiggers-framework/templates/layout/dashboard.php:128
 msgid "Exclusive discounts and promotional deals"
 msgstr ""
 
-#: devdiggers-framework/templates/layout/dashboard.php:137
+#: devdiggers-framework/templates/layout/dashboard.php:138
 msgid "Community"
 msgstr ""
 
-#: devdiggers-framework/templates/layout/dashboard.php:138
+#: devdiggers-framework/templates/layout/dashboard.php:139
 msgid "Connect with other WooCommerce developers"
 msgstr ""
 
-#: devdiggers-framework/templates/layout/dashboard.php:159
+#: devdiggers-framework/templates/layout/dashboard.php:160
 msgid "Installed Plugins"
 msgstr ""
 
-#: devdiggers-framework/templates/layout/dashboard.php:171
+#: devdiggers-framework/templates/layout/dashboard.php:172
 msgid "Active Plugins"
 msgstr ""
 
-#: devdiggers-framework/templates/layout/dashboard.php:183
+#: devdiggers-framework/templates/layout/dashboard.php:184
 msgid "Inactive Plugins"
 msgstr ""
 
-#: devdiggers-framework/templates/layout/dashboard.php:194
+#: devdiggers-framework/templates/layout/dashboard.php:195
 msgid "Activation Rate"
 msgstr ""
 
-#: devdiggers-framework/templates/layout/dashboard.php:202
+#: devdiggers-framework/templates/layout/dashboard.php:203
 msgid "Installed DevDiggers Plugins"
 msgstr ""
 
-#: devdiggers-framework/templates/layout/dashboard.php:203
+#: devdiggers-framework/templates/layout/dashboard.php:204
 msgid "Manage your installed DevDiggers WooCommerce extensions"
 msgstr ""
 
-#: devdiggers-framework/templates/layout/dashboard.php:224
+#: devdiggers-framework/templates/layout/dashboard.php:225
 #: includes/global-functions.php:28
 #: templates/admin/points-rules/points-earning/manage-points-earning-rule-template.php:292
 #: templates/admin/points-rules/points-redeeming/manage-points-redeeming-rule-template.php:282
 msgid "Active"
 msgstr ""
 
-#: devdiggers-framework/templates/layout/dashboard.php:228
+#: devdiggers-framework/templates/layout/dashboard.php:229
 #: includes/global-functions.php:29
 #: templates/admin/points-rules/points-earning/manage-points-earning-rule-template.php:293
 #: templates/admin/points-rules/points-redeeming/manage-points-redeeming-rule-template.php:283
 msgid "Inactive"
 msgstr ""
 
-#: devdiggers-framework/templates/layout/dashboard.php:252
+#: devdiggers-framework/templates/layout/dashboard.php:253
 msgid "Visit"
 msgstr ""
 
-#: devdiggers-framework/templates/layout/dashboard.php:256
+#: devdiggers-framework/templates/layout/dashboard.php:257
 msgid "Activate"
 msgstr ""
 
-#: devdiggers-framework/templates/layout/dashboard.php:269
+#: devdiggers-framework/templates/layout/dashboard.php:270
 msgid "System Information"
 msgstr ""
 
-#: devdiggers-framework/templates/layout/dashboard.php:270
+#: devdiggers-framework/templates/layout/dashboard.php:271
 msgid "Your WordPress environment details"
 msgstr ""
 
-#: devdiggers-framework/templates/layout/dashboard.php:275
+#: devdiggers-framework/templates/layout/dashboard.php:276
 msgid "WordPress Version"
 msgstr ""
 
-#: devdiggers-framework/templates/layout/dashboard.php:279
+#: devdiggers-framework/templates/layout/dashboard.php:280
 msgid "PHP Version"
 msgstr ""
 
-#: devdiggers-framework/templates/layout/dashboard.php:283
+#: devdiggers-framework/templates/layout/dashboard.php:284
 msgid "Memory Limit"
 msgstr ""
 
-#: devdiggers-framework/templates/layout/dashboard.php:287
+#: devdiggers-framework/templates/layout/dashboard.php:288
 msgid "Max Execution Time"
 msgstr ""
 
-#: devdiggers-framework/templates/layout/dashboard.php:297
+#: devdiggers-framework/templates/layout/dashboard.php:298
 msgid "Need Help?"
 msgstr ""
 
-#: devdiggers-framework/templates/layout/dashboard.php:298
+#: devdiggers-framework/templates/layout/dashboard.php:299
 msgid "Get support and resources for your DevDiggers plugins"
 msgstr ""
 
-#: devdiggers-framework/templates/layout/dashboard.php:310
-#: devdiggers-framework/templates/layout/extensions.php:126
-#: devdiggers-framework/templates/layout/extensions.php:168 functions.php:138
+#: devdiggers-framework/templates/layout/dashboard.php:311
+#: devdiggers-framework/templates/layout/extensions.php:130
+#: devdiggers-framework/templates/layout/extensions.php:172 functions.php:135
 msgid "Documentation"
 msgstr ""
 
-#: devdiggers-framework/templates/layout/dashboard.php:311
+#: devdiggers-framework/templates/layout/dashboard.php:312
 msgid "Comprehensive guides and tutorials"
 msgstr ""
 
-#: devdiggers-framework/templates/layout/dashboard.php:313
+#: devdiggers-framework/templates/layout/dashboard.php:314
 msgid "View Docs"
 msgstr ""
 
-#: devdiggers-framework/templates/layout/dashboard.php:324 functions.php:137
+#: devdiggers-framework/templates/layout/dashboard.php:325 functions.php:134
 msgid "Support"
 msgstr ""
 
-#: devdiggers-framework/templates/layout/dashboard.php:325
+#: devdiggers-framework/templates/layout/dashboard.php:326
 msgid "Get help from our support team"
 msgstr ""
 
-#: devdiggers-framework/templates/layout/dashboard.php:327
+#: devdiggers-framework/templates/layout/dashboard.php:328
 msgid "Contact Us"
 msgstr ""
 
-#: devdiggers-framework/templates/layout/dashboard.php:336
+#: devdiggers-framework/templates/layout/dashboard.php:337
 msgid "Want Extra Features?"
 msgstr ""
 
-#: devdiggers-framework/templates/layout/dashboard.php:337
+#: devdiggers-framework/templates/layout/dashboard.php:338
 msgid "Contact us for custom development"
 msgstr ""
 
-#: devdiggers-framework/templates/layout/dashboard.php:339
+#: devdiggers-framework/templates/layout/dashboard.php:340
 msgid "Hire Us"
 msgstr ""
 
@@ -470,59 +537,64 @@ msgid ""
 "item."
 msgstr ""
 
-#: devdiggers-framework/templates/layout/extensions.php:32
+#: devdiggers-framework/templates/layout/extensions.php:36
+#. translators: %s: Current user's display name.
 msgid "Hello, %s!"
 msgstr ""
 
-#: devdiggers-framework/templates/layout/extensions.php:33
+#: devdiggers-framework/templates/layout/extensions.php:39
 msgid "Browse and explore our premium extensions for your WooCommerce store."
 msgstr ""
 
-#: devdiggers-framework/templates/layout/extensions.php:51
+#: devdiggers-framework/templates/layout/extensions.php:57
 msgid "Total Extensions"
 msgstr ""
 
-#: devdiggers-framework/templates/layout/extensions.php:64
+#: devdiggers-framework/templates/layout/extensions.php:70
 msgid "Years Experience"
 msgstr ""
 
-#: devdiggers-framework/templates/layout/extensions.php:75
-msgid "Excellent"
+#: devdiggers-framework/templates/layout/extensions.php:81
+msgid "500+"
 msgstr ""
 
-#: devdiggers-framework/templates/layout/extensions.php:89
+#: devdiggers-framework/templates/layout/extensions.php:82
+msgid "5 Star Reviews"
+msgstr ""
+
+#: devdiggers-framework/templates/layout/extensions.php:93
 msgid "Online"
 msgstr ""
 
-#: devdiggers-framework/templates/layout/extensions.php:90
+#: devdiggers-framework/templates/layout/extensions.php:94
 msgid "24/7 Support"
 msgstr ""
 
-#: devdiggers-framework/templates/layout/extensions.php:99
+#: devdiggers-framework/templates/layout/extensions.php:103
 msgid "Featured Extensions"
 msgstr ""
 
-#: devdiggers-framework/templates/layout/extensions.php:116
-#: devdiggers-framework/templates/layout/extensions.php:158
+#: devdiggers-framework/templates/layout/extensions.php:120
+#: devdiggers-framework/templates/layout/extensions.php:162
 msgid "Buy Now"
 msgstr ""
 
-#: devdiggers-framework/templates/layout/extensions.php:121
-#: devdiggers-framework/templates/layout/extensions.php:163
+#: devdiggers-framework/templates/layout/extensions.php:125
+#: devdiggers-framework/templates/layout/extensions.php:167
 msgid "Live Demo"
 msgstr ""
 
-#: devdiggers-framework/templates/layout/extensions.php:140
+#: devdiggers-framework/templates/layout/extensions.php:144
 msgid "All Extensions"
 msgstr ""
 
-#: devdiggers-framework/templates/layout/field-section-header.php:28
+#: devdiggers-framework/templates/layout/field-section-header.php:30
 #: includes/import-wizard.php:452
 msgid "Back"
 msgstr ""
 
-#: devdiggers-framework/templates/layout/field-section.php:47
-#: devdiggers-framework/templates/layout/field-section.php:54
+#: devdiggers-framework/templates/layout/field-section.php:49
+#: devdiggers-framework/templates/layout/field-section.php:56
 #: devdiggers-framework/templates/layout/form-section.php:44
 #: devdiggers-framework/templates/layout/form-section.php:51
 msgid "Save"
@@ -532,111 +604,41 @@ msgstr ""
 msgid "Save Changes"
 msgstr ""
 
-#: devdiggers-framework/templates/layout/license.php:33
-msgid "License Activation"
-msgstr ""
-
-#: devdiggers-framework/templates/layout/license.php:34
-msgid ""
-"Enter your license key and email to activate your plugin. You'll not be "
-"able to use the plugin until you activate the license."
-msgstr ""
-
-#: devdiggers-framework/templates/layout/license.php:41
-msgid "License Key"
-msgstr ""
-
-#: devdiggers-framework/templates/layout/license.php:42
-#: devdiggers-framework/templates/layout/license.php:69
-#: templates/admin/manual-adjustment/manual-adjustment-template.php:228
-#: templates/admin/manual-adjustment/manual-adjustment-template.php:244
-#: templates/admin/manual-adjustment/manual-adjustment-template.php:263
-msgid "Required"
-msgstr ""
-
-#: devdiggers-framework/templates/layout/license.php:50
-msgid "Enter your license key"
-msgstr ""
-
-#: devdiggers-framework/templates/layout/license.php:60
-msgid "Enter the license key you received after purchase."
-msgstr ""
-
-#: devdiggers-framework/templates/layout/license.php:61
-msgid "How to find your license key?"
-msgstr ""
-
-#: devdiggers-framework/templates/layout/license.php:68
-msgid "Purchase Email"
-msgstr ""
-
-#: devdiggers-framework/templates/layout/license.php:77
-msgid "Enter your purchase email"
-msgstr ""
-
-#: devdiggers-framework/templates/layout/license.php:88
-msgid "Enter the email address used for the purchase."
-msgstr ""
-
-#: devdiggers-framework/templates/layout/license.php:95
-msgid "Activating..."
-msgstr ""
-
-#: devdiggers-framework/templates/layout/license.php:103
-msgid "Activate License"
-msgstr ""
-
-#: devdiggers-framework/templates/layout/license.php:119
-msgid "License Active"
-msgstr ""
-
-#: devdiggers-framework/templates/layout/license.php:120
-msgid "Your license is active and you can enjoy all premium features."
-msgstr ""
-
-#: devdiggers-framework/templates/layout/license.php:123
-msgid "Deactivating..."
-msgstr ""
-
-#: devdiggers-framework/templates/layout/license.php:131
-msgid "Deactivate License"
-msgstr ""
-
-#: devdiggers-framework/templates/layout/setup-wizard.php:31
+#: devdiggers-framework/templates/layout/setup-wizard.php:34
 msgid "Onboarding"
 msgstr ""
 
-#: devdiggers-framework/templates/layout/setup-wizard.php:37
+#: devdiggers-framework/templates/layout/setup-wizard.php:40
 #. translators: 1: current step number, 2: total steps
 msgid "Step %1$s of %2$s"
 msgstr ""
 
-#: devdiggers-framework/templates/layout/setup-wizard.php:81
+#: devdiggers-framework/templates/layout/setup-wizard.php:85
 msgid "Skip Setup"
 msgstr ""
 
-#: devdiggers-framework/templates/layout/setup-wizard.php:90
+#: devdiggers-framework/templates/layout/setup-wizard.php:96
 msgid "Go Back"
 msgstr ""
 
-#: devdiggers-framework/templates/layout/setup-wizard.php:96
+#: devdiggers-framework/templates/layout/setup-wizard.php:101
 msgid "Finish"
 msgstr ""
 
-#: devdiggers-framework/templates/layout/setup-wizard.php:101
+#: devdiggers-framework/templates/layout/setup-wizard.php:106
 #: includes/import-wizard.php:322
 msgid "Continue"
 msgstr ""
 
-#: devdiggers-framework/templates/layout/sidebar.php:23
+#: devdiggers-framework/templates/layout/sidebar.php:25
 msgid "Toggle Settings"
 msgstr ""
 
-#: devdiggers-framework/templates/layout/sidebar.php:34
+#: devdiggers-framework/templates/layout/sidebar.php:36
 msgid "Close Settings"
 msgstr ""
 
-#: functions.php:86
+#: functions.php:83
 #. translators: %1$s for a opening tag and %2$s for a closing tag
 msgid ""
 "LoyaltyX is activated but not effective. It requires %1$sWooCommerce "
@@ -647,71 +649,16 @@ msgstr ""
 msgid "LoyaltyX - Points and Rewards for WooCommerce"
 msgstr ""
 
-#: functions.php:116 includes/admin-dashboard.php:131
+#: functions.php:113 includes/admin-dashboard.php:131
 msgid "Configuration"
 msgstr ""
 
-#: functions.php:118
+#: functions.php:115
 msgid "Setup Wizard"
 msgstr ""
 
-#: functions.php:139 includes/admin-dashboard.php:661
+#: functions.php:136 includes/admin-dashboard.php:657
 msgid "Review"
-msgstr ""
-
-#: helper/dashboard/dashboard-helper.php:281
-#: templates/admin/dashboard/dashboard-template.php:127
-msgid "Today"
-msgstr ""
-
-#: helper/dashboard/dashboard-helper.php:287
-#: templates/admin/dashboard/dashboard-template.php:128
-msgid "This Week"
-msgstr ""
-
-#: helper/dashboard/dashboard-helper.php:293
-#: helper/dashboard/dashboard-helper.php:351
-#: templates/admin/dashboard/dashboard-template.php:130
-msgid "This Month"
-msgstr ""
-
-#: helper/dashboard/dashboard-helper.php:301
-#: templates/admin/dashboard/dashboard-template.php:129
-msgid "Last Week"
-msgstr ""
-
-#: helper/dashboard/dashboard-helper.php:307
-#: templates/admin/dashboard/dashboard-template.php:131
-msgid "Last Month"
-msgstr ""
-
-#: helper/dashboard/dashboard-helper.php:313
-#: templates/admin/dashboard/dashboard-template.php:132
-msgid "Last 3 Months"
-msgstr ""
-
-#: helper/dashboard/dashboard-helper.php:319
-#: templates/admin/dashboard/dashboard-template.php:133
-msgid "Last 6 Months"
-msgstr ""
-
-#: helper/dashboard/dashboard-helper.php:325
-#: templates/admin/dashboard/dashboard-template.php:134
-msgid "Year to Date"
-msgstr ""
-
-#: helper/dashboard/dashboard-helper.php:331
-#: templates/admin/dashboard/dashboard-template.php:135
-msgid "Last Year"
-msgstr ""
-
-#: helper/dashboard/dashboard-helper.php:337
-#: templates/admin/dashboard/dashboard-template.php:136
-msgid "All Time"
-msgstr ""
-
-#: helper/dashboard/dashboard-helper.php:345
-msgid "%s to %s"
 msgstr ""
 
 #: helper/log/log-helper.php:237
@@ -803,7 +750,7 @@ msgid "Expiry Date:"
 msgstr ""
 
 #: helper/reward/reward-helper.php:199 helper/reward/reward-helper.php:615
-#: includes/front/front-functions.php:633
+#: includes/front/front-functions.php:648
 msgid "Never"
 msgstr ""
 
@@ -884,7 +831,7 @@ msgid "Apply"
 msgstr ""
 
 #: helper/reward/reward-helper.php:628
-#: includes/email-notification-handler.php:193
+#: includes/email-notification-handler.php:207
 msgid "N/A"
 msgstr ""
 
@@ -958,7 +905,7 @@ msgstr ""
 
 #: includes/admin/setup-wizard.php:44 includes/admin-dashboard.php:68
 #: includes/admin-dashboard.php:73 includes/admin-dashboard.php:74
-#: includes/front/front-functions.php:756
+#: includes/front/front-functions.php:771
 msgid "LoyaltyX"
 msgstr ""
 
@@ -1014,7 +961,7 @@ msgid ""
 msgstr ""
 
 #: includes/admin/setup-wizard.php:121
-#: includes/email-notification-handler.php:159
+#: includes/email-notification-handler.php:173
 #: templates/admin/configuration/display-messages-configuration-template.php:37
 #: templates/admin/configuration/display-messages-configuration-template.php:124
 #: templates/admin/configuration/display-messages-configuration-template.php:164
@@ -1089,7 +1036,6 @@ msgstr ""
 #: includes/import-wizard.php:368
 #: templates/admin/configuration/points-earning-configuration-template.php:54
 #: templates/admin/configuration/points-redeeming-configuration-template.php:43
-#: templates/admin/dashboard/dashboard-template.php:74
 #: templates/admin/logs/logs-list-template.php:225
 #: templates/admin/points-rules/points-earning/manage-points-earning-rule-template.php:259
 #: templates/admin/points-rules/points-redeeming/manage-points-redeeming-rule-template.php:239
@@ -1392,7 +1338,7 @@ msgstr ""
 msgid "No users found. Please try again."
 msgstr ""
 
-#: includes/admin-dashboard.php:661
+#: includes/admin-dashboard.php:657
 #. translators: %s for a tag
 msgid ""
 "If you really like our plugin, please leave us a %s rating, we'll really "
@@ -1414,43 +1360,43 @@ msgstr ""
 msgid "Revocation of %1$d %2$s due to order status %3$s."
 msgstr ""
 
-#: includes/email-notification-handler.php:33
-#: includes/email-notification-handler.php:34
-#: includes/email-notification-handler.php:35
-#: includes/email-notification-handler.php:53
-#: includes/email-notification-handler.php:57
+#: includes/email-notification-handler.php:47
+#: includes/email-notification-handler.php:48
+#: includes/email-notification-handler.php:49
+#: includes/email-notification-handler.php:67
+#: includes/email-notification-handler.php:71
 msgid "LoyaltyX Notification"
 msgstr ""
 
-#: includes/email-notification-handler.php:36
+#: includes/email-notification-handler.php:50
 msgid ""
 "This email is sent to customers when their reward points balance changes, "
 "including earning, redeeming, or expiring points."
 msgstr ""
 
-#: includes/email-notification-handler.php:40
+#: includes/email-notification-handler.php:54
 msgid "Thank you for being a valued member of our rewards program!"
 msgstr ""
 
-#: includes/email-notification-handler.php:156
+#: includes/email-notification-handler.php:170
 #. translators: %s: list of placeholders
 msgid "Available placeholders: %s"
 msgstr ""
 
-#: includes/email-notification-handler.php:161
+#: includes/email-notification-handler.php:175
 msgid "Enable this email notification"
 msgstr ""
 
-#: includes/email-notification-handler.php:165
+#: includes/email-notification-handler.php:179
 msgid "Recipient(s)"
 msgstr ""
 
-#: includes/email-notification-handler.php:168
+#: includes/email-notification-handler.php:182
 #. translators: %s: WP admin email
 msgid "Enter recipients (comma separated) for this email. Defaults to %s."
 msgstr ""
 
-#: includes/email-notification-handler.php:174
+#: includes/email-notification-handler.php:188
 #: templates/admin/configuration/emails-configuration-template.php:44
 #: templates/admin/configuration/emails-configuration-template.php:151
 #: templates/admin/configuration/emails-configuration-template.php:187
@@ -1460,23 +1406,23 @@ msgstr ""
 msgid "Subject"
 msgstr ""
 
-#: includes/email-notification-handler.php:182
+#: includes/email-notification-handler.php:196
 msgid "Email heading"
 msgstr ""
 
-#: includes/email-notification-handler.php:190
+#: includes/email-notification-handler.php:204
 msgid "Additional content"
 msgstr ""
 
-#: includes/email-notification-handler.php:191
+#: includes/email-notification-handler.php:205
 msgid "Text to appear below the main email content."
 msgstr ""
 
-#: includes/email-notification-handler.php:199
+#: includes/email-notification-handler.php:213
 msgid "Email type"
 msgstr ""
 
-#: includes/email-notification-handler.php:201
+#: includes/email-notification-handler.php:215
 msgid "Choose which format of email to send."
 msgstr ""
 
@@ -1620,81 +1566,72 @@ msgstr ""
 msgid "Copied"
 msgstr ""
 
-#: includes/front/front-functions.php:394
-#: includes/front/front-functions.php:591
+#: includes/front/front-functions.php:398
+#: includes/front/front-functions.php:599
 msgid "%1$d %2$s = %3$s"
 msgstr ""
 
-#: includes/front/front-functions.php:398
+#: includes/front/front-functions.php:402
 msgid "+%1$d %2$s for every %3$s"
 msgstr ""
 
-#: includes/front/front-functions.php:402
+#: includes/front/front-functions.php:406
 msgid "+%1$s%% as %2$s"
 msgstr ""
 
-#: includes/front/front-functions.php:407
+#: includes/front/front-functions.php:411
 msgid "%1$s%2$d %3$s"
 msgstr ""
 
-#: includes/front/front-functions.php:436
+#: includes/front/front-functions.php:448
 msgid "Ways to earn"
 msgstr ""
 
-#: includes/front/front-functions.php:472
+#: includes/front/front-functions.php:484
 #: templates/shortcodes/earn-points.php:142
 msgid "Claim Points"
 msgstr ""
 
-#: includes/front/front-functions.php:475
+#: includes/front/front-functions.php:487
 #: templates/shortcodes/earn-points.php:148
 msgid "Claimed"
 msgstr ""
 
-#: includes/front/front-functions.php:478
+#: includes/front/front-functions.php:490
 msgid "View Referral Link"
 msgstr ""
 
-#: includes/front/front-functions.php:480
+#: includes/front/front-functions.php:492
 #: templates/shortcodes/earn-points.php:174
 msgid "Set Birthday"
 msgstr ""
 
-#: includes/front/front-functions.php:482
+#: includes/front/front-functions.php:494
 #: templates/shortcodes/earn-points.php:155
 msgid "Shop Now"
 msgstr ""
 
-#: includes/front/front-functions.php:484
+#: includes/front/front-functions.php:496
 msgid "Available"
 msgstr ""
 
-#: includes/front/front-functions.php:494
+#: includes/front/front-functions.php:506
 msgid "No earning methods are available right now."
 msgstr ""
 
-#: includes/front/front-functions.php:503
-msgid "Share your referral link and earn %1$d %2$s when someone signs up using it."
-msgstr ""
-
-#: includes/front/front-functions.php:511
-#: templates/shortcodes/earn-points.php:209
-msgid "Your Referral URL"
-msgstr ""
-
-#: includes/front/front-functions.php:530
+#: includes/front/front-functions.php:532
 msgid "Redeem rewards"
 msgstr ""
 
-#: includes/front/front-functions.php:565
-#: includes/front/front-functions.php:606
+#: includes/front/front-functions.php:567
+#: includes/front/front-functions.php:614
 #: templates/shortcodes/redeem-points.php:209
 #: templates/shortcodes/redeem-points.php:329
 msgid "Redeem Now"
 msgstr ""
 
-#: includes/front/front-functions.php:589
-#: includes/front/front-functions.php:593 includes/global-functions.php:39
+#: includes/front/front-functions.php:597
+#: includes/front/front-functions.php:601 includes/global-functions.php:39
 #: includes/global-functions.php:159
 #: templates/admin/configuration/points-redeeming-configuration-template.php:36
 #: templates/shortcodes/redeem-points.php:231
@@ -1702,52 +1639,52 @@ msgstr ""
 msgid "Points Conversion"
 msgstr ""
 
-#: includes/front/front-functions.php:594
+#: includes/front/front-functions.php:602
 msgid "Redeem your points for a coupon you can apply to your cart."
 msgstr ""
 
-#: includes/front/front-functions.php:619
+#: includes/front/front-functions.php:634
 msgid "Your rewards"
 msgstr ""
 
-#: includes/front/front-functions.php:632
+#: includes/front/front-functions.php:647
 msgid "Created"
 msgstr ""
 
-#: includes/front/front-functions.php:633
+#: includes/front/front-functions.php:648
 #: templates/shortcodes/rewards-table.php:24
 msgid "Expiry"
 msgstr ""
 
-#: includes/front/front-functions.php:639
+#: includes/front/front-functions.php:654
 msgid "Apply to Cart"
 msgstr ""
 
-#: includes/front/front-functions.php:647
+#: includes/front/front-functions.php:662
 msgid "No rewards yet. Redeem points to create your first coupon."
 msgstr ""
 
-#: includes/front/front-functions.php:684
+#: includes/front/front-functions.php:699
 msgid "Close rewards widget"
 msgstr ""
 
-#: includes/front/front-functions.php:746
+#: includes/front/front-functions.php:761
 msgid "Join Now"
 msgstr ""
 
-#: includes/front/front-functions.php:748
+#: includes/front/front-functions.php:763
 msgid "Already have an account?"
 msgstr ""
 
-#: includes/front/front-functions.php:749
+#: includes/front/front-functions.php:764
 msgid "Sign in"
 msgstr ""
 
-#: includes/front/front-functions.php:755
+#: includes/front/front-functions.php:770
 msgid "Powered by"
 msgstr ""
 
-#: includes/front/front-functions.php:759
+#: includes/front/front-functions.php:774
 msgid "Open rewards widget"
 msgstr ""
 
@@ -3680,132 +3617,104 @@ msgstr ""
 msgid "Optional logo shown in the top of the widget panel."
 msgstr ""
 
-#: templates/admin/dashboard/dashboard-template.php:72
-msgid "Points Earned"
-msgstr ""
-
-#: templates/admin/dashboard/dashboard-template.php:73
-msgid "Points Redeemed"
-msgstr ""
-
-#: templates/admin/dashboard/dashboard-template.php:75
-msgid "Revenue"
-msgstr ""
-
-#: templates/admin/dashboard/dashboard-template.php:76
-msgid "No performance data available"
-msgstr ""
-
-#: templates/admin/dashboard/dashboard-template.php:77
-msgid "Start earning and redeeming points to see your performance trends here."
-msgstr ""
-
-#: templates/admin/dashboard/dashboard-template.php:78
-msgid "No earning sources data"
-msgstr ""
-
 #: templates/admin/dashboard/dashboard-template.php:79
-msgid ""
-"Points will appear here once customers start earning through various "
-"activities."
+#. translators: %s: current user display name.
+msgid "Welcome back, %s! 👋🏻"
 msgstr ""
 
 #: templates/admin/dashboard/dashboard-template.php:80
+msgid "Here's what's happening with your points and rewards program"
+msgstr ""
+
+#: templates/admin/dashboard/dashboard-template.php:84
+msgid "Total Points Issued"
+msgstr ""
+
+#: templates/admin/dashboard/dashboard-template.php:91
+msgid "Total Points Redeemed"
+msgstr ""
+
+#: templates/admin/dashboard/dashboard-template.php:98
+msgid "Outstanding Points"
+msgstr ""
+
+#: templates/admin/dashboard/dashboard-template.php:105
+msgid "Active Coupons"
+msgstr ""
+
+#: templates/admin/dashboard/dashboard-template.php:112
+msgid "Revenue from Rewards"
+msgstr ""
+
+#: templates/admin/dashboard/dashboard-template.php:120
+msgid "Total Discount Given"
+msgstr ""
+
+#: templates/admin/dashboard/dashboard-template.php:131
+msgid "Revenue Impact Analysis"
+msgstr ""
+
+#: templates/admin/dashboard/dashboard-template.php:138
+msgid "Revenue with Rewards"
+msgstr ""
+
+#: templates/admin/dashboard/dashboard-template.php:139
+msgid "Revenue without Rewards"
+msgstr ""
+
+#: templates/admin/dashboard/dashboard-template.php:142
 msgid "No revenue data available"
 msgstr ""
 
-#: templates/admin/dashboard/dashboard-template.php:81
+#: templates/admin/dashboard/dashboard-template.php:143
 msgid ""
 "Revenue comparison will appear once orders are placed with and without "
 "rewards."
 msgstr ""
 
-#: templates/admin/dashboard/dashboard-template.php:101
-msgid "Welcome back, %s! 👋🏻"
-msgstr ""
-
-#: templates/admin/dashboard/dashboard-template.php:102
-msgid "Here's what's happening with your points and rewards program"
-msgstr ""
-
-#: templates/admin/dashboard/dashboard-template.php:125
-msgid "Quick Select"
-msgstr ""
-
-#: templates/admin/dashboard/dashboard-template.php:141
-msgid "Custom Range"
-msgstr ""
-
-#: templates/admin/dashboard/dashboard-template.php:142
-msgid "Select specific start and end dates for your analysis"
-msgstr ""
-
-#: templates/admin/dashboard/dashboard-template.php:146
-msgid "From Date"
-msgstr ""
-
-#: templates/admin/dashboard/dashboard-template.php:150
-msgid "To Date"
-msgstr ""
-
-#: templates/admin/dashboard/dashboard-template.php:154
-msgid "Apply Custom Range"
-msgstr ""
-
-#: templates/admin/dashboard/dashboard-template.php:172
-msgid "Total Points Issued"
-msgstr ""
-
-#: templates/admin/dashboard/dashboard-template.php:180
-msgid "Total Points Redeemed"
-msgstr ""
-
-#: templates/admin/dashboard/dashboard-template.php:188
-msgid "Outstanding Points"
-msgstr ""
-
-#: templates/admin/dashboard/dashboard-template.php:196
-msgid "Active Coupons"
-msgstr ""
-
-#: templates/admin/dashboard/dashboard-template.php:204
-msgid "Revenue from Rewards"
-msgstr ""
-
-#: templates/admin/dashboard/dashboard-template.php:213
-msgid "Total Discount Given"
-msgstr ""
-
-#: templates/admin/dashboard/dashboard-template.php:228
-msgid "Revenue Impact Analysis"
-msgstr ""
-
-#: templates/admin/dashboard/dashboard-template.php:237
+#: templates/admin/dashboard/dashboard-template.php:148
 msgid "Points Performance"
 msgstr ""
 
-#: templates/admin/dashboard/dashboard-template.php:251
+#: templates/admin/dashboard/dashboard-template.php:154
+msgid "Points Earned"
+msgstr ""
+
+#: templates/admin/dashboard/dashboard-template.php:155
+msgid "Points Redeemed"
+msgstr ""
+
+#: templates/admin/dashboard/dashboard-template.php:158
+msgid "No performance data available"
+msgstr ""
+
+#: templates/admin/dashboard/dashboard-template.php:159
+msgid "Start earning and redeeming points to see your performance trends here."
+msgstr ""
+
+#: templates/admin/dashboard/dashboard-template.php:165
 msgid "Recent Activities"
 msgstr ""
 
-#: templates/admin/dashboard/dashboard-template.php:259
+#: templates/admin/dashboard/dashboard-template.php:169
 msgid "Top Customers"
 msgstr ""
 
-#: templates/admin/dashboard/dashboard-template.php:358
-msgid "Guest"
-msgstr ""
-
-#: templates/admin/dashboard/dashboard-template.php:389
+#: templates/admin/dashboard/dashboard-template.php:187
 msgid "No recent activities"
 msgstr ""
 
-#: templates/admin/dashboard/dashboard-template.php:420
-msgid "points"
+#: templates/admin/dashboard/dashboard-template.php:197
+msgid "Guest"
 msgstr ""
 
-#: templates/admin/dashboard/dashboard-template.php:429
+#: templates/admin/dashboard/dashboard-template.php:226
 msgid "No customer data"
+msgstr ""
+
+#: templates/admin/dashboard/dashboard-template.php:240
+#. translators: %s: formatted points balance.
+msgid "%s points"
 msgstr ""
 
 #: templates/admin/logs/logs-list-template.php:52
@@ -3961,6 +3870,12 @@ msgstr ""
 
 #: templates/admin/manual-adjustment/manual-adjustment-template.php:227
 msgid "Select Users"
+msgstr ""
+
+#: templates/admin/manual-adjustment/manual-adjustment-template.php:228
+#: templates/admin/manual-adjustment/manual-adjustment-template.php:244
+#: templates/admin/manual-adjustment/manual-adjustment-template.php:263
+msgid "Required"
 msgstr ""
 
 #: templates/admin/manual-adjustment/manual-adjustment-template.php:230
@@ -4755,6 +4670,10 @@ msgstr ""
 
 #: templates/shortcodes/earn-points.php:202
 msgid "Share your referral link and earn %d %s when someone signs up using it."
+msgstr ""
+
+#: templates/shortcodes/earn-points.php:209
+msgid "Your Referral URL"
 msgstr ""
 
 #: templates/shortcodes/logs-table.php:37

@@ -291,6 +291,10 @@ if ( ! class_exists( 'DDWCPR_Front_Functions' ) ) {
 		 * @return void
 		 */
 		public function ddwcpr_display_redeeming_points_message_on_cart_or_checkout() {
+			if ( ! is_user_logged_in() ) {
+				return;
+			}
+
 			$this->ddwcpr_enqueue_front_scripts();
 
 			if ( is_cart() ) {
@@ -417,6 +421,14 @@ if ( ! class_exists( 'DDWCPR_Front_Functions' ) ) {
 			</span>
 			<?php
 		}
+
+		/**
+		 * Render the earn content for the widget.
+		 * 
+		 * @param mixed $user
+		 * @param mixed $user_id
+		 * @return void
+		 */
 		public function ddwcpr_render_widget_earn_content( $user, $user_id ) {
 			$rule_helper    = new DDWCPR_Rule_Helper( $this->ddwcpr_configuration );
 			$log_helper     = new DDWCPR_Log_Helper( $this->ddwcpr_configuration );
@@ -497,24 +509,14 @@ if ( ! class_exists( 'DDWCPR_Front_Functions' ) ) {
 				?>
 			</div>
 			<?php
-			if ( $referral_rule ) {
-				$referral_url                  = add_query_arg( 'ddwcpr-ref', $user->user_login, site_url() );
-				$referral_rule_additional_data = maybe_unserialize( $referral_rule['additional_data'] );
-				$referral_message              = sprintf( esc_html__( 'Share your referral link and earn %1$d %2$s when someone signs up using it.', 'loyaltyx-points-and-rewards-for-woocommerce' ), $referral_rule_additional_data['points_value'], ddwcpr_get_points_label( $referral_rule_additional_data['points_value'] ) );
-
-				if ( $signup_rule ) {
-					$signup_rule_additional_data = maybe_unserialize( $signup_rule['additional_data'] );
-					$referral_message            = sprintf( esc_html__( "Share your referral link and earn %1$d %2$s when someone signs up using it. They'll also receive %3$d %4$s on registration.", 'loyaltyx-points-and-rewards-for-woocommerce' ), $referral_rule_additional_data['points_value'], ddwcpr_get_points_label( $referral_rule_additional_data['points_value'] ), $signup_rule_additional_data['points_value'], ddwcpr_get_points_label( $signup_rule_additional_data['points_value'] ) );
-				}
-				?>
-				<div class="ddwcpr-widget-referral" id="ddwcpr-widget-referral">
-					<h4><?php esc_html_e( 'Your Referral URL', 'loyaltyx-points-and-rewards-for-woocommerce' ); ?></h4>
-					<p><?php echo esc_html( $referral_message ); ?></p>
-					<div class="ddwcpr-widget-coupon-code"><?php ddwcpr_get_copy_text_field( esc_url( $referral_url ) ); ?></div>
-				</div>
-				<?php
-			}
 		}
+
+		/**
+		 * Render the redeem content for the widget.
+		 * 
+		 * @param mixed $user
+		 * @return void
+		 */
 		public function ddwcpr_render_widget_redeem_content( $user ) {
 			$rule_helper     = new DDWCPR_Rule_Helper( $this->ddwcpr_configuration );
 			$redeeming_rules = $rule_helper->ddwcpr_get_redeeming_rules( [
@@ -576,6 +578,12 @@ if ( ! class_exists( 'DDWCPR_Front_Functions' ) ) {
 			</div>
 			<?php
 		}
+
+		/**
+		 * Render the global redeem card for the widget.
+		 * 
+		 * @return void
+		 */
 		public function ddwcpr_render_widget_global_redeem_card() {
 			$points_value = ! empty( $this->ddwcpr_configuration['points_redeeming_value'] ) ? absint( $this->ddwcpr_configuration['points_redeeming_value'] ) : 1;
 			$amount_value = ! empty( $this->ddwcpr_configuration['points_redeeming_amount'] ) ? floatval( $this->ddwcpr_configuration['points_redeeming_amount'] ) : 1;
@@ -608,6 +616,13 @@ if ( ! class_exists( 'DDWCPR_Front_Functions' ) ) {
 			</div>
 			<?php
 		}
+
+		/**
+		 * Render the rewards content for the widget.
+		 * 
+		 * @param mixed $user_id
+		 * @return void
+		 */
 		public function ddwcpr_render_widget_rewards_content( $user_id ) {
 			$reward_helper = new DDWCPR_Reward_Helper( $this->ddwcpr_configuration );
 			$rewards       = $reward_helper->ddwcpr_get_coupon_rewards( [
