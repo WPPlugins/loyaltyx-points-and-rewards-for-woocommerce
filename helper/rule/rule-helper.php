@@ -781,6 +781,11 @@ if ( ! class_exists( 'DDWCPR_Rule_Helper' ) ) {
 		public function ddwcpr_calculate_order_earning_points( $order, $add_item_meta = false ) {
 			$points = 0;
 
+			// Guest orders have no account to hold the points.
+			if ( empty( $order->get_customer_id() ) ) {
+				return $points;
+			}
+
 			foreach ( $order->get_items() as $item_id => $item ) {
 				$variation_id = $item->get_variation_id();
 				$product_id   = ! empty( $variation_id ) ? $variation_id : $item->get_product_id();

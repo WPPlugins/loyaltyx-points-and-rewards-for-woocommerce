@@ -261,6 +261,12 @@ if ( ! class_exists( 'DDWCPR_Reward_Helper' ) ) {
 		public function ddwcpr_create_coupon_reward() {
 			$user         = wp_get_current_user();
 			$user_id      = $user->ID;
+
+			// Guests hold no points, so they can never redeem a reward.
+			if ( empty( $user_id ) ) {
+				return;
+			}
+
 			$rule_id      = ! empty( $_POST['ddwcpr_rule_id'] ) ? intval( wp_unslash( $_POST['ddwcpr_rule_id'] ) ) : 0;
 			$rule         = $this->rule_helper->ddwcpr_get_redeeming_rule_by_id( $rule_id );
 			$point_helper = new DDWCPR_Point_Helper( $this->ddwcpr_configuration );

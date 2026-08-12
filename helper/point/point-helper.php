@@ -55,6 +55,11 @@ if ( ! class_exists( 'DDWCPR_Point_Helper' ) ) {
 		 * @return int
 		 */
 		public function ddwcpr_add_user_points( $data ) {
+			// Guests (user ID 0) share a single ledger row, so never credit them.
+			if ( empty( $data['user_id'] ) ) {
+				return 0;
+			}
+
 			$log_id = $this->log_helper->ddwcpr_save_log( $data );
 			return $log_id;
 		}
@@ -67,6 +72,11 @@ if ( ! class_exists( 'DDWCPR_Point_Helper' ) ) {
 		 * @return int
 		 */
 		public function ddwcpr_deduct_user_points( $data, $order_id = null ) {
+			// Guests (user ID 0) share a single ledger row, so never debit them.
+			if ( empty( $data['user_id'] ) ) {
+				return 0;
+			}
+
 			$log_id = $this->log_helper->ddwcpr_save_log( $data );
 
 			return $log_id;
@@ -79,6 +89,11 @@ if ( ! class_exists( 'DDWCPR_Point_Helper' ) ) {
 		 * @return int
 		 */
 		public function ddwcpr_get_user_available_points( $user_id ) {
+			// Guests have no balance of their own; user ID 0 would return the shared guest pool.
+			if ( empty( $user_id ) ) {
+				return 0;
+			}
+
 			return intval( $this->wpdb->get_var( $this->wpdb->prepare( "SELECT SUM( points_log.points ) AS points FROM {$this->wpdb->ddwcpr_points_log} as points_log LEFT JOIN {$this->wpdb->users} as users ON points_log.user_id=users.ID WHERE points_log.user_id=%d", $user_id ) ) );
 		}
 
@@ -90,6 +105,10 @@ if ( ! class_exists( 'DDWCPR_Point_Helper' ) ) {
 		public function ddwcpr_get_user_earned_points( $user_id ) {
 			if ( empty( $user_id ) ) {
 				$user_id = get_current_user_id();
+			}
+
+			if ( empty( $user_id ) ) {
+				return 0;
 			}
 
 			return intval(

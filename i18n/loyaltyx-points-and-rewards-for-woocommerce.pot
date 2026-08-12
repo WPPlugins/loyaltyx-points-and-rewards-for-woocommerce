@@ -2,11 +2,11 @@
 # This file is distributed under the GNU General Public License v3.0.
 msgid ""
 msgstr ""
-"Project-Id-Version: LoyaltyX - Points and Rewards for WooCommerce 1.1.1\n"
+"Project-Id-Version: LoyaltyX - Points and Rewards for WooCommerce 1.1.2\n"
 "Report-Msgid-Bugs-To: "
 "https://wordpress.org/support/plugin/loyaltyx-points-and-rewards-for-"
 "woocommerce\n"
-"POT-Creation-Date: 2026-07-22 18:50:14+00:00\n"
+"POT-Creation-Date: 2026-08-12 14:49:27+00:00\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=utf-8\n"
 "Content-Transfer-Encoding: 8bit\n"
@@ -25,22 +25,6 @@ msgstr ""
 "X-Poedit-Bookmarks: \n"
 "X-Textdomain-Support: yes\n"
 "X-Generator: grunt-wp-i18n 1.0.3\n"
-
-#: autoload/autoload.php:56
-#. translators: %s for the filepath
-msgid "The file attempting to be loaded at %s does not exist."
-msgstr ""
-
-#: devdiggers-framework/autoload/autoload.php:57
-#. translators: %1$s: class name, %2$s: file path.
-msgid ""
-"Autoloader error: The file for class %1$s was expected at path %2$s but was "
-"not found."
-msgstr ""
-
-#: devdiggers-framework/autoload/autoload.php:64
-msgid "Autoloader Error"
-msgstr ""
 
 #: devdiggers-framework/global-functions.php:258
 msgid "PRO"
@@ -200,36 +184,42 @@ msgstr ""
 msgid "Welcome back!"
 msgstr ""
 
-#: devdiggers-framework/includes/class-ddfw-dashboard.php:186
-msgid "Quick Select"
-msgstr ""
-
-#: devdiggers-framework/includes/class-ddfw-dashboard.php:195
-msgid "Custom Range"
-msgstr ""
-
-#: devdiggers-framework/includes/class-ddfw-dashboard.php:196
-msgid "Select specific start and end dates for your analysis"
-msgstr ""
-
-#: devdiggers-framework/includes/class-ddfw-dashboard.php:200
-msgid "From Date"
-msgstr ""
-
-#: devdiggers-framework/includes/class-ddfw-dashboard.php:204
-msgid "To Date"
+#: devdiggers-framework/includes/class-ddfw-dashboard.php:147
+#: devdiggers-framework/templates/layout/field-section-header.php:30
+#: includes/import-wizard.php:452
+msgid "Back"
 msgstr ""
 
 #: devdiggers-framework/includes/class-ddfw-dashboard.php:208
+msgid "Quick Select"
+msgstr ""
+
+#: devdiggers-framework/includes/class-ddfw-dashboard.php:217
+msgid "Custom Range"
+msgstr ""
+
+#: devdiggers-framework/includes/class-ddfw-dashboard.php:218
+msgid "Select specific start and end dates for your analysis"
+msgstr ""
+
+#: devdiggers-framework/includes/class-ddfw-dashboard.php:222
+msgid "From Date"
+msgstr ""
+
+#: devdiggers-framework/includes/class-ddfw-dashboard.php:226
+msgid "To Date"
+msgstr ""
+
+#: devdiggers-framework/includes/class-ddfw-dashboard.php:230
 msgid "Apply Custom Range"
 msgstr ""
 
-#: devdiggers-framework/includes/class-ddfw-dashboard.php:375
-#: devdiggers-framework/includes/class-ddfw-dashboard.php:448
+#: devdiggers-framework/includes/class-ddfw-dashboard.php:409
+#: devdiggers-framework/includes/class-ddfw-dashboard.php:487
 msgid "No data available"
 msgstr ""
 
-#: devdiggers-framework/includes/class-ddfw-dashboard.php:376
+#: devdiggers-framework/includes/class-ddfw-dashboard.php:410
 msgid "Data will appear here once activity is recorded."
 msgstr ""
 
@@ -588,13 +578,8 @@ msgstr ""
 msgid "All Extensions"
 msgstr ""
 
-#: devdiggers-framework/templates/layout/field-section-header.php:30
-#: includes/import-wizard.php:452
-msgid "Back"
-msgstr ""
-
-#: devdiggers-framework/templates/layout/field-section.php:49
-#: devdiggers-framework/templates/layout/field-section.php:56
+#: devdiggers-framework/templates/layout/field-section.php:57
+#: devdiggers-framework/templates/layout/field-section.php:64
 #: devdiggers-framework/templates/layout/form-section.php:44
 #: devdiggers-framework/templates/layout/form-section.php:51
 msgid "Save"
@@ -749,7 +734,7 @@ msgstr ""
 msgid "Expiry Date:"
 msgstr ""
 
-#: helper/reward/reward-helper.php:199 helper/reward/reward-helper.php:615
+#: helper/reward/reward-helper.php:199 helper/reward/reward-helper.php:621
 #: includes/front/front-functions.php:648
 msgid "Never"
 msgstr ""
@@ -774,63 +759,63 @@ msgstr ""
 msgid "Excludes Sale Items:"
 msgstr ""
 
-#: helper/reward/reward-helper.php:295
+#: helper/reward/reward-helper.php:301
 msgid "You do not have sufficient points to redeem this reward."
 msgstr ""
 
-#: helper/reward/reward-helper.php:317
+#: helper/reward/reward-helper.php:323
 msgid "Please enter a valid number of points to redeem."
 msgstr ""
 
-#: helper/reward/reward-helper.php:328
+#: helper/reward/reward-helper.php:334
 msgid "You must redeem at least %d points."
 msgstr ""
 
-#: helper/reward/reward-helper.php:331
+#: helper/reward/reward-helper.php:337
 msgid "You can redeem a maximum of %d points per order."
 msgstr ""
 
-#: helper/reward/reward-helper.php:334
+#: helper/reward/reward-helper.php:340
 msgid "You do not have enough points to redeem."
 msgstr ""
 
-#: helper/reward/reward-helper.php:337
+#: helper/reward/reward-helper.php:343
 msgid "Invalid points conversion configuration."
 msgstr ""
 
-#: helper/reward/reward-helper.php:343
+#: helper/reward/reward-helper.php:349
 msgid "Calculated discount is invalid."
 msgstr ""
 
-#: helper/reward/reward-helper.php:418
+#: helper/reward/reward-helper.php:424
 msgid "Redeemed %d %s for %s reward."
 msgstr ""
 
-#: helper/reward/reward-helper.php:423
+#: helper/reward/reward-helper.php:429
 msgid "Coupon %s created successfully!%s"
 msgstr ""
 
-#: helper/reward/reward-helper.php:423
+#: helper/reward/reward-helper.php:429
 msgid "It will expire in %d days."
 msgstr ""
 
-#: helper/reward/reward-helper.php:430 helper/reward/reward-helper.php:494
+#: helper/reward/reward-helper.php:436 helper/reward/reward-helper.php:500
 msgid "There was an error creating your coupon."
 msgstr ""
 
-#: helper/reward/reward-helper.php:482
+#: helper/reward/reward-helper.php:488
 msgid "Redeemed %d %s for global points conversion."
 msgstr ""
 
-#: helper/reward/reward-helper.php:487
+#: helper/reward/reward-helper.php:493
 msgid "Coupon %s created successfully!"
 msgstr ""
 
-#: helper/reward/reward-helper.php:624
+#: helper/reward/reward-helper.php:630
 msgid "Apply"
 msgstr ""
 
-#: helper/reward/reward-helper.php:628
+#: helper/reward/reward-helper.php:634
 #: includes/email-notification-handler.php:207
 msgid "N/A"
 msgstr ""
@@ -843,7 +828,7 @@ msgstr ""
 msgid "Choose Rewards"
 msgstr ""
 
-#: helper/rule/rule-helper.php:942
+#: helper/rule/rule-helper.php:947
 #. translators: 1: Points label
 msgid "Points awarded for birthday (%s)"
 msgstr ""
@@ -4752,8 +4737,8 @@ msgstr ""
 
 #. Description of the plugin/theme
 msgid ""
-"Reward customers with points for purchases and activities, redeemable for "
-"discounts, free products, and special rewards."
+"Reward customers with points on their WooCommerce orders, redeemable for "
+"discount coupons at the cart and checkout."
 msgstr ""
 
 #. Author of the plugin/theme
