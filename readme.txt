@@ -4,15 +4,15 @@ Contributors: DevDiggers
 Plugin URI: https://devdiggers.com/product/woocommerce-points-and-rewards/
 Author: DevDiggers
 Author URI: https://devdiggers.com/
-Version: 1.1.2
+Version: 1.1.3
 License: GNU General Public License v3.0
 License URI: http://www.gnu.org/licenses/gpl-3.0.html
 Requires at least: 6.5
-Tested up to: 7.0.3
+Tested up to: 7.1
 Requires PHP: 7.4
 WC requires at least: 9.0.0
 WC tested up to: 11.0.1
-Stable tag: 1.1.2
+Stable tag: 1.1.3
 Tags: points and rewards, loyalty program, reward points, woocommerce rewards, customer rewards
 
 Run a WooCommerce loyalty program where customers earn reward points on orders and redeem them for discount coupons at cart or checkout.
@@ -24,6 +24,10 @@ LoyaltyX is a free **[WooCommerce points and rewards plugin](https://devdiggers.
 Customers earn reward points when their orders reach the status you choose, see their balance in My Account, and turn those points into a real WooCommerce coupon they can apply at the cart or checkout. You set the earning rate, the redemption rate, and the wording your shoppers see. No monthly SaaS fee and no developer needed.
 
 A setup wizard walks you through the basic rules on activation, so a working loyalty program is running a minute after install.
+
+= Watch LoyaltyX in action =
+
+https://www.youtube.com/watch?v=HyEl8VV0WjI
 
 = Quick Links =
 
@@ -325,6 +329,11 @@ To build the assets:
 15. Order received page showing the points earned on the order
 
 == Changelog ==
+
+= 1.1.3 =
+* Added the compatibility for WordPress 7.1 and WooCommerce 11.0.1.
+* Added the LoyaltyX intro video to the plugin description.
+* Bug fixes and stability improvements.
 
 = 1.1.2 =
 * Fixed guest checkouts collecting points into a single shared balance that any guest could redeem.

@@ -5,13 +5,13 @@
  * Plugin URI: https://devdiggers.com/product/woocommerce-points-and-rewards/?utm_source=LoyaltyX%20-%20Points%20and%20Rewards%20for%20WooCommerce&utm_medium=Plugins%20List&utm_campaign=WooCommerce%20Extensions
  * Author: DevDiggers
  * Author URI: https://devdiggers.com/
- * Version: 1.1.2
+ * Version: 1.1.3
  * Text Domain: loyaltyx-points-and-rewards-for-woocommerce
  * Domain Path: /i18n
  * WC requires at least: 9.0.0
  * WC tested up to: 11.0.1
  * WP requires at least: 6.5.0
- * WP tested up to: 7.0.3
+ * WP tested up to: 7.1
  * DevDiggersPrefix: ddwcpr
  * Requires Plugins: woocommerce
  * License: GNU General Public License v3.0
