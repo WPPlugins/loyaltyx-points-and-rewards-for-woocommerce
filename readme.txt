@@ -4,7 +4,7 @@ Contributors: DevDiggers
 Plugin URI: https://devdiggers.com/product/woocommerce-points-and-rewards/
 Author: DevDiggers
 Author URI: https://devdiggers.com/
-Version: 1.1.3
+Version: 1.2.0
 License: GNU General Public License v3.0
 License URI: http://www.gnu.org/licenses/gpl-3.0.html
 Requires at least: 6.5
@@ -12,7 +12,7 @@ Tested up to: 7.1
 Requires PHP: 7.4
 WC requires at least: 9.0.0
 WC tested up to: 11.0.1
-Stable tag: 1.1.3
+Stable tag: 1.2.0
 Tags: points and rewards, loyalty program, reward points, woocommerce rewards, customer rewards
 
 Run a WooCommerce loyalty program where customers earn reward points on orders and redeem them for discount coupons at cart or checkout.
@@ -204,6 +204,12 @@ Pro is for stores that have a points program running and now want more reasons f
 [View the Pro demo](https://demo.devdiggers.com/woocommerce-loyaltyx/)
 [Compare Free and Pro](https://devdiggers.com/product/woocommerce-points-and-rewards/#free-vs-pro)
 
+= A note from the founder =
+
+Hi, I am Yash Kapoor, founder of DevDiggers. Stores pay for ads to win a customer and then lose them after one order. I built this plugin to give shoppers a points balance worth coming back for without a monthly loyalty SaaS bill. My team keeps it updated for every new WooCommerce release, and the developers who wrote it answer the support forum.
+
+Have a question? Ask in the support forum or message me directly on [LinkedIn](https://www.linkedin.com/in/iamyashkapoor/).
+
 == Installation ==
 
 = Automatic installation =
@@ -329,6 +335,12 @@ To build the assets:
 15. Order received page showing the points earned on the order
 
 == Changelog ==
+
+= 1.2.0 =
+* Upgraded to DevDiggers Framework 1.1.0: admin screens now open instantly without a full page reload, with skeleton placeholders while a screen loads.
+* Improved list screens: the title action buttons, search box, bulk actions and pagination now follow one consistent layout.
+* Fixed minor PHP warnings and JavaScript errors seen after in-place navigation.
+* Bug fixes and stability improvements.
 
 = 1.1.3 =
 * Added the compatibility for WordPress 7.1 and WooCommerce 11.0.1.

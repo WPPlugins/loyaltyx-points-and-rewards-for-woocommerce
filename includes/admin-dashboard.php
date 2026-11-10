@@ -305,27 +305,27 @@ if ( ! class_exists( 'DDWCPR_Admin_Dashboard' ) ) {
 				$menu  = isset( $_GET['menu'] ) ? sanitize_text_field( wp_unslash( $_GET['menu'] ) ) : '';
 				$paged = isset( $_GET['paged'] ) ? sanitize_text_field( wp_unslash( $_GET['paged'] ) ) : '';
 				?>
+				<h1 class="wp-heading-inline"><?php esc_html_e( 'Users', 'loyaltyx-points-and-rewards-for-woocommerce' ); ?></h1>
+				<a href="<?php echo esc_url( admin_url( 'user-new.php' ) ); ?>" class="page-title-action button-primary button">
+					<?php
+					DDFW_SVG::get_svg_icon(
+						'plus',
+						false,
+						[ 'size' => 15 ]
+					);
+					esc_html_e( 'Add New', 'loyaltyx-points-and-rewards-for-woocommerce' );
+					?>
+				</a>
+				<a href="<?php echo esc_url( admin_url( "admin.php?page={$page}&menu={$menu}&tab=manual-adjustment" ) ); ?>" class="page-title-action button"><?php esc_html_e( 'Manual Adjustment', 'loyaltyx-points-and-rewards-for-woocommerce' ); ?></a>
+				<a href="<?php echo esc_url( admin_url( "admin.php?page={$page}&menu={$menu}&tab=import" ) ); ?>" class="page-title-action button"><?php esc_html_e( 'Import', 'loyaltyx-points-and-rewards-for-woocommerce' ); ?></a>
+				<button class="page-title-action button ddfw-upgrade-to-pro-tag-wrapper" type="button">
+					<?php
+					esc_html_e( 'Export', 'loyaltyx-points-and-rewards-for-woocommerce' );
+					ddfw_pro_tag();
+					?>
+				</button>
+				<hr class="wp-header-end" />
 				<form method="get">
-					<hr class="wp-header-end" />
-					<h1 class="wp-heading-inline"><?php esc_html_e( 'Users', 'loyaltyx-points-and-rewards-for-woocommerce' ); ?></h1>
-					<a href="<?php echo esc_url( admin_url( 'user-new.php' ) ); ?>" class="page-title-action button-primary button">
-						<?php
-						DDFW_SVG::get_svg_icon(
-							'plus',
-							false,
-							[ 'size' => 15 ]
-						);
-						esc_html_e( 'Add New', 'loyaltyx-points-and-rewards-for-woocommerce' );
-						?>
-					</a>
-					<a href="<?php echo esc_url( admin_url( "admin.php?page={$page}&menu={$menu}&tab=manual-adjustment" ) ); ?>" class="page-title-action button"><?php esc_html_e( 'Manual Adjustment', 'loyaltyx-points-and-rewards-for-woocommerce' ); ?></a>
-					<a href="<?php echo esc_url( admin_url( "admin.php?page={$page}&menu={$menu}&tab=import" ) ); ?>" class="page-title-action button"><?php esc_html_e( 'Import', 'loyaltyx-points-and-rewards-for-woocommerce' ); ?></a>
-					<button class="page-title-action button ddfw-upgrade-to-pro-tag-wrapper" type="button">
-						<?php
-						esc_html_e( 'Export', 'loyaltyx-points-and-rewards-for-woocommerce' );
-						ddfw_pro_tag();
-						?>
-					</button>
 					<input type="hidden" name="page" value="<?php echo esc_attr( $page ); // WPCS: CSRF ok. // WPCS: input var ok. ?>" />
 					<input type="hidden" name="menu" value="<?php echo esc_attr( $menu ); // WPCS: CSRF ok. // WPCS: input var ok. ?>" />
 					<input type="hidden" name="paged" value="<?php echo esc_attr( $paged ); // WPCS: CSRF ok. // WPCS: input var ok. ?>" />
@@ -348,10 +348,9 @@ if ( ! class_exists( 'DDWCPR_Admin_Dashboard' ) ) {
 		public function ddwcpr_get_logs_template() {
 			$obj = new Admin\Logs\DDWCPR_Logs_List_Template( $this->ddwcpr_configuration );
 			?>
+			<h1 class="wp-heading-inline"><?php esc_html_e( 'Logs', 'loyaltyx-points-and-rewards-for-woocommerce' ); ?></h1>
+			<hr class="wp-header-end" />
 			<form method="get">
-				<hr class="wp-header-end" />
-				<h1 class="wp-heading-inline"><?php esc_html_e( 'Logs', 'loyaltyx-points-and-rewards-for-woocommerce' ); ?></h1>
-
 				<input type="hidden" name="page" value="<?php echo isset( $_GET['page'] ) ? esc_attr( sanitize_text_field( wp_unslash( $_GET['page'] ) ) ) : ''; // WPCS: CSRF ok. // WPCS: input var ok. ?>" />
 				<input type="hidden" name="menu" value="<?php echo isset( $_GET['menu'] ) ? esc_attr( sanitize_text_field( wp_unslash( $_GET['menu'] ) ) ) : ''; // WPCS: CSRF ok. // WPCS: input var ok. ?>" />
 				<input type="hidden" name="paged" value="<?php echo isset( $_GET['paged'] ) ? esc_attr( sanitize_text_field( wp_unslash( $_GET['paged'] ) ) ) : ''; // WPCS: CSRF ok. // WPCS: input var ok. ?>" />

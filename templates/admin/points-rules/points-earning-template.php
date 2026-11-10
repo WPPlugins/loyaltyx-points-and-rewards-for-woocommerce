@@ -37,20 +37,19 @@ if ( ! class_exists( 'DDWCPR_Points_Earning_Template' ) ) {
 				$current_tab = ! empty( $_GET['tab'] ) ? sanitize_title( wp_unslash( $_GET['tab'] ) ) : 'points-earning';
 				$obj         = new Points_Earning\DDWCPR_Points_Earning_Rules_List_Template( $ddwcpr_configuration );
 				?>
+				<h1 class="wp-heading-inline"><?php esc_html_e( 'Points Earning Rules', 'loyaltyx-points-and-rewards-for-woocommerce' ); ?></h1>
+				<a href="<?php echo esc_url( admin_url( "admin.php?page={$page}&menu={$menu}&tab={$current_tab}&action=add" ) ); ?>" class="page-title-action button-primary button">
+					<?php
+					DDFW_SVG::get_svg_icon(
+						'plus',
+						false,
+						[ 'size' => 15 ]
+					);
+					esc_html_e( 'Add New', 'loyaltyx-points-and-rewards-for-woocommerce' );
+					?>
+				</a>
+				<hr class="wp-header-end" />
 				<form method="get">
-					<hr class="wp-header-end" />
-					<h1 class="wp-heading-inline"><?php esc_html_e( 'Points Earning Rules', 'loyaltyx-points-and-rewards-for-woocommerce' ); ?></h1>
-					<a href="<?php echo esc_url( admin_url( "admin.php?page={$page}&menu={$menu}&tab={$current_tab}&action=add" ) ); ?>" class="page-title-action button-primary button">
-						<?php
-						DDFW_SVG::get_svg_icon(
-							'plus',
-							false,
-							[ 'size' => 15 ]
-						);
-						esc_html_e( 'Add New', 'loyaltyx-points-and-rewards-for-woocommerce' );
-						?>
-					</a>
-
 					<input type="hidden" name="page" value="<?php echo isset( $_GET['page'] ) ? esc_attr( sanitize_text_field( wp_unslash( $_GET['page'] ) ) ) : ''; // WPCS: CSRF ok. // WPCS: input var ok. ?>" />
 					<input type="hidden" name="menu" value="<?php echo isset( $_GET['menu'] ) ? esc_attr( sanitize_text_field( wp_unslash( $_GET['menu'] ) ) ) : ''; // WPCS: CSRF ok. // WPCS: input var ok. ?>" />
 					<input type="hidden" name="paged" value="<?php echo isset( $_GET['paged'] ) ? esc_attr( sanitize_text_field( wp_unslash( $_GET['paged'] ) ) ) : ''; // WPCS: CSRF ok. // WPCS: input var ok. ?>" />

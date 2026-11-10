@@ -178,6 +178,12 @@ Two admin-only requests to DevDiggers endpoints. Neither runs on the storefront 
 
 ## Changelog
 
+### 1.2.0
+- Upgraded to DevDiggers Framework 1.1.0: admin screens now open instantly without a full page reload, with skeleton placeholders while a screen loads.
+- Improved list screens: the title action buttons, search box, bulk actions and pagination now follow one consistent layout.
+- Fixed minor PHP warnings and JavaScript errors seen after in-place navigation.
+- Bug fixes and stability improvements.
+
 ### 1.1.3
 - Added the compatibility for WordPress 7.1 and WooCommerce 11.0.1.
 - Added the LoyaltyX intro video to the plugin description.

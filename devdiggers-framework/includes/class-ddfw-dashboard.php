@@ -283,7 +283,7 @@ if ( ! class_exists( 'DDFW_Dashboard' ) ) {
 		protected function render_summary_card( $card ) {
 			$title       = $card['title'] ?? '';
 			$value       = $card['value'] ?? 0;
-			$change      = isset( $card['change'] ) ? (float) $card['change'] : 0;
+			$change      = round( (float) ( $card['change'] ?? 0 ), 1 ); // Float default: `0.0 !== 0` is true and showed a bogus 0%.
 			$is_positive = ! isset( $card['is_positive'] ) || $card['is_positive'];
 			$icon_svg    = $card['icon'] ?? '';
 			$value_type  = $card['value_type'] ?? 'number';
@@ -291,7 +291,7 @@ if ( ! class_exists( 'DDFW_Dashboard' ) ) {
 			<div class="ddfw-dash-summary-card">
 				<div class="ddfw-dash-card-header">
 					<div class="ddfw-dash-card-icon"><?php echo wp_kses( $icon_svg, ddfw_kses_allowed_svg_tags() ); ?></div>
-					<?php if ( 0.0 !== $change ) : ?>
+					<?php if ( 0.0 !== abs( $change ) ) : ?>
 						<div class="ddfw-dash-change-indicator <?php echo esc_attr( $is_positive ? 'positive' : 'negative' ); ?>">
 							<?php if ( $is_positive ) : ?>
 								<svg width="12" height="12" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M23 6l-9.5 9.5-5-5L1 18" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><path d="M17 6h6v6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
