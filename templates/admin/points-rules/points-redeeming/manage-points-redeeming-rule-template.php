@@ -503,9 +503,8 @@ if ( ! class_exists( 'DDWCPR_Manage_Points_Redeeming_Rule_Template' ) ) {
 						[
 							'type'        => 'two_input_columns',
 							'class'       => [ 'ddwcpr-two-input-columns' ],
-							'td_class'    => [ 'ddfw-padding-0' ],
-							'label'       => '',
-							'description' => esc_html__( 'Leave empty to start immediately.', 'loyaltyx-points-and-rewards-for-woocommerce' ),
+							'label'       => esc_html__( 'Active Dates', 'loyaltyx-points-and-rewards-for-woocommerce' ),
+							'description' => esc_html__( 'Leave the start date empty to begin right away, and the end date empty to keep the rule running.', 'loyaltyx-points-and-rewards-for-woocommerce' ),
 							'columns'     => [
 								[
 									'type'        => 'date',

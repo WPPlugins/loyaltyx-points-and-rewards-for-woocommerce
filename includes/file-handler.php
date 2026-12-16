@@ -36,6 +36,7 @@ if ( ! class_exists( 'DDWCPR_File_Handler' ) ) {
 
 			new Common\DDWCPR_Common_Hooks( $this->ddwcpr_configuration );
 			new Front\DDWCPR_Front_Ajax_Hooks( $this->ddwcpr_configuration );
+			new Integrations\DDWCPR_MCP_Integration( $this->ddwcpr_configuration );
 
 			if ( is_admin() ) {
 				new DDWCPR_Admin_Dashboard( $this->ddwcpr_configuration );

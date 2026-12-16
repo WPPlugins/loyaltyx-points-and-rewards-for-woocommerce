@@ -39,6 +39,9 @@ if ( ! class_exists( 'DDWCPR_Admin_Ajax_Functions' ) ) {
 		public function ddwcpr_batch_manual_adjustment() {
 			try {
 				check_ajax_referer( 'ddwcpr-nonce', 'nonce' );
+				if ( ! current_user_can( ddfw_get_menu_capability() ) ) { // phpcs:ignore WordPress.WP.Capabilities.Undetermined -- The plugin's admin menu capability.
+					wp_send_json_error( [ 'message' => esc_html__( 'You are not allowed to do this.', 'loyaltyx-points-and-rewards-for-woocommerce' ) ], 403 );
+				}
 
 				// Handle both array and JSON string formats
 				$user_ids = ! empty( $_POST['user_ids'] ) && is_string( $_POST['user_ids'] ) 
@@ -130,6 +133,9 @@ if ( ! class_exists( 'DDWCPR_Admin_Ajax_Functions' ) ) {
 		 */
 		public function ddwcpr_get_all_users() {
 			check_ajax_referer( 'ddwcpr-nonce', 'nonce' );
+			if ( ! current_user_can( ddfw_get_menu_capability() ) ) { // phpcs:ignore WordPress.WP.Capabilities.Undetermined -- The plugin's admin menu capability.
+				wp_send_json_error( [ 'message' => esc_html__( 'You are not allowed to do this.', 'loyaltyx-points-and-rewards-for-woocommerce' ) ], 403 );
+			}
 
 			global $wpdb;
 			$users = $wpdb->get_results( 

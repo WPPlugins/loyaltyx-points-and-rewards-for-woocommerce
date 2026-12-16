@@ -88,6 +88,22 @@ if ( ! class_exists( 'DDWCPR_Dashboard_Helper' ) ) {
 
 
 		/**
+		 * Percentage change, or null when the previous period had nothing to compare with
+		 * ( a jump from nothing is not a percentage ).
+		 *
+		 * @param float $current  This period.
+		 * @param float $previous Previous period.
+		 * @return float|null
+		 */
+		private function percent_change( $current, $previous ) {
+			if ( $previous > 0 ) {
+				return round( ( $current - $previous ) / $previous * 100, 1 );
+			}
+
+			return $current > 0 ? null : 0;
+		}
+
+		/**
 		 * Get total points issued
 		 *
 		 * @param string $from_date
@@ -103,8 +119,8 @@ if ( ! class_exists( 'DDWCPR_Dashboard_Helper' ) ) {
 
 			// Get previous period for comparison
 			$days_diff = ( strtotime( $to_date ) - strtotime( $from_date ) ) / ( 60 * 60 * 24 );
-			$prev_from = current_time( 'Y-m-d', false, strtotime( $from_date . ' -' . $days_diff . ' days' ) );
-			$prev_to = current_time( 'Y-m-d', false, strtotime( $from_date . ' -1 day' ) );
+			$prev_from = gmdate( 'Y-m-d', strtotime( $from_date . ' -' . ( (int) round( $days_diff ) + 1 ) . ' days' ) );
+			$prev_to   = gmdate( 'Y-m-d', strtotime( $from_date . ' -1 day' ) );
 
 			$previous_period = $this->wpdb->get_var( $this->wpdb->prepare(
 				"SELECT SUM(points) FROM {$this->wpdb->ddwcpr_points_log} 
@@ -112,12 +128,13 @@ if ( ! class_exists( 'DDWCPR_Dashboard_Helper' ) ) {
 				$prev_from, $prev_to
 			) ) ?: 0;
 
-			$change_percentage = $previous_period > 0 ? ( ( $current_period - $previous_period ) / $previous_period ) * 100 : 0;
+			$change_percentage = $this->percent_change( $current_period, $previous_period );
 
 			return [
 				'value'        => intval( $current_period ),
-				'change'       => round( $change_percentage, 1 ),
-				'is_positive'  => $change_percentage >= 0,
+				'previous'     => intval( $previous_period ),
+				'change'       => $change_percentage,
+				'is_positive'  => $current_period >= $previous_period,
 			];
 		}
 
@@ -141,8 +158,8 @@ if ( ! class_exists( 'DDWCPR_Dashboard_Helper' ) ) {
 
 			// Get previous period for comparison
 			$days_diff = ( strtotime( $to_date ) - strtotime( $from_date ) ) / ( 60 * 60 * 24 );
-			$prev_from = date( 'Y-m-d', strtotime( $from_date . ' -' . ceil( $days_diff ) . ' days' ) );
-			$prev_to   = date( 'Y-m-d', strtotime( $from_date . ' -1 day' ) );
+			$prev_from = gmdate( 'Y-m-d', strtotime( $from_date . ' -' . ( (int) round( $days_diff ) + 1 ) . ' days' ) );
+			$prev_to   = gmdate( 'Y-m-d', strtotime( $from_date . ' -1 day' ) );
 
 			$previous_period = abs( $this->wpdb->get_var( $this->wpdb->prepare(
 				"SELECT SUM(points) FROM {$this->wpdb->ddwcpr_points_log} 
@@ -153,12 +170,13 @@ if ( ! class_exists( 'DDWCPR_Dashboard_Helper' ) ) {
 				$prev_from, $prev_to
 			) ) ?: 0 );
 
-			$change_percentage = $previous_period > 0 ? ( ( $current_period - $previous_period ) / $previous_period ) * 100 : 0;
+			$change_percentage = $this->percent_change( $current_period, $previous_period );
 
 			return [
 				'value'        => intval( $current_period ),
-				'change'       => round( abs( $change_percentage ), 1 ),
-				'is_positive'  => $change_percentage >= 0,
+				'previous'     => intval( $previous_period ),
+				'change'       => $change_percentage,
+				'is_positive'  => $current_period >= $previous_period,
 			];
 		}
 
@@ -184,18 +202,13 @@ if ( ! class_exists( 'DDWCPR_Dashboard_Helper' ) ) {
 				$from_date
 			) ) ?: 0 );
 
-			// Calculate change percentage
-			$change = 0;
-			if ( $previous_outstanding > 0 ) {
-				$change = ( ( $current_outstanding - $previous_outstanding ) / $previous_outstanding ) * 100;
-			} elseif ( $current_outstanding > 0 && $previous_outstanding == 0 ) {
-				$change = 100; // 100% increase if previous was 0
-			}
+			// The change since the period began; with nothing outstanding then there is no percentage.
+			$change = $previous_outstanding > 0 ? round( ( $current_outstanding - $previous_outstanding ) / $previous_outstanding * 100, 1 ) : 0;
 
 			return [
 				'value'        => intval( $current_outstanding ),
-				'change'       => round( abs( $change ), 1 ),
-				'is_positive'  => $change >= 0,
+				'change'       => $change,
+				'is_positive'  => $current_outstanding >= $previous_outstanding,
 			];
 		}
 
@@ -356,6 +369,7 @@ if ( ! class_exists( 'DDWCPR_Dashboard_Helper' ) ) {
 		public function get_revenue_with_rewards( $from_date, $to_date ) {
 			// Get orders with rewards coupons applied (orders where _ddwcpr_coupon_applied meta is set)
 			$order_ids = wc_get_orders( [
+				'type'         => 'shop_order',
 				'limit'        => -1,
 				'return'       => 'ids',
 				'status'       => [ 'wc-completed', 'wc-processing' ],
@@ -382,10 +396,11 @@ if ( ! class_exists( 'DDWCPR_Dashboard_Helper' ) ) {
 
 			// Get previous period for comparison
 			$days_diff = ( strtotime( $to_date ) - strtotime( $from_date ) ) / ( 60 * 60 * 24 );
-			$prev_from = date( 'Y-m-d', strtotime( $from_date . ' -' . ceil( $days_diff ) . ' days' ) );
-			$prev_to   = date( 'Y-m-d', strtotime( $from_date . ' -1 day' ) );
+			$prev_from = gmdate( 'Y-m-d', strtotime( $from_date . ' -' . ( (int) round( $days_diff ) + 1 ) . ' days' ) );
+			$prev_to   = gmdate( 'Y-m-d', strtotime( $from_date . ' -1 day' ) );
 
 			$prev_order_ids = wc_get_orders( [
+				'type'         => 'shop_order',
 				'limit'        => -1,
 				'return'       => 'ids',
 				'status'       => [ 'wc-completed', 'wc-processing' ],
@@ -403,12 +418,13 @@ if ( ! class_exists( 'DDWCPR_Dashboard_Helper' ) ) {
 				}
 			}
 
-			$change = $prev_revenue > 0 ? ( ( $revenue - $prev_revenue ) / $prev_revenue ) * 100 : 0;
+			$change = $this->percent_change( $revenue, $prev_revenue );
 
 			return [
 				'value'       => round( $revenue, 2 ),
-				'change'      => round( abs( $change ), 1 ),
-				'is_positive' => $change >= 0,
+				'previous'    => round( $prev_revenue, 2 ),
+				'change'      => $change,
+				'is_positive' => $revenue >= $prev_revenue,
 			];
 		}
 
@@ -422,6 +438,7 @@ if ( ! class_exists( 'DDWCPR_Dashboard_Helper' ) ) {
 		public function get_revenue_impact_chart_data( $from_date, $to_date ) {
 			// Get all orders in the period (HPOS-safe)
 			$order_ids = wc_get_orders( [
+				'type'        => 'shop_order',
 				'limit'       => -1,
 				'return'      => 'ids',
 				'status'      => [ 'wc-completed', 'wc-processing' ],
@@ -469,6 +486,7 @@ if ( ! class_exists( 'DDWCPR_Dashboard_Helper' ) ) {
 		public function get_total_discount_value( $from_date, $to_date ) {
 			// Get orders where rewards coupons were applied
 			$order_ids = wc_get_orders( [
+				'type'         => 'shop_order',
 				'limit'        => -1,
 				'return'       => 'ids',
 				'status'       => [ 'wc-completed', 'wc-processing' ],
@@ -509,10 +527,11 @@ if ( ! class_exists( 'DDWCPR_Dashboard_Helper' ) ) {
 
 			// Get previous period for comparison
 			$days_diff = ( strtotime( $to_date ) - strtotime( $from_date ) ) / ( 60 * 60 * 24 );
-			$prev_from = date( 'Y-m-d', strtotime( $from_date . ' -' . ceil( $days_diff ) . ' days' ) );
-			$prev_to   = date( 'Y-m-d', strtotime( $from_date . ' -1 day' ) );
+			$prev_from = gmdate( 'Y-m-d', strtotime( $from_date . ' -' . ( (int) round( $days_diff ) + 1 ) . ' days' ) );
+			$prev_to   = gmdate( 'Y-m-d', strtotime( $from_date . ' -1 day' ) );
 
 			$prev_order_ids = wc_get_orders( [
+				'type'         => 'shop_order',
 				'limit'        => -1,
 				'return'       => 'ids',
 				'status'       => [ 'wc-completed', 'wc-processing' ],
@@ -547,12 +566,14 @@ if ( ! class_exists( 'DDWCPR_Dashboard_Helper' ) ) {
 				}
 			}
 
-			$change = $prev_discount > 0 ? ( ( $total_discount - $prev_discount ) / $prev_discount ) * 100 : 0;
+			$change = $this->percent_change( $total_discount, $prev_discount );
 
 			return [
 				'value'       => round( $total_discount, 2 ),
-				'change'      => round( abs( $change ), 1 ),
-				'is_positive' => $change >= 0,
+				'previous'    => round( $prev_discount, 2 ),
+				'change'      => $change,
+				// More discount handed out is a cost, so a rise shows red.
+				'is_positive' => $total_discount <= $prev_discount,
 			];
 		}
 	}

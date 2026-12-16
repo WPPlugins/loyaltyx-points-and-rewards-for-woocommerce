@@ -48,6 +48,9 @@ if ( ! class_exists( 'DDWCPR_Import_Wizard' ) ) {
 		 */
 		public static function ajax_batch_import_points() {
 			check_ajax_referer( 'ddwcpr-nonce', 'nonce' );
+			if ( ! current_user_can( ddfw_get_menu_capability() ) ) { // phpcs:ignore WordPress.WP.Capabilities.Undetermined -- The plugin's admin menu capability.
+				wp_send_json_error( [ 'message' => esc_html__( 'You are not allowed to do this.', 'loyaltyx-points-and-rewards-for-woocommerce' ) ], 403 );
+			}
 
 			$rows               = isset( $_POST['rows'] ) ? self::sanitize_recursive( json_decode( wp_unslash( $_POST['rows'] ), true ) ) : '';
 			$mapping            = isset( $_POST['mapping'] ) ? self::sanitize_recursive( json_decode( wp_unslash( $_POST['mapping'] ), true ) ) : '';

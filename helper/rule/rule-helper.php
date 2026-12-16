@@ -187,12 +187,14 @@ if ( ! class_exists( 'DDWCPR_Rule_Helper' ) ) {
 
 			extract( $args );
 
+			// Identifiers can't be %s placeholders: quoted, they sort by a constant (and SQLite rejects them).
+			$order = 'ASC' === strtoupper( $order ) ? 'ASC' : 'DESC';
+
 			$conditions = $this->ddwcpr_prepare_where_conditions_for_earning_rules( $args );
 			$response   = $this->wpdb->get_results(
 				$this->wpdb->prepare(
-					"SELECT DISTINCT * FROM {$this->wpdb->ddwcpr_earning_rules} WHERE 1=1 $conditions ORDER BY %s %s LIMIT %d OFFSET %d",
+					"SELECT DISTINCT * FROM {$this->wpdb->ddwcpr_earning_rules} WHERE 1=1 $conditions ORDER BY %i $order LIMIT %d OFFSET %d",
 					$orderby,
-					$order,
 					$per_page,
 					$offset
 				),
@@ -398,12 +400,14 @@ if ( ! class_exists( 'DDWCPR_Rule_Helper' ) ) {
 
 			extract( $args );
 
+			// Identifiers can't be %s placeholders: quoted, they sort by a constant (and SQLite rejects them).
+			$order = 'ASC' === strtoupper( $order ) ? 'ASC' : 'DESC';
+
 			$conditions = $this->ddwcpr_prepare_where_conditions_for_redeeming_rules( $args );
 			$response   = $this->wpdb->get_results(
 				$this->wpdb->prepare(
-					"SELECT DISTINCT * FROM {$this->wpdb->ddwcpr_redeeming_rules} WHERE 1=1 $conditions ORDER BY %s %s LIMIT %d OFFSET %d",
+					"SELECT DISTINCT * FROM {$this->wpdb->ddwcpr_redeeming_rules} WHERE 1=1 $conditions ORDER BY %i $order LIMIT %d OFFSET %d",
 					$orderby,
-					$order,
 					$per_page,
 					$offset
 				),
@@ -824,7 +828,13 @@ if ( ! class_exists( 'DDWCPR_Rule_Helper' ) ) {
 				}
 			}
 
-			return $points;
+			/**
+			 * Filters the points an order earns, e.g. so a returns plugin can stop an exchange order earning points twice.
+			 *
+			 * @param int       $points Points.
+			 * @param \WC_Order $order  Order.
+			 */
+			return apply_filters( 'ddwcpr_order_earning_points', $points, $order );
 		}
 
 		/**

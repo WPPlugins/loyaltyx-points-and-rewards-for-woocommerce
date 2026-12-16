@@ -98,7 +98,7 @@ $svg_tags = ddfw_kses_allowed_svg_tags();
 	<div class="ddfw-dashboard-container">
 		<div class="ddfw-dashboard-header">
 			<div class="ddfw-admin-avatar">
-				<img src="<?php echo esc_url( get_avatar_url( $current_user->ID, [ 'size' => 96 ] ) ); ?>" alt="" class="ddfw-avatar-image" />
+				<?php ddfw_initial_avatar( $current_user->display_name, 'ddfw-avatar-image' ); ?>
 			</div>
 			<div class="ddfw-dashboard-welcome">
 				<h1>
@@ -202,6 +202,17 @@ $svg_tags = ddfw_kses_allowed_svg_tags();
 						<button type="submit" class="ddfw-button ddfw-button-primary" id="ddfw-newsletter-submit"><?php esc_html_e( 'Subscribe', 'loyaltyx-points-and-rewards-for-woocommerce' ); ?></button>
 					</div>
 					<div id="ddfw-newsletter-message" class="ddfw-newsletter-message" role="status"></div>
+					<p class="description">
+						<?php
+						echo wp_kses_post(
+							sprintf(
+								/* translators: %s: privacy policy link. */
+								esc_html__( 'Subscribing sends the email address you enter and your site URL to devdiggers.com. Nothing is sent unless you subscribe. %s', 'loyaltyx-points-and-rewards-for-woocommerce' ),
+								'<a href="https://devdiggers.com/privacy-policy/" target="_blank" rel="noopener noreferrer">' . esc_html__( 'Privacy Policy', 'loyaltyx-points-and-rewards-for-woocommerce' ) . '</a>'
+							)
+						);
+						?>
+					</p>
 				</form>
 			</div>
 		<?php endif; ?>

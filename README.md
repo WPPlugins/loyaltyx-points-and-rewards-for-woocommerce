@@ -8,7 +8,7 @@
 **License:** GNU General Public License v3.0
 **License URI:** http://www.gnu.org/licenses/gpl-3.0.html
 
-**WordPress:** requires 6.5, tested up to 7.1
+**WordPress:** requires 6.5, tested up to 7.2
 **WooCommerce:** requires 9.0.0, tested up to 11.0.1
 **PHP:** requires 7.4
 
@@ -79,6 +79,16 @@ Editable heading, subject, and message body for:
 - Manual adjustment for a single customer or a batch, with a note
 - CSV import with column mapping, add or replace mode, batched over Ajax
 - Points log covering every earn, redeem, and adjustment
+
+### AI assistants (MCP)
+
+Ask Claude, ChatGPT, Cursor, VS Code or any MCP client about your points program in plain words: "How is the loyalty program doing?", "How many points does jane@example.com have?", "Who are my top customers?", "Give jane@example.com 50 points for the late delivery."
+
+- Tools for the program overview (settings, outstanding points and what they are worth, last 30 days), a points report for any period by source, customers with their balance, top customers, one customer's account, the points history, earning and redeeming rules and reward coupons
+- A Loyalty program health review prompt
+- An optional tool to add or deduct a customer's points with a required reason, through the same ledger as Manual Adjustment (history entry and email included). It is off until you allow changes, and every change is logged under WooCommerce > Status > Logs
+- Managed in DevDiggers Plugins > AI & MCP: one MCP server for every DevDiggers plugin, an on / off switch per plugin and per write tool, a Try panel and an activity log
+- Needs WordPress 6.9+ (Abilities API) and the MCP Adapter (bundled with WooCommerce 10.3+)
 
 ### Technical
 
@@ -155,6 +165,8 @@ npm run watch     # rebuild on change
 
 `npm run build:release` produces the distributable zip, filtered by `.distignore`.
 
+MCP abilities live in `includes/integrations/mcp-integration.php` under the `loyaltyx/` namespace. Add, change or remove one with the `ddwcpr_mcp_abilities` filter.
+
 ---
 
 ## External services
@@ -177,6 +189,19 @@ Two admin-only requests to DevDiggers endpoints. Neither runs on the storefront 
 ---
 
 ## Changelog
+
+### 1.3.0
+- Added AI assistants (MCP): ask Claude, ChatGPT, Cursor, VS Code or any MCP client about your points program, points reports, customers and their balances, top customers, the points history, earning and redeeming rules and reward coupons. An optional tool adds or deducts a customer's points with a required reason; it stays off until you allow changes.
+- Added the DevDiggers Plugins > AI & MCP page: connect Claude, ChatGPT, Claude Code, Codex, Cursor, VS Code or any MCP client by signing in and clicking Allow in WordPress, with nothing to copy. Switch each plugin and each write tool on or off, test tools in the Try panel and review every call in the activity log.
+- Added a filter for developers to change the points an order earns.
+- Improved the Dashboard cards. Each one now shows the previous period's figure or a short note, compares with a previous period of the same length, and no longer shows a misleading percentage when the previous period had nothing to compare with.
+- Improved the Dashboard Recent Activities and Top Customers lists, which now show avatars and link to each customer's points page.
+- Improved the points rule screens: the start and end dates now sit under an Active Dates label with clearer help text.
+- Updated the bundled DevDiggers framework to 1.3.0. The title bar with the Save button now stays visible on desktop while you scroll an edit screen, and admin charts and pickers no longer break when another theme or plugin replaces the shared select2 script.
+- Fixed LoyaltyX emails never being sent. They are now registered before WooCommerce loads its email list.
+- Fixed the Total Discount Given card always showing its change in red. A rise now shows red and a fall shows green.
+- Fixed the Revenue with Rewards card: it now compares with the previous period's revenue instead of showing 0, and a rise shows green.
+- Security: manual points adjustment, points import and the user list now check the user's permission.
 
 ### 1.2.0
 - Upgraded to DevDiggers Framework 1.1.0: admin screens now open instantly without a full page reload, with skeleton placeholders while a screen loads.

@@ -170,7 +170,7 @@ if ( ! class_exists( 'DDWCPR_Front_Functions' ) ) {
 					'i18n' => [
 						'copied' => esc_html__( 'Copied', 'loyaltyx-points-and-rewards-for-woocommerce' ),
 					],
-					'ddwcpr_configuration' => $this->ddwcpr_configuration,
+					'ddwcpr_configuration' => array_diff_key( $this->ddwcpr_configuration, array_flip( [ 'purchase_code', 'purchase_email' ] ) ),
 				]
 			);
 

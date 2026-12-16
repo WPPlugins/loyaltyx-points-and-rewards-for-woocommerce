@@ -47,14 +47,13 @@ if ( ! class_exists( 'DDWCPR_Admin_Dashboard' ) ) {
 		}
 
 		/**
-		 * Add Admin menu function
+		 * The LoyaltyX logo: the header of every LoyaltyX screen and the AI & MCP hub show it.
 		 *
-		 * @return void
+		 * @return string SVG markup.
 		 */
-		public function ddwcpr_add_dashboard_menu() {
+		public static function ddwcpr_get_logo() {
 			ob_start();
 			?>
-
 			<!-- Icon option: Gift box with star (corner) -->
 			<svg width="32" height="32" viewBox="0 0 30 30" fill="none" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg">
 				<circle cx="15" cy="15" r="14" fill="var(--ddfw-tab-background-color)"/>
@@ -65,9 +64,17 @@ if ( ! class_exists( 'DDWCPR_Admin_Dashboard' ) ) {
 				<!-- small star on top-right corner of the gift -->
 				<path d="M22 8.8L22.8 10.5L24.5 10.7L23.1 11.9L23.5 13.6L22 12.8L20.5 13.6L20.9 11.9L19.5 10.7L21.2 10.5L22 8.8Z" fill="#ffffff" stroke="var(--ddfw-primary-color)" stroke-width="2"/>
 			</svg>
-			<?php esc_html_e( 'LoyaltyX', 'loyaltyx-points-and-rewards-for-woocommerce' ); ?>
 			<?php
-			$plugin_name = ob_get_clean();
+			return ob_get_clean();
+		}
+
+		/**
+		 * Add Admin menu function
+		 *
+		 * @return void
+		 */
+		public function ddwcpr_add_dashboard_menu() {
+			$plugin_name = self::ddwcpr_get_logo() . ' ' . esc_html__( 'LoyaltyX', 'loyaltyx-points-and-rewards-for-woocommerce' );
 
 			$args = [
 				'page_title'              => esc_html__( 'LoyaltyX', 'loyaltyx-points-and-rewards-for-woocommerce' ),
@@ -75,6 +82,11 @@ if ( ! class_exists( 'DDWCPR_Admin_Dashboard' ) ) {
 				'slug'                    => 'ddwcpr-dashboard',
 				'plugin_name'             => $plugin_name,
 				'screen_options_callback' => [ $this, 'add_screen_options' ],
+				'search'                  => [
+					'placeholder' => esc_html__( 'Search members, points logs, rules, reward coupons and settings', 'loyaltyx-points-and-rewards-for-woocommerce' ),
+					'index'       => [ $this, 'ddwcpr_search_index' ],
+					'callback'    => [ $this, 'ddwcpr_search_find' ],
+				],
 				'upgrade_url'             => '//devdiggers.com/product/woocommerce-points-and-rewards/?utm_source=plugin_header&utm_medium=upgrade_button&utm_campaign=header_upgrade',
 				'menus'                   => [
 					'dashboard'         => [
@@ -218,6 +230,145 @@ if ( ! class_exists( 'DDWCPR_Admin_Dashboard' ) ) {
 			];
 
 			$this->dashboard = new DDFW_Plugin_Dashboard( $args );
+		}
+
+		/**
+		 * What the header search matches in the browser: the actions that start something.
+		 *
+		 * @return array Items for the framework search.
+		 */
+		public function ddwcpr_search_index() {
+			$items   = [];
+			$actions = [
+				[ 'users&tab=manual-adjustment', __( 'Adjust points', 'loyaltyx-points-and-rewards-for-woocommerce' ), __( 'manual adjustment add remove give deduct points balance', 'loyaltyx-points-and-rewards-for-woocommerce' ) ],
+				[ 'users&tab=import', __( 'Import points', 'loyaltyx-points-and-rewards-for-woocommerce' ), __( 'csv upload users balances', 'loyaltyx-points-and-rewards-for-woocommerce' ) ],
+				[ 'points-rules&tab=points-earning&action=add', __( 'Add an earning rule', 'loyaltyx-points-and-rewards-for-woocommerce' ), __( 'new create earn points rule', 'loyaltyx-points-and-rewards-for-woocommerce' ) ],
+				[ 'points-rules&tab=points-redeeming&action=add', __( 'Add a redeeming rule', 'loyaltyx-points-and-rewards-for-woocommerce' ), __( 'new create redeem reward discount rule', 'loyaltyx-points-and-rewards-for-woocommerce' ) ],
+			];
+
+			foreach ( $actions as $action ) {
+				$items[] = [
+					'title'    => $action[1],
+					'url'      => admin_url( 'admin.php?page=ddwcpr-dashboard&menu=' . $action[0] ),
+					'group'    => __( 'Actions', 'loyaltyx-points-and-rewards-for-woocommerce' ),
+					'keywords' => $action[2],
+				];
+			}
+
+			return $items;
+		}
+
+		/**
+		 * Live records for the header search: members by name, email or ID; points logs by ID or order; earning and
+		 * redeeming rules by name; reward coupons by code.
+		 *
+		 * @param string $term What was typed.
+		 * @return array Groups.
+		 */
+		public function ddwcpr_search_find( $term ) {
+			global $wpdb;
+
+			if ( ! current_user_can( ddfw_get_menu_capability() ) && ! current_user_can( 'manage_options' ) ) {
+				return [];
+			}
+
+			$limit        = \DevDiggers\Framework\Includes\DDFW_Search::LIMIT;
+			$number       = absint( ltrim( $term, '#' ) );
+			$like         = '%' . $wpdb->esc_like( $term ) . '%';
+			$base         = 'admin.php?page=ddwcpr-dashboard&menu=';
+			$point_helper = new \DDWCPointsAndRewards\Helper\Point\DDWCPR_Point_Helper( $this->ddwcpr_configuration );
+			$groups       = [];
+
+			// Members.
+			$ids   = $number ? [ $number ] : [];
+			$ids   = array_merge( $ids, get_users( [ 'number' => $limit, 'fields' => 'ID', 'orderby' => 'ID', 'order' => 'DESC', 'search' => '*' . $term . '*', 'search_columns' => [ 'user_login', 'user_email', 'user_nicename', 'display_name' ] ] ) );
+			$items = [];
+
+			foreach ( array_unique( array_map( 'absint', $ids ) ) as $id ) {
+				$user = get_userdata( $id );
+
+				if ( ! $user ) {
+					continue;
+				}
+
+				$items[] = [
+					'title' => $user->display_name,
+					'url'   => admin_url( $base . 'logs&user-id=' . $id ),
+					/* translators: %s: points */
+					'meta'  => $user->user_email . ' · ' . sprintf( __( '%s points', 'loyaltyx-points-and-rewards-for-woocommerce' ), number_format_i18n( $point_helper->ddwcpr_get_user_available_points( $id ) ) ),
+				];
+
+				if ( count( $items ) >= $limit ) {
+					break;
+				}
+			}
+
+			$groups[] = [
+				'label' => __( 'Members', 'loyaltyx-points-and-rewards-for-woocommerce' ),
+				'items' => $items,
+			];
+
+			// Points logs, by their own ID or the order they belong to.
+			if ( $number ) {
+				$items = [];
+				$rows  = $wpdb->get_results( $wpdb->prepare( "SELECT id, user_id, points, description, event, date FROM {$wpdb->prefix}ddwcpr_points_log WHERE id = %d OR related_id = %d ORDER BY id DESC LIMIT %d", $number, $number, $limit ) ); // phpcs:ignore WordPress.DB.DirectDatabaseQuery -- Plugin table, read only.
+
+				foreach ( $rows as $row ) {
+					$user    = get_userdata( $row->user_id );
+					$items[] = [
+						'title' => $row->description ? $row->description : ddwcpr_get_translation( $row->event ),
+						'url'   => admin_url( $base . 'logs&s=' . $row->id ),
+						/* translators: %s: points, with sign */
+						'meta'  => implode( ' · ', array_filter( [ $user ? $user->display_name : '', sprintf( __( '%s points', 'loyaltyx-points-and-rewards-for-woocommerce' ), ( $row->points > 0 ? '+' : '' ) . number_format_i18n( $row->points ) ), mysql2date( get_option( 'date_format' ), $row->date ) ] ) ),
+					];
+				}
+
+				$groups[] = [
+					'label' => __( 'Points logs', 'loyaltyx-points-and-rewards-for-woocommerce' ),
+					'items' => $items,
+				];
+			}
+
+			// Earning and redeeming rules.
+			foreach ( [ 'earning' => __( 'Earning rules', 'loyaltyx-points-and-rewards-for-woocommerce' ), 'redeeming' => __( 'Redeeming rules', 'loyaltyx-points-and-rewards-for-woocommerce' ) ] as $kind => $label ) {
+				$items = [];
+				$rows  = $wpdb->get_results( $wpdb->prepare( "SELECT id, name, status FROM {$wpdb->prefix}ddwcpr_{$kind}_rules WHERE name LIKE %s ORDER BY id DESC LIMIT %d", $like, $limit ) ); // phpcs:ignore WordPress.DB.DirectDatabaseQuery, WordPress.DB.PreparedSQL.InterpolatedNotPrepared -- Plugin table, fixed name.
+
+				foreach ( $rows as $row ) {
+					$items[] = [
+						'title' => $row->name,
+						'url'   => admin_url( $base . 'points-rules&tab=points-' . $kind . '&action=edit&ddwcpr-id=' . $row->id ),
+						'meta'  => ddwcpr_get_translation( $row->status ),
+					];
+				}
+
+				$groups[] = [
+					'label' => $label,
+					'items' => $items,
+				];
+			}
+
+			// Coupons members got for their points.
+			if ( current_user_can( 'edit_shop_coupons' ) ) {
+				$items = [];
+				$rows  = $wpdb->get_results( $wpdb->prepare( "SELECT posts.ID, posts.post_title, posts.post_author FROM {$wpdb->posts} AS posts INNER JOIN {$wpdb->postmeta} AS meta ON meta.post_id = posts.ID AND meta.meta_key = 'ddwcpr_rule_type' WHERE posts.post_type = 'shop_coupon' AND posts.post_title LIKE %s ORDER BY posts.ID DESC LIMIT %d", $like, $limit ) ); // phpcs:ignore WordPress.DB.DirectDatabaseQuery -- Read only.
+
+				foreach ( $rows as $row ) {
+					$user    = get_userdata( $row->post_author );
+					$items[] = [
+						'title' => strtoupper( $row->post_title ),
+						'url'   => get_edit_post_link( $row->ID, 'raw' ),
+						'meta'  => $user ? $user->display_name : '',
+					];
+				}
+
+				$groups[] = [
+					'label' => __( 'Reward coupons', 'loyaltyx-points-and-rewards-for-woocommerce' ),
+					'items' => $items,
+				];
+			}
+
+			return $groups;
 		}
 
 		/**

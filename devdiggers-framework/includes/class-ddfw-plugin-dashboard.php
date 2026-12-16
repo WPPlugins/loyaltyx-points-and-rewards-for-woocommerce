@@ -66,6 +66,8 @@ if ( ! class_exists( 'DDFW_Plugin_Dashboard' ) ) {
 
 				static::$dashboard_slugs[] = $this->plugin_dashboard_slug;
 
+				DDFW_Search::register( $this->plugin_dashboard_slug, $args );
+
 				add_action( 'admin_menu', [ $this, 'add_plugin_submenu' ], 20 );
 				add_action( 'admin_head', [ $this, 'ddfw_admin_head' ] );
 				add_action( 'admin_enqueue_scripts', [ $this, 'add_turbo_config' ], 20 );
@@ -167,7 +169,6 @@ if ( ! class_exists( 'DDFW_Plugin_Dashboard' ) ) {
 				'prefetch'        => true,
 				'transitions'     => false, // View Transitions snapshot the whole admin page (~100 ms); opt in via the ddfw_turbo_config filter.
 				'dirtyGuard'      => true,
-				'licenseInterval' => 30,
 				'i18n'            => [
 					'unsavedChanges' => esc_html__( 'You have unsaved changes. Do you want to leave this page?', 'loyaltyx-points-and-rewards-for-woocommerce' ),
 					/* translators: %s: screen title. */
@@ -271,6 +272,7 @@ if ( ! class_exists( 'DDFW_Plugin_Dashboard' ) ) {
 			if ( ! empty( $submenu[ $parent_slug ] ) ) {
 				$dashboard_item  = null;
 				$extensions_item = null;
+				$mcp_item        = null;
 				$other_items     = [];
 
 				foreach ( $submenu[ $parent_slug ] as $item ) {
@@ -279,6 +281,8 @@ if ( ! class_exists( 'DDFW_Plugin_Dashboard' ) ) {
 						$dashboard_item = $item;
 					} elseif ( 'devdiggers-extensions' === $slug ) {
 						$extensions_item = $item;
+					} elseif ( 'devdiggers-mcp' === $slug ) {
+						$mcp_item = $item;
 					} else {
 						$other_items[] = $item;
 					}
@@ -296,6 +300,10 @@ if ( ! class_exists( 'DDFW_Plugin_Dashboard' ) ) {
 					$sorted_submenu[] = $dashboard_item;
 				}
 				$sorted_submenu = array_merge( $sorted_submenu, $other_items );
+				// AI & MCP sits just above Extensions.
+				if ( $mcp_item ) {
+					$sorted_submenu[] = $mcp_item;
+				}
 				if ( $extensions_item ) {
 					$sorted_submenu[] = $extensions_item;
 				}
