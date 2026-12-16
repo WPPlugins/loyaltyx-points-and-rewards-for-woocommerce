@@ -190,6 +190,9 @@ Two admin-only requests to DevDiggers endpoints. Neither runs on the storefront 
 
 ## Changelog
 
+### 1.3.1
+- Fixed: With a DevDiggers Pro plugin active, the site could stop with "Class DevDiggers_Notifications not found" or "Call to undefined function ddfw_register_plugin_for_updates()" when this plugin carried a newer DevDiggers framework than the Pro plugin. The Pro plugin's framework now always runs when one is active (DevDiggers framework 1.3.2).
+
 ### 1.3.0
 - Added AI assistants (MCP): ask Claude, ChatGPT, Cursor, VS Code or any MCP client about your points program, points reports, customers and their balances, top customers, the points history, earning and redeeming rules and reward coupons. An optional tool adds or deducts a customer's points with a required reason; it stays off until you allow changes.
 - Added the DevDiggers Plugins > AI & MCP page: connect Claude, ChatGPT, Claude Code, Codex, Cursor, VS Code or any MCP client by signing in and clicking Allow in WordPress, with nothing to copy. Switch each plugin and each write tool on or off, test tools in the Try panel and review every call in the activity log.

@@ -4,7 +4,7 @@ Contributors: DevDiggers
 Plugin URI: https://devdiggers.com/product/woocommerce-points-and-rewards/
 Author: DevDiggers
 Author URI: https://devdiggers.com/
-Version: 1.3.0
+Version: 1.3.1
 License: GNU General Public License v3.0
 License URI: http://www.gnu.org/licenses/gpl-3.0.html
 Requires at least: 6.9
@@ -12,7 +12,7 @@ Tested up to: 7.2
 Requires PHP: 7.4
 WC requires at least: 9.0.0
 WC tested up to: 11.0.1
-Stable tag: 1.3.0
+Stable tag: 1.3.1
 Tags: points and rewards, loyalty program, reward points, woocommerce rewards, customer rewards
 
 Run a WooCommerce loyalty program where customers earn reward points on orders and redeem them for discount coupons at cart or checkout.
@@ -346,6 +346,9 @@ To build the assets:
 15. Order received page showing the points earned on the order
 
 == Changelog ==
+
+= 1.3.1 =
+* Fixed: With a DevDiggers Pro plugin active, the site could stop with "Class DevDiggers_Notifications not found" or "Call to undefined function ddfw_register_plugin_for_updates()" when this plugin carried a newer DevDiggers framework than the Pro plugin. The Pro plugin's framework now always runs when one is active (DevDiggers framework 1.3.2).
 
 = 1.3.0 =
 * Added AI assistants (MCP): ask Claude, ChatGPT, Cursor, VS Code or any MCP client about your points program, points reports, customers and their balances, top customers, the points history, earning and redeeming rules and reward coupons. An optional tool adds or deducts a customer's points with a required reason; it stays off until you allow changes.
